@@ -1,11 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
 **Day:** Two  
-**Time:** Early afternoon
+**Time:** 13:30–14:15, early afternoon
 
 ### EXT. SDF KORDAI FORWARD OPERATIONS BASE – EARLY AFTERNOON
 
@@ -33,7 +33,7 @@ They shake hands.
 
 **IBRAHIM:** Has anyone been sent to check the last confirmed position?
 
-**ADEBISI:** A local patrol reached the last confirmed position shortly before your arrival. They found no vehicle or reliable sign of the convoy. They're waiting there and can brief your team.
+**ADEBISI:** A local patrol is heading back to the last confirmed position. They will meet your team there and provide a briefing.
 
 **IBRAHIM:** Let's get the details.
 
@@ -45,7 +45,7 @@ Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen
 
 He points to another marker.
 
-**ADEBISI:** This is the last confirmed position.
+**ADEBISI:** This is Dabira Junction, the last confirmed position in the movement record.
 
 **ZAINAB:** Who confirmed this position?
 
@@ -65,7 +65,7 @@ He points to another marker.
 
 **CHUKWUDI:** You mentioned a local patrol was sent out. When did they leave?
 
-**ADEBISI:** This morning.
+**ADEBISI:** They have just left the base and are heading there now.
 
 **CHUKWUDI:** Have they sent a written report?
 
