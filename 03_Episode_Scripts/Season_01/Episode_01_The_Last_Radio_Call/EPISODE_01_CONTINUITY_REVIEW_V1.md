@@ -1,9 +1,9 @@
 # THE LAST SENTINELS
 ## Episode One Continuity Review
 **Episode:** The Last Radio Call  
-**Review version:** 1.0  
-**Screenplay reviewed:** Complete Screenplay V1.1  
-**Status:** Corrections applied; awaiting story approval and production sign-off.
+**Review version:** 1.1  
+**Screenplay reviewed:** Complete Screenplay V1.2  
+**Status:** Working chronology and transmission sequence established; awaiting approval of exact clock times and junction name.
 
 ## 1. Purpose
 
@@ -79,7 +79,16 @@ The review preserves the established 11-scene structure, the six principal Senti
 | 10 | A Voice in the Static | Recovered warning remains ambiguous and unverified. |
 | 11 | The Call That Should Not Exist | Convoy-channel transmission creates the episode cliffhanger. |
 
-## 5. Decisions still required before production lock
+## 5. Working decisions now established
+
+1. **Two-day sequence:** The convoy departs Kordai on Day One, sends its incomplete emergency transmission that evening and misses its next scheduled check-in on Day Two. The SSOG is alerted on Day Two.
+2. **SSOG journey:** The team travels from Nambara to Kordai on Day Two, arriving early afternoon. The geography bible's approximate six-hour journey estimate is retained.
+3. **Last confirmed position:** An unnamed roadside junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai. A local patrol is coordinated to meet the Sentinels there.
+4. **Radio sequence:** The first recording is the Day One evening distress transmission; the second is a separate fragment with an unknown recording time; the third is received live on Day Two evening but is not authenticated; the final brief signal remains unclassified.
+
+These are working story decisions, not final locked canon. Exact clock times and the junction's eventual map name remain open.
+
+## 6. Decisions still required before production lock
 
 1. **Master timeline:** Set the convoy's departure date and time, expected check-ins, time of each transmission, missed check-in and SSOG arrival.
 2. **Exact last confirmed point:** Choose and record a named junction or map coordinate consistent with the Aderia geography.
@@ -100,7 +109,7 @@ The review preserves the established 11-scene structure, the six principal Senti
 
 ## 7. Review outcome
 
-**Continuity corrections:** Applied to the complete screenplay master, Version 1.1.  
+**Continuity corrections:** Applied to the complete screenplay master, Version 1.2.  
 **Production status:** Not yet locked.  
 **Next action:** Approve the remaining timeline and evidence decisions, then update the individual scene files and the Season One continuity tracker to match the revised master.
 
