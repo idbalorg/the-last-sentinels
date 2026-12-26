@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 3: Two Different Accounts
 **Location:** SSOG Operational Facility, Nambara  
@@ -19,7 +19,9 @@ The recording cuts. A second voice comes through, faint and distorted.
 
 The recording ends.
 
-**TAMUNO:** That's interesting.
+Tamuno listens again, this time without looking at the screen. He writes down the words before replaying the clip.
+
+**TAMUNO:** There's a second speaker.
 
 **IBRAHIM:** What did you find?
 
@@ -37,7 +39,7 @@ He plays it again.
 
 **IBRAHIM:** Can you establish where that instruction came from?
 
-**TAMUNO:** Not from this audio alone. I need the transmission logs and the original movement record.
+**TAMUNO:** Not from this audio alone. I need the original transmission file, the station logs and the movement record. A voice on a recording isn't enough to identify its source.
 
 Chukwudi opens the movement summary.
 
@@ -51,13 +53,13 @@ Chukwudi scrolls.
 
 **IBRAHIM:** By whom?
 
-**CHUKWUDI:** The record shows regional logistics authorisation. But the destination field is blank.
+**CHUKWUDI:** The record attributes the amendment to regional logistics authorisation. But the destination field is blank, and the supporting approval isn't attached.
 
 **MUSA:** A change of route without a destination?
 
 **CHUKWUDI:** That's what the record says.
 
-**TUNDE:** So they left Kordai, received a new instruction, and then disappeared.
+**TUNDE:** So they left Kordai, questioned a route change, and now nobody can reach them.
 
 **ZAINAB:** We don't know that they followed the instruction.
 
