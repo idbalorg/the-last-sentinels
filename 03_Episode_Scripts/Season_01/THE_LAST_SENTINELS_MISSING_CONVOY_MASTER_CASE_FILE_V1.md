@@ -133,6 +133,30 @@ The amendment appears to carry the correct administrative authority. Later inves
 
 The route change is the first important administrative clue. It should not immediately prove who was responsible.
 
+## 5A. Episode One working chronology
+
+The following relative timeline is proposed for Episode One. It establishes sequence without assigning a calendar date or exact clock time.
+
+### Day One
+- **Afternoon:** Unity Relief Convoy V-D/17 departs Kordai Logistics Depot.
+- **Later afternoon:** The convoy makes its last routine check-in from a point approximately two hours by road from Kordai. This becomes the last confirmed position in the official record.
+- **Evening:** The convoy sends an emergency transmission questioning the amended route instruction. The surviving recording includes an unidentified second voice saying the instruction has already been approved. Contact is then lost.
+
+### Day Two
+- **Early morning:** The convoy misses its next scheduled check-in. Regional command alerts the SSOG at its facility near Nambara.
+- **Morning:** The six Sentinels depart Nambara under limited authorisation to travel to Kordai and coordinate with the forward base.
+- **Early afternoon:** The team arrives at Kordai Forward Operations Base. Regional command separately approves a limited assessment of the last confirmed position.
+- **Late afternoon:** The Sentinels visit the roadside junction. A civilian witness recalls seeing vehicles the previous day but cannot identify them. Kordai Base forwards a separate, undated recording containing the fragment, "don't use the main road".
+- **Evening:** While the team is returning to Kordai, a further transmission is received on the convoy's assigned channel. It uses the convoy call sign and warns against trusting the movement record, but its source is not authenticated. A final brief incoming signal is detected after the team returns.
+
+### Timeline rules
+- The last routine check-in and the later emergency transmission are separate events.
+- The missed scheduled check-in occurs on Day Two, not on the same morning as the initial departure.
+- The second recording's original recording time remains unknown. Its receipt by Kordai Base on Day Two does not establish when it was recorded.
+- The third transmission is received live on Day Two evening, but the call sign alone does not prove that it came from a convoy member.
+- The final signal is logged as an unclassified event. Do not assume it is a continuation of the third transmission until the original recording is examined.
+- Exact dates and clock times remain open until the episode master timeline is approved.
+
 ## 6. What actually happened
 
 This section contains the writers' full account. It is not the order in which the audience should learn the truth.
