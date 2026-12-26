@@ -1,15 +1,15 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 4: What We Know
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 07:10, early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The main display shows a map of northern Aderia. A marker identifies the convoy's last confirmed position along the Veyara-Darsen corridor.
+The main display shows a map of northern Aderia. A marker identifies Dabira Junction on the Veyara-Darsen corridor as the convoy's last confirmed position.
 
 Ibrahim stands before the display. The others gather around the operations table.
 
