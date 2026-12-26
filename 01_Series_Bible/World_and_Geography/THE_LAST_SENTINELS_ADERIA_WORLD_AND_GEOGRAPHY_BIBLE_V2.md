@@ -156,6 +156,13 @@ The missing convoy disappears along a remote corridor between Veyara and Darsen.
 
 Nambara serves as the national command and administrative reference point. The southern delta and other regions can be introduced in later seasons or when the story requires them.
 
+### Episode One location addition: Dabira Junction
+
+**Dabira Junction** is a small roadside junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai under normal conditions. It is the last confirmed position in the Unity Relief Convoy V-D/17 movement record.
+
+Dabira Junction is a route location, not a major town or a confirmed site of the convoy's disappearance. It has a modest roadside trading point and a secondary road serving smaller settlements. The current Aderia map remains schematic; do not treat this entry as a surveyed coordinate or use it to infer exact distances beyond the working travel estimate.
+
+
 ## 12. Visual and cultural worldbuilding rules
 
 1. Aderia must look and feel like a distinct fictional country, not a renamed Nigeria.
