@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 9: The Last Known Point
 **Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
@@ -21,7 +21,15 @@ The vehicles pull over.
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
-The six Sentinels step out. A local patrol vehicle is parked a short distance away. Its personnel have arrived ahead of the team and are speaking with a few people near the roadside stalls. A narrow secondary road branches away from the main highway.
+The six Sentinels step out. The local patrol vehicle is parked beside the junction. Two patrol personnel approach to brief Ibrahim while the third remains with the vehicle. A narrow secondary road branches away from the main highway.
+
+**PATROL SERGEANT:** We checked the junction and spoke to a few people nearby. Nothing confirms the convoy came through here.
+
+**IBRAHIM:** Any vehicle tracks or obstruction?
+
+**PATROL SERGEANT:** Nothing we can reliably connect to the convoy. The road has regular traffic.
+
+Musa looks towards the narrow secondary road.
 
 **MUSA:** This road leads towards the smaller settlements.
 
@@ -33,25 +41,25 @@ The six Sentinels step out. A local patrol vehicle is parked a short distance aw
 
 Tunde approaches a middle-aged MAN arranging bottled water at a roadside stall.
 
-**TUNDE:** Good morning.
+**TUNDE:** Good afternoon.
 
-**MAN:** Good morning, officer.
+**MAN:** Good afternoon.
 
 **TUNDE:** We're trying to establish whether a relief convoy passed through here recently. Four vehicles.
 
 The man thinks.
 
-**MAN:** I saw some vehicles yesterday. I can't say if they were the ones you're looking for.
+**MAN:** I saw some trucks yesterday. I cannot say if they were part of your convoy.
 
-**TUNDE:** Do you remember what they looked like?
+**TUNDE:** Do you remember how many there were or which direction they went?
 
-**MAN:** There were trucks. I was busy with customers, so I didn't pay much attention.
+**MAN:** I was serving customers. I saw them pass, but I did not count them or follow where they went.
 
 Zainab joins them.
 
-**ZAINAB:** Did you notice whether they continued along the main road or turned towards the settlement?
+**ZAINAB:** Did you notice whether they stayed on the highway or turned onto this road?
 
-**MAN:** I can't be sure. People use both roads.
+**MAN:** I can't be sure. Both roads get traffic.
 
 **ZAINAB:** That's fine. Thank you for your time.
 
