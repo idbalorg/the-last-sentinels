@@ -62,7 +62,7 @@ A file's receipt time must never be presented as its original recording time. Pr
 | 5. The Commander's Decision | Limited travel authority and separate assessment approval retained. |
 | 6. Ready to Move | Preparation leads to 07:30 departure. |
 | 7. The Road to Kordai | Six-hour journey ends at 13:30. |
-| 8. Forward Base | Patrol is en route to meet the Sentinels at Dabira Junction; no premature arrival. |
+| 8. Forward Base | Patrol has completed an initial check and is waiting at Dabira Junction when the Sentinels arrive. |
 | 9. The Last Known Point | Team reaches Dabira Junction at 16:20 and receives the separate undated audio file. |
 | 10. A Voice in the Static | The undated fragment is analysed; the team returns to base to monitor the convoy channel. |
 | 11. The Call That Should Not Exist | Live transmission is received at 18:22 while team is returning; final signal occurs at 19:18. |
