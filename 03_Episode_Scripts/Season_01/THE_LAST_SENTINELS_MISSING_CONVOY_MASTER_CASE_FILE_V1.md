@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Master Case File: The Missing Convoy
-**Document version:** 1.1  
+**Document version:** 1.2  
 **Status:** Proposed story canon for approval  
 **Season:** The Missing Convoy  
 **Setting:** Republic of Aderia  
