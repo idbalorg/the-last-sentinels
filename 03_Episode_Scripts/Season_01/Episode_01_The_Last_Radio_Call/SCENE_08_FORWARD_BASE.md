@@ -33,7 +33,7 @@ They shake hands.
 
 **IBRAHIM:** Has anyone been sent to check the last confirmed position?
 
-**ADEBISI:** A local patrol is heading back to the last confirmed position. They will meet your team there and provide a briefing.
+**ADEBISI:** A local patrol is already at the last confirmed position. They have completed an initial check and will brief your team there.
 
 **IBRAHIM:** Let's get the details.
 
@@ -63,11 +63,9 @@ He points to another marker.
 
 **ADEBISI:** I'll have someone check.
 
-**CHUKWUDI:** You mentioned a local patrol was sent out. When did they leave?
-
-**ADEBISI:** They have just left the base and are heading there now.
-
 **CHUKWUDI:** Have they sent a written report?
+
+**ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
 
 **ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
 
