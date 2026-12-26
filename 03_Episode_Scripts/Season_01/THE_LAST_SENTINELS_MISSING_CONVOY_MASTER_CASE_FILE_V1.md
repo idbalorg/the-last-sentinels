@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Master Case File: The Missing Convoy
-**Document version:** 1.0  
+**Document version:** 1.1  
 **Status:** Proposed story canon for approval  
 **Season:** The Missing Convoy  
 **Setting:** Republic of Aderia  
@@ -22,7 +22,7 @@ The audience and the Sentinels will not learn all of this at once. The writers, 
 - What evidence survives.
 - How the six Sentinels eventually establish the truth.
 
-**Important status note:** This is a proposed master case file. Its story decisions should be treated as working canon until approved. The detailed names, dates, manifest and final outcomes can be adjusted before Episode One is locked.
+**Important status note:** This is a proposed master case file. Its story decisions should be treated as working canon until approved. All personal and organisation names use Nigerian naming conventions to create familiarity for Nigerian audiences, while the people and organisations remain fictional. The detailed names, dates, manifest and final outcomes can be adjusted before Episode One is locked.
 
 ## 2. The core idea
 
@@ -40,7 +40,7 @@ This gives the season a grounded central conflict: people in powerful positions 
 
 ### Working designation
 
-**Convoy name:** Northbridge Relief Convoy  
+**Convoy name:** Unity Relief Convoy  
 **SDF movement reference:** V-D/17  
 **Status:** Proposed names. Confirm before script lock.
 
@@ -96,7 +96,7 @@ The convoy must feel like a real working movement, not a group of characters ass
 
 ### Key witness: the records custodian
 
-**Working name:** Nera Dalo  
+**Working name:** Hauwa Bukar  
 **Role:** Civilian records officer attached to the relief programme.
 
 Nera discovered inconsistencies while reconciling delivery records. She did not initially understand the full political or commercial network behind them. She copied records through an authorised process and arranged for a duplicate set to travel with the convoy to a regional oversight office.
@@ -139,7 +139,7 @@ This section contains the writers' full account. It is not the order in which th
 
 ### Before departure
 
-1. Nera Dalo identifies discrepancies in the relief programme's procurement and delivery records.
+1. Hauwa Bukar identifies discrepancies in the relief programme's procurement and delivery records.
 2. She raises the issue through the programme's oversight process.
 3. Her concerns are delayed and redirected between offices.
 4. A duplicate record set is prepared for the regional oversight office so the matter cannot be quietly removed from the original filing system.
@@ -173,7 +173,7 @@ The incident involves a small network with different levels of knowledge. Not ev
 
 ### Layer One: The commercial interest
 
-**Working organisation:** Ardent Meridian Logistics  
+**Working organisation:** Gidado Haulage and Logistics  
 **Role:** Contractor responsible for part of the relief programme's supply and transport chain.
 
 The contractor has benefited from inflated invoices, false delivery confirmations and the diversion of supplies. Exposure could lead to contract termination, financial recovery, criminal investigation and the loss of political protection.
@@ -182,7 +182,7 @@ The organisation is fictional. Its name is provisional.
 
 ### Layer Two: The administrative facilitator
 
-**Working character:** Soren Vey  
+**Working character:** Bashir Lawal  
 **Role:** Senior logistics authorisation officer within the relevant SDF support structure.
 
 Soren has access to movement documentation and administrative approvals. He uses that access to help create the route amendment and obscure the convoy's actual movement record.
@@ -193,7 +193,7 @@ His exact rank, office and authority must be checked against the Military and In
 
 ### Layer Three: The political protection
 
-**Working character:** Ministerial adviser Daren Koss  
+**Working character:** Ministerial adviser Olusegun Adebayo  
 **Role:** Adviser connected to the public programme overseeing the relief contract.
 
 Daren has helped protect the contractor because the arrangement benefits people who support his political network. He knows that financial irregularities exist and understands that the records could cause serious damage.
@@ -213,8 +213,8 @@ The intermediary should not be portrayed as representative of an entire communit
 | Actor | What they know | What they do | What they want |
 |---|---|---|---|
 | Contractor leadership | Knows the records expose serious supply and payment irregularities | Benefits from the diversion and seeks to recover or suppress the records | Protect money, contracts and influence |
-| Soren Vey | Knows the route amendment and movement record are improper | Facilitates the administrative change and later helps obscure the paper trail | Protect position and avoid exposure |
-| Daren Koss | Knows the programme is compromised and that exposure threatens political interests | Uses influence to protect the arrangement and contain scrutiny | Protect political network |
+| Bashir Lawal | Knows the route amendment and movement record are improper | Facilitates the administrative change and later helps obscure the paper trail | Protect position and avoid exposure |
+| Olusegun Adebayo | Knows the programme is compromised and that exposure threatens political interests | Uses influence to protect the arrangement and contain scrutiny | Protect political network |
 | Local intermediary | Knows part of the movement plan and the local arrangements | Assists the diversion | Financial reward, protection or both |
 | Other personnel | Have different and limited knowledge | Some follow instructions without knowing the wider purpose | Varies |
 
@@ -293,7 +293,7 @@ No one character should solve the case alone. Their work should combine.
 | End of Episode 2 | Something interrupted the convoy's movement | The interruption was part of a diversion intended to obtain the records and cargo |
 | End of Episode 3 | The cargo matters to real communities | The relief programme has been exploited for financial gain |
 | End of Episode 4 | A source knows the route changed and fears speaking | The route amendment was facilitated through compromised access |
-| End of Episode 5 | The approval trail is questionable | Soren Vey helped create the false administrative trail |
+| End of Episode 5 | The approval trail is questionable | Bashir Lawal helped create the false administrative trail |
 | End of Episode 6 | Concerns were raised before departure | Nera's records triggered the effort to intercept the convoy |
 | End of Episode 7 | Commercial and institutional interests are connected | The contractor, administrative facilitator and political protection each played different roles |
 | End of Episode 8 | The convoy's immediate fate and the core diversion are established | The wider network remains active and its full reach is still unknown |
@@ -331,21 +331,21 @@ Before Episode One is locked, confirm:
 
 | ID | Decision | Current proposal | Status |
 |---|---|---|---|
-| M-01 | Convoy designation | Northbridge Relief Convoy / V-D/17 | WORKING |
+| M-01 | Convoy designation | Unity Relief Convoy / V-D/17 | WORKING |
 | M-02 | Departure point | Kordai Logistics Depot | WORKING |
 | M-03 | Destination | Meruba Regional Distribution Centre | WORKING |
 | M-04 | Cargo | Medical, water, power, communications and relief supplies | WORKING |
 | M-05 | Hidden material | Duplicate procurement and delivery records | WORKING |
-| M-06 | Key witness | Nera Dalo, civilian records officer | WORKING |
-| M-07 | Contractor | Ardent Meridian Logistics | WORKING |
-| M-08 | Compromised SDF official | Soren Vey | WORKING |
-| M-09 | Political connection | Daren Koss, ministerial adviser | WORKING |
+| M-06 | Key witness | Hauwa Bukar, civilian records officer | WORKING |
+| M-07 | Contractor | Gidado Haulage and Logistics | WORKING |
+| M-08 | Compromised SDF official | Bashir Lawal | WORKING |
+| M-09 | Political connection | Olusegun Adebayo, ministerial adviser | WORKING |
 | M-10 | Local intermediary | Identity and motive not yet set | OPEN |
 | M-11 | Survivor and casualty outcomes | Some survivors; exact outcomes open | OPEN |
 | M-12 | Final recovery circumstances | To be designed for Episode Eight | OPEN |
 
 ---
 
-**End of Season One Master Case File V1.0**
+**End of Season One Master Case File V1.1**
 
 **Canon note:** This file proposes the hidden truth behind the missing convoy. All names and case details marked WORKING or OPEN require approval before they become locked story canon. Existing character histories, Aderia geography and SDF structure remain governed by their approved reference documents.
