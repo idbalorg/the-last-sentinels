@@ -46,18 +46,22 @@ When a conflict appears, identify the documents and details involved. Propose a 
 
 ## 3. Master season timeline
 
-Episode One now uses a working two-day sequence. Exact calendar dates and clock times remain open. Use the Missing Convoy Master Case File's Episode One working chronology as the current reference until the episode is locked.
+Episode One uses the locked working chronology in the Missing Convoy Master Case File V1.3. The calendar date is not displayed because Aderia's calendar system has not been established. Day One and Day Two with 24-hour clock times are the production reference.
 
-| Episode | Main event | Timeline status |
+| Day / time | Event | Status |
 |---|---|---|
-| 1. The Last Radio Call | Day Two: SSOG receives alert after the convoy misses its scheduled check-in; team travels to Kordai and assesses the last confirmed position | WORKING |
-| 2. No One Left Behind | Field search and first significant evidence | OPEN |
-| 3. Home Front | Family contacts and personal consequences | OPEN |
-| 4. The Informant | Bala and civilian information add a lead | OPEN |
-| 5. The Cost of Loyalty | Support records and institutional responses raise concerns | OPEN |
-| 6. The Fallen | Evidence points to an earlier warning or ignored risk | OPEN |
-| 7. The Truth | Evidence is assembled into a credible account | OPEN |
-| 8. The Last Sentinel | Immediate convoy mystery is resolved | OPEN |
+| Day One, 13:20 | Unity Relief Convoy V-D/17 departs Kordai Logistics Depot | WORKING CANON |
+| Day One, 15:35 | Last routine check-in from Dabira Junction | WORKING CANON |
+| Day One, 18:42–18:46 | Incomplete emergency transmission questions amended route; contact ends | WORKING CANON |
+| Day Two, 06:00 | Convoy misses scheduled check-in | WORKING CANON |
+| Day Two, 06:20 | Regional command alerts SSOG | WORKING CANON |
+| Day Two, 06:45 | SSOG briefing begins | WORKING CANON |
+| Day Two, 07:30–13:30 | Sentinels travel from Nambara to Kordai | WORKING CANON |
+| Day Two, 13:30–14:15 | Kordai briefing and separate approval for limited site assessment | WORKING CANON |
+| Day Two, 14:20–16:20 | Travel to Dabira Junction | WORKING CANON |
+| Day Two, 16:20–17:05 | Site assessment and review of separate undated warning fragment | WORKING CANON |
+| Day Two, 17:05–19:05 | Return to Kordai; live transmission received at 18:22 while team is en route | WORKING CANON |
+| Day Two, 19:18 | Final brief unclassified signal | WORKING CANON |
 
 **Timeline rules**
 - Record dates, times and elapsed days once selected.
@@ -65,7 +69,8 @@ Episode One now uses a working two-day sequence. Exact calendar dates and clock 
 - Account for travel time between locations.
 - Record when each transmission, report, meeting and discovery occurs.
 - Keep day/night, weather and travel conditions consistent.
-- Do not introduce exact dates in dialogue or on-screen documents until they are recorded here.
+- Do not introduce calendar dates in dialogue or on-screen documents until Aderia's calendar is defined.
+- Any change to an Episode One clock time must be reflected in the case file, screenplay and continuity review.
 
 ## 4. Location tracker
 
@@ -75,8 +80,9 @@ The Aderia World and Geography Bible is the authority for place names and geogra
 |---|---|---|---|
 | Nambara | Federal Capital District | National administration and senior SDF command context | WORKING |
 | Kordai | Veyara | Northern operational context / forward facility area | WORKING |
-| Meruba | Darsen | Regional context along the investigation | WORKING |
+| Meruba | Darsen | Regional distribution centre and destination for Unity Relief Convoy V-D/17 | WORKING |
 | Veyara-Darsen corridor | Between Veyara and Darsen | Main Season One search area | CONFIRMED |
+| Dabira Junction | Veyara-Darsen corridor, approximately two hours by road from Kordai | Last confirmed position in the convoy's movement record; not proof of where it disappeared | WORKING CANON |
 | SSOG Operational Facility | Near Nambara | Team's established operational base | WORKING |
 | Kordai Forward Operations Base | Veyara | SDF forward operating location | WORKING |
 | Aven Ridge Training Centre | Tavren | Training facility; use if story requires it | WORKING |
@@ -84,31 +90,31 @@ The Aderia World and Geography Bible is the authority for place names and geogra
 **Location rules**
 - Confirm the exact scene location before drafting.
 - Distinguish a city, military facility, community and point on a route.
-- Add new towns and bases to the geography reference before using them repeatedly.
-- Treat the current Aderia map as a working reference, not a precise navigational map.
+- Dabira Junction is a small route junction, not a new city or region.
+- The current Aderia map is a working reference, not a precise navigational map.
 - Keep recurring room, base and vehicle layouts consistent.
 
 ## 5. Missing convoy master case file
 
-These details are intentionally open until agreed. Once decided, record them here and use the same facts in every episode.
+The Missing Convoy Master Case File V1.3 is the controlling reference for Episode One case facts.
 
 | Case element | Current position | Status |
 |---|---|---|
-| Convoy designation / name | Not assigned | OPEN |
-| Date of departure | Not assigned | OPEN |
-| Departure point | Not confirmed | OPEN |
-| Intended destination | Not confirmed | OPEN |
-| Official route | Veyara-Darsen corridor; exact route open | WORKING |
-| Actual route | Unknown | OPEN |
-| Cargo and purpose | Not defined | OPEN |
-| Personnel manifest | Not defined | OPEN |
-| Escort / support arrangements | Not defined | OPEN |
-| Last verified position | Not established | OPEN |
-| Distress transmission | Brief and incomplete; wording not written | WORKING |
-| Official explanation | Not established | OPEN |
-| Actual cause | To be revealed | OPEN |
-| Survivors and casualties | Not established | OPEN |
-| Final outcome | Must be resolved by Episode Eight | CONFIRMED |
+| Convoy designation | Unity Relief Convoy V-D/17 | WORKING CANON |
+| Departure point | Kordai Logistics Depot | WORKING CANON |
+| Intended destination | Meruba Regional Distribution Centre | WORKING CANON |
+| Official route | Veyara-Darsen corridor | WORKING CANON |
+| Last verified position | Dabira Junction, approximately two hours by road from Kordai | WORKING CANON |
+| Cargo and purpose | Relief, medical, water, power and communications supplies | WORKING CANON |
+| Hidden material | Duplicate procurement and delivery records in sealed case | WORKING CANON |
+| Personnel manifest | Four vehicles, eleven people; names and roles in case file | WORKING CANON |
+| Distress transmission | Day One, 18:42–18:46 | WORKING CANON |
+| Missed scheduled check-in | Day Two, 06:00 | WORKING CANON |
+| Separate warning fragment | Received by Kordai Base at 16:38 Day Two; original recording time unknown | WORKING CANON |
+| Later live transmission | Received at 18:22 Day Two on convoy's assigned channel; sender unauthenticated | WORKING CANON |
+| Final brief signal | Received at 19:18 Day Two; no intelligible message | WORKING CANON |
+| Convoy fate | All eleven ultimately located alive by end of Episode Eight; two remain unaccounted for until finale | WORKING CANON |
+| Final cargo / records outcome | Partly recovered; duplicate records recovered or reconstructed with corroboration | WORKING CANON |
 
 Separate the official account from what actually happened. Track who created, changed, approved, transmitted or received each relevant record. Every major clue needs a credible source and route into the team's possession.
 
@@ -299,18 +305,15 @@ Complete before an episode is approved for production.
 
 | ID | Decision needed | Why it matters | Target stage | Status |
 |---|---|---|---|---|
-| D-01 | Convoy designation, purpose and cargo | Defines stakes and evidence | Before Episode 1 lock | OPEN |
-| D-02 | Personnel manifest and escort | Determines who is missing and who can testify | Before Episode 1 lock | OPEN |
-| D-03 | Departure point, destination and route | Controls geography and timeline | Before Episode 1 lock | OPEN |
-| D-04 | Distress transmission wording and technical details | Central Episode 1 evidence | Before Episode 1 lock | OPEN |
-| D-05 | Actual sequence of events during disappearance | Ensures a consistent mystery solution | Before Episode 2 lock | OPEN |
-| D-06 | Survivor and casualty outcomes | Affects emotional and plot continuity | Before Episode 2 lock | OPEN |
-| D-07 | Civilian source's knowledge and risk | Makes Episode 4 credible | Before Episode 4 lock | OPEN |
-| D-08 | Altered or omitted support record | Central institutional clue | Before Episode 5 lock | OPEN |
-| D-09 | Earlier warning and recipient | Supports Episode 6 reveal | Before Episode 6 lock | OPEN |
-| D-10 | First confirmed link to wider network | Controls Episode 7 reveal | Before Episode 7 lock | OPEN |
-| D-11 | Final evidence and convoy resolution | Closes central story | Before Episode 8 lock | OPEN |
-| D-12 | Final Season One hook | Opens next story without weakening finale | Before Episode 8 lock | OPEN |
+| D-01 | Identity, motive and role of the local intermediary | Controls the civilian side of the diversion | Before Episode 4 script lock | OPEN |
+| D-02 | Exact physical sequence of the convoy diversion | Ensures the mystery has a consistent solution | Before Episode 2 script lock | OPEN |
+| D-03 | Which two convoy personnel remain unaccounted for until the finale | Controls witness availability and emotional stakes | Before Episode 2 script lock | OPEN |
+| D-04 | Locations where survivors and cargo are found | Controls travel and episode continuity | Before relevant episode lock | OPEN |
+| D-05 | Evidence needed to prove each actor's role | Prevents one convenient document from solving the conspiracy | Before Episode 7 script lock | OPEN |
+| D-06 | Exact SDF rank and office held by Bashir Lawal | Must match the institutional bible | Before his first on-screen appearance | OPEN |
+| D-07 | Exact calendar date and Aderian calendar notation | Only needed if a calendar date appears on screen | Before production lock if shown | DEFERRED |
+
+**Resolved Episode One decisions:** Convoy designation, destination, four-vehicle/eleven-person manifest, Dabira Junction, two-day clock chronology and four separate radio events are recorded in the Missing Convoy Master Case File V1.3. Do not reopen these without a documented continuity change.
 
 ## 15. Maintenance procedure
 
