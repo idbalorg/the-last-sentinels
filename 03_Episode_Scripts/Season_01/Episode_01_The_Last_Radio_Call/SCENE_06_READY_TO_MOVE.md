@@ -1,8 +1,10 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 6: Ready to Move
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG EQUIPMENT AND PREPARATION ROOM – MORNING
@@ -39,7 +41,7 @@ Zainab approaches Ibrahim with the map.
 
 **ZAINAB:** Understood.
 
-**CHUKWUDI:** I've reviewed the available movement information. The original route is clear enough, but we still don't have the destination for the later movement update.
+**CHUKWUDI:** I've reviewed the available movement information. The original route is clear enough, but the amended movement sheet does not clearly identify the approved destination or provide its supporting authorisation.
 
 **IBRAHIM:** Keep the original route as our reference. We'll update our assessment when we have verified information.
 
