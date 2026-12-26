@@ -1,11 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 5: The Commander's Decision
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 07:20, early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
