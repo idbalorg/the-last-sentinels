@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 7: The Road to Kordai
 **Location:** Nambara to Kordai, Veyara Region  
@@ -13,7 +13,7 @@ Two SDF transport vehicles travel along a highway heading north from Nambara.
 
 The landscape gradually changes. The busy outskirts of the capital give way to open countryside, scattered settlements and wide stretches of savannah. Traders arrange goods at roadside shops. Farmers move along the roadside with their produce.
 
-### INT. LEAD SDF VEHICLE – MOVING – MORNING
+### INT. LEAD SDF VEHICLE – MOVING – LATE MORNING
 
 Ibrahim sits in the front passenger seat. Chukwudi sits beside him, reviewing the route information. Musa and Tunde sit behind them.
 
@@ -25,11 +25,11 @@ The radio crackles.
 
 **TAMUNO (V.O.):** Good. I just wanted to confirm that the equipment is still behaving itself.
 
-**TUNDE:** Tell it to behave when we need it. That's when we'll know.
+**TUNDE:** It can behave now. I would prefer not to negotiate with it when we need help.
 
 Musa looks out through the window.
 
-**MUSA:** Kordai has changed since I was last there.
+**MUSA:** I haven't been through Kordai in a while. The approach looks busier than I remember.
 
 **CHUKWUDI:** For better or worse?
 
@@ -37,11 +37,11 @@ Musa looks out through the window.
 
 **IBRAHIM:** How much farther to the forward base?
 
-**CHUKWUDI:** Several hours, sir. The road conditions will determine the exact time. I'll update you as we get closer.
+**CHUKWUDI:** We have covered most of the journey. The forward base is expecting us early afternoon, assuming the road stays clear.
 
 **IBRAHIM:** Keep monitoring the route.
 
-### INT. SECOND SDF VEHICLE – MOVING – MORNING
+### INT. SECOND SDF VEHICLE – MOVING – LATE MORNING
 
 Zainab sits beside Tamuno.
 
@@ -61,7 +61,7 @@ Zainab sits beside Tamuno.
 
 Tamuno smiles and returns to his screen.
 
-### EXT. NORTHERN HIGHWAY – LATER
+### EXT. NORTHERN HIGHWAY – EARLY AFTERNOON
 
 The vehicles pass a small settlement. A roadside sign reads: **KORDAI REGION – 42 KM**.
 
