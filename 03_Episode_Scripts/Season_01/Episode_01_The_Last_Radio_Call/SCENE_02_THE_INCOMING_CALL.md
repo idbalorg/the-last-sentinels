@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 2: The Incoming Call
 **Location:** SSOG Operational Facility, Nambara  
@@ -13,15 +13,15 @@ The six Sentinels enter. A large digital display shows northern Aderia. An SDF D
 
 **IBRAHIM:** What have we got?
 
-**DUTY OFFICER:** An emergency transmission from a relief convoy. It came in last night. They were travelling from Kordai towards Meruba. We lost contact during their last scheduled check-in.
+**DUTY OFFICER:** An emergency transmission from Unity Relief Convoy V-D/17 came in yesterday evening. The convoy had departed Kordai that afternoon and was travelling towards Meruba. It missed its next scheduled check-in this morning.
 
 **CHUKWUDI:** How long have they been overdue?
 
-**DUTY OFFICER:** Their next check-in was expected earlier this morning. Nothing since.
+**DUTY OFFICER:** Their next check-in was due this morning. No contact has been confirmed since the emergency transmission.
 
 **IBRAHIM:** How many vehicles?
 
-**DUTY OFFICER:** The movement record lists four vehicles. Three carrying relief supplies and one escort vehicle.
+**DUTY OFFICER:** The movement record lists four vehicles: three carrying relief supplies and one escort vehicle. The passenger and driver list is still being verified.
 
 Zainab studies the map.
 
@@ -47,7 +47,9 @@ The signal breaks. A faint voice returns.
 
 Static. Silence.
 
-**TUNDE:** That's all?
+**TUNDE:** Did they sound injured? Was anyone asking for help?
+
+**DUTY OFFICER:** The recording doesn't tell us, sir.
 
 **DUTY OFFICER:** That's the complete transmission received by the regional station.
 
@@ -83,7 +85,7 @@ Tamuno connects his workstation.
 
 **CHUKWUDI:** Especially if the change didn't come through the proper channel.
 
-**IBRAHIM:** We don't know that yet. Let's establish what happened before we decide what it means.
+**IBRAHIM:** We don't know that yet. Keep the possibilities open. First, establish exactly what was said and when.
 
 He turns to Tamuno.
 
