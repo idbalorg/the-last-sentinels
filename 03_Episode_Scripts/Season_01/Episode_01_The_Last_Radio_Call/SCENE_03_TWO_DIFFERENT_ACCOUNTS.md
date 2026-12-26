@@ -1,11 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 3: Two Different Accounts
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning, moments after Scene 2
+**Time:** 07:00, early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
@@ -91,7 +91,7 @@ He turns to the Duty Officer.
 
 **IBRAHIM:** How far is the last confirmed position from Kordai?
 
-**DUTY OFFICER:** Approximately two hours by road, depending on conditions.
+**DUTY OFFICER:** Dabira Junction, approximately two hours by road from Kordai under normal conditions.
 
 **CHUKWUDI:** We should request the full movement authorisation trail before we leave.
 
