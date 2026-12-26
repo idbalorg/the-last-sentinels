@@ -1,97 +1,133 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.2
+### Complete Screenplay Draft – Version 1.3
 
-**Status:** Revised working draft. Two-day timeline and radio chronology aligned; pending user review and production sign-off.
+**Status:** Revised working draft. All 11 scenes revised and synchronised. Two-day timeline, deployment authority, patrol movement and radio chronology aligned. Pending user review and production sign-off.
 
 ---
 
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
-
 ## Scene 1: Before the Briefing
-**Location:** SSOG Operational Facility, near Nambara  
+**Location:** Sentinel Special Operations Group (SSOG) Operational Facility, near Nambara  
 **Day:** Two  
 **Time:** Early morning
 
-### INT. SSOG OPERATIONAL FACILITY – COMMON AREA – MORNING
+### INT. SSOG OPERATIONAL FACILITY – COMMON AREA – EARLY MORNING
 
-The facility is beginning to stir. The six members of the Sentinel Special Operations Group are already in the common area, preparing for the day.
+The facility is awake before the sun has fully risen.
 
-TUNDE notices TAMUNO checking a portable radio.
+A kettle clicks off in the corner. Boots move along the corridor. Somewhere beyond the common area, a vehicle engine turns over.
 
-**TUNDE:** You talk to that radio more than you talk to the rest of us.
+The six members of the Sentinel Special Operations Group are preparing for the day. This is familiar routine. No one needs to explain their part to the others.
 
-**TAMUNO:** The radio listens better.
+CHUKWUDI sits at a table, reviewing the day's duty schedule. He notices that IBRAHIM's name has been added to an early command briefing.
 
-CHUKWUDI looks up from the day's paperwork.
+**CHUKWUDI:** Sir, they have moved your briefing forward.
 
-**CHUKWUDI:** Can both of you save the comedy until after the checks?
+IBRAHIM, checking a folder beside him, looks up.
 
-MUSA gives them a quiet look.
+**IBRAHIM:** Who requested it?
 
-**MUSA:** Finish what you're doing. We have work to do.
+**CHUKWUDI:** Operations. The message came in a few minutes ago. No details attached.
 
-ZAINAB checks the communications test readings on a nearby screen. She notices an inconsistency.
+Across the room, TAMUNO tests a portable radio. He turns the volume down as TUNDE walks past carrying two cups.
 
-**ZAINAB:** Tamuno, this reading doesn't match the last test.
+**TUNDE:** One day, that thing will answer you.
 
-Tamuno comes over and checks the display.
+**TAMUNO:** It would still give me a more useful conversation than you do.
 
-**TAMUNO:** You're right. Let me run it again.
+Tunde hands one cup to MUSA.
 
-He checks the equipment and adjusts the connection.
+**TUNDE:** Don't encourage him. He's been like this since yesterday.
 
-IBRAHIM enters. The team's conversation settles.
+Musa accepts the cup without looking up from the equipment he is checking.
 
-**IBRAHIM:** Everything ready?
+**MUSA:** Then stop giving him an audience.
 
-**TAMUNO:** I'm checking one irregular reading, sir.
+Tunde smiles and moves on.
 
-**IBRAHIM:** Make sure the communications equipment is properly checked. I don't want surprises in the field.
+At a nearby workstation, ZAINAB reviews a communications test log. She compares two entries, then looks towards Tamuno.
+
+**ZAINAB:** Tamuno, did you change the test channel last night?
+
+**TAMUNO:** No. Same channel, same settings.
+
+She turns the screen towards him.
+
+**ZAINAB:** The log shows a different channel on the second entry.
+
+Tamuno checks it. His expression becomes more focused.
+
+**TAMUNO:** That's not from my test. I'll check the equipment record.
+
+**ZAINAB:** Don't assume it's an equipment fault until you've checked the source.
+
+**TAMUNO:** I wasn't going to.
+
+Ibrahim closes his folder.
+
+**IBRAHIM:** Record the discrepancy. We can look at it after the briefing.
+
+A DUTY OFFICER appears at the doorway.
+
+**DUTY OFFICER:** Captain Danjuma. Operations room. Now, sir.
+
+Ibrahim stands.
+
+**IBRAHIM:** What's happened?
+
+**DUTY OFFICER:** A relief convoy missed its scheduled check-in this morning. There was also an emergency transmission last night. Regional command wants your team briefed.
+
+The room becomes quiet.
+
+**CHUKWUDI:** Do we know where the convoy was last seen?
+
+**DUTY OFFICER:** Not yet, sir. The details are being assembled.
+
+Tunde puts his cup down.
+
+**TUNDE:** Do we know how many people are on board?
+
+**DUTY OFFICER:** The passenger and driver list is being requested.
+
+Ibrahim looks around the room. The team's routine has ended.
+
+**IBRAHIM:** Bring your field equipment. Take the communications discrepancy with you, Tamuno. We will establish what matters when we have the full briefing.
 
 **TAMUNO:** Understood.
 
-Ibrahim looks around at the team.
+Musa secures the last item in his kit. Zainab closes the log. Chukwudi takes the duty schedule with him.
 
-**IBRAHIM:** Once the checks are complete, get ready. We may have a busy day.
+The six move out together.
 
-A DUTY OFFICER enters.
+### INT. SSOG OPERATIONAL FACILITY – CORRIDOR – CONTINUOUS
 
-**DUTY OFFICER:** Captain Danjuma, you're needed in the operations room. We've received an emergency transmission.
+They walk towards the operations room.
 
-Ibrahim's expression changes.
+**TUNDE:** A relief convoy. Let's hope they're just delayed.
 
-**IBRAHIM:** What kind of transmission?
+**ZAINAB:** We should prepare for more than one possibility.
 
-**DUTY OFFICER:** Details are coming through, sir.
+Ibrahim keeps walking.
 
-Ibrahim turns to the team.
+**IBRAHIM:** We don't decide what happened before we have the facts.
 
-**IBRAHIM:** Let's go.
-
-The six move together towards the operations room.
-
-The camera holds on the communications equipment. A faint burst of static comes through the radio.
+The team enters the operations room.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 1
 
 ### Production notes
-- Establish all six Sentinels together as an experienced team.
-- Keep the facility practical and believable.
-- Use approved character master references and the fictional SDF uniform design.
-- The humour should be light and familiar, showing trust without making the team seem careless.
-- End with a faint radio static cue that leads into the emergency transmission in Scene 2.
+- Establish the six Sentinels as an experienced team whose routine and working relationships are already familiar.
+- Keep the humour brief and natural. It should show trust, not make the team appear careless.
+- Give each principal character a distinct action: Chukwudi notices the schedule change; Tamuno checks the radio; Zainab identifies the log discrepancy; Tunde asks about the people aboard; Musa completes his equipment check; Ibrahim takes command.
+- The communications-log discrepancy is a small detail to carry forward. Do not imply sabotage or explain it yet.
+- The emergency transmission occurred on Day One evening. The convoy missed its next scheduled check-in on Day Two morning.
+- Use approved character master references and the fictional SDF uniform design. Keep the facility practical and believable.
 
-> Editorial note: This file reconstructs the approved Scene 1 draft from the established scene direction and dialogue beats. Review against the original chat draft if exact line-for-line recovery is required.
-
+> Editorial note: The earlier Scene 1 was reconstructed from the approved scene direction and dialogue beats available in the conversation. This revision develops that reconstruction; it is not a recovered verbatim copy of the original chat draft.
 
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 2: The Incoming Call
 **Location:** SSOG Operational Facility, Nambara  
@@ -104,15 +140,15 @@ The six Sentinels enter. A large digital display shows northern Aderia. An SDF D
 
 **IBRAHIM:** What have we got?
 
-**DUTY OFFICER:** An emergency transmission from a relief convoy. It came in last night. They were travelling from Kordai towards Meruba. We lost contact during their last scheduled check-in.
+**DUTY OFFICER:** An emergency transmission from Unity Relief Convoy V-D/17 came in yesterday evening. The convoy had departed Kordai that afternoon and was travelling towards Meruba. It missed its next scheduled check-in this morning.
 
 **CHUKWUDI:** How long have they been overdue?
 
-**DUTY OFFICER:** Their next check-in was expected earlier this morning. Nothing since.
+**DUTY OFFICER:** Their next check-in was due this morning. No contact has been confirmed since the emergency transmission.
 
 **IBRAHIM:** How many vehicles?
 
-**DUTY OFFICER:** The movement record lists four vehicles. Three carrying relief supplies and one escort vehicle.
+**DUTY OFFICER:** The movement record lists four vehicles: three carrying relief supplies and one escort vehicle. The passenger and driver list is still being verified.
 
 Zainab studies the map.
 
@@ -138,7 +174,9 @@ The signal breaks. A faint voice returns.
 
 Static. Silence.
 
-**TUNDE:** That's all?
+**TUNDE:** Did they sound injured? Was anyone asking for help?
+
+**DUTY OFFICER:** The recording doesn't tell us, sir.
 
 **DUTY OFFICER:** That's the complete transmission received by the regional station.
 
@@ -174,7 +212,7 @@ Tamuno connects his workstation.
 
 **CHUKWUDI:** Especially if the change didn't come through the proper channel.
 
-**IBRAHIM:** We don't know that yet. Let's establish what happened before we decide what it means.
+**IBRAHIM:** We don't know that yet. Keep the possibilities open. First, establish exactly what was said and when.
 
 He turns to Tamuno.
 
@@ -203,11 +241,7 @@ Everyone turns.
 - Do not show the convoy yet. Let the audience imagine what happened.
 - End on Tamuno's discovery.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 3: Two Different Accounts
 **Location:** SSOG Operational Facility, Nambara  
@@ -226,7 +260,9 @@ The recording cuts. A second voice comes through, faint and distorted.
 
 The recording ends.
 
-**TAMUNO:** That's interesting.
+Tamuno listens again, this time without looking at the screen. He writes down the words before replaying the clip.
+
+**TAMUNO:** There's a second speaker.
 
 **IBRAHIM:** What did you find?
 
@@ -244,7 +280,7 @@ He plays it again.
 
 **IBRAHIM:** Can you establish where that instruction came from?
 
-**TAMUNO:** Not from this audio alone. I need the transmission logs and the original movement record.
+**TAMUNO:** Not from this audio alone. I need the original transmission file, the station logs and the movement record. A voice on a recording isn't enough to identify its source.
 
 Chukwudi opens the movement summary.
 
@@ -258,13 +294,13 @@ Chukwudi scrolls.
 
 **IBRAHIM:** By whom?
 
-**CHUKWUDI:** The record shows regional logistics authorisation. But the destination field is blank.
+**CHUKWUDI:** The record attributes the amendment to regional logistics authorisation. But the destination field is blank, and the supporting approval isn't attached.
 
 **MUSA:** A change of route without a destination?
 
 **CHUKWUDI:** That's what the record says.
 
-**TUNDE:** So they left Kordai, received a new instruction, and then disappeared.
+**TUNDE:** So they left Kordai, questioned a route change, and now nobody can reach them.
 
 **ZAINAB:** We don't know that they followed the instruction.
 
@@ -318,11 +354,7 @@ He turns to the Duty Officer.
 - Let tension come from pauses and expressions, not exaggerated reactions.
 - Focus on the mismatch between the audio and the official record.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 4: What We Know
 **Location:** SSOG Operational Facility, Nambara  
@@ -361,15 +393,15 @@ Ibrahim stands before the display. The others gather around the operations table
 
 **IBRAHIM:** Keep working on it. Don't force a conclusion from incomplete audio.
 
-**IBRAHIM:** Tunde. Medical and civilian considerations.
+**IBRAHIM:** Tunde. What do we need to prepare for?
 
-**TUNDE:** We have no confirmed casualties, no medical request and no indication of the condition of anyone in the convoy. But if they've been stranded since their last transmission, we should prepare for injuries, dehydration and people who may need urgent medical attention.
+**TUNDE:** We have no confirmed casualties or medical request. We don't know the condition of the drivers, escort personnel or relief workers. I'll prepare for injuries, dehydration and anyone who may need urgent care. We should also get the passenger list before we leave.
 
 **IBRAHIM:** Agreed.
 
 Musa steps towards the map.
 
-**MUSA:** The last confirmed position is not a settlement. There are a few smaller communities in that stretch, but much of the road is isolated.
+**MUSA:** The last confirmed position is outside the main settlements. There are smaller communities along that stretch, but long gaps between them. If the convoy stopped, someone may have seen it. That doesn't mean they will know what happened.
 
 **ZAINAB:** Could someone from those communities have seen the convoy?
 
@@ -399,7 +431,7 @@ The Duty Officer approaches with a printed communication summary.
 
 The Duty Officer leaves.
 
-**IBRAHIM:** We have enough to prepare. Not enough to explain what happened. Let's get ready.
+**IBRAHIM:** We have enough to prepare. We do not have enough to explain what happened. Keep those two things separate.
 
 **CUT TO BLACK.**
 
@@ -412,11 +444,7 @@ The Duty Officer leaves.
 - Let missing information create tension.
 - Do not introduce a confirmed enemy, attack or conspiracy yet.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 5: The Commander's Decision
 **Location:** SSOG Operational Facility, Nambara  
@@ -441,7 +469,7 @@ The Duty Officer returns.
 
 **IBRAHIM:** Understood, sir. But the convoy is overdue, and we have an incomplete distress transmission.
 
-**REGIONAL COMMANDER (V.O.):** Your unit is not to make an independent deployment based on an unverified recording. Wait for further instructions.
+**REGIONAL COMMANDER (V.O.):** Your unit is not authorised to deploy independently on the strength of an unverified recording. Remain at the facility and wait for further instructions.
 
 Ibrahim pauses.
 
@@ -453,7 +481,7 @@ The line goes silent.
 
 **TUNDE:** So, we're waiting?
 
-**IBRAHIM:** We're not going to ignore an order. But we're not going to sit here doing nothing either.
+**IBRAHIM:** We will follow the order. We can still prepare, preserve the evidence and request a limited assessment through the proper channel.
 
 He gives the team tasks.
 
@@ -487,7 +515,7 @@ He gives the team tasks.
 
 The Duty Officer returns with a new message on the command terminal.
 
-**DUTY OFFICER:** Sir, regional command has amended its instruction. Your team is authorised to proceed to Kordai for a limited initial assessment and to coordinate with the forward base. Any further field action will require confirmation from the regional commander.
+**DUTY OFFICER:** Sir, regional command has amended its instruction. Your team is authorised to travel to Kordai, coordinate with the forward base and prepare for a limited initial assessment. Do not proceed beyond Kordai without separate approval.
 
 Ibrahim reads the message carefully.
 
@@ -495,7 +523,7 @@ Ibrahim reads the message carefully.
 
 **CHUKWUDI:** Understood, sir.
 
-**IBRAHIM:** Nobody is to turn an assumption into a fact. We don't know what happened to that convoy. We owe them the truth, not a story we've invented.
+**IBRAHIM:** We have permission to reach Kordai, not permission to do whatever we think is necessary. We stay within the written limits. Nobody turns an assumption into a fact.
 
 The Duty Officer returns to the display.
 
@@ -527,11 +555,7 @@ He studies the document.
 - The team's preparation should feel professional and coordinated.
 - The missing attachment is a clue. Do not explain it yet.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 6: Ready to Move
 **Location:** SSOG Operational Facility, Nambara  
@@ -550,7 +574,7 @@ Ibrahim enters.
 
 **MUSA:** Equipment is being checked. Nothing outstanding so far.
 
-**TUNDE:** Medical supplies are ready. I've added extra water and emergency treatment supplies.
+**TUNDE:** Medical supplies are ready. I've added extra water, basic trauma supplies and enough to stabilise someone until we can get them proper care.
 
 **IBRAHIM:** Good.
 
@@ -566,7 +590,7 @@ A brief laugh.
 
 Zainab approaches Ibrahim with the map.
 
-**ZAINAB:** I've marked the last confirmed position and the nearby settlements. There are a few places where we may be able to obtain information about the convoy.
+**ZAINAB:** I've marked the last confirmed position and nearby settlements. I'll keep possible witness locations separate from verified sightings.
 
 **IBRAHIM:** Good. Keep those locations separate from confirmed sightings. We don't know whether anyone has seen the convoy.
 
@@ -615,11 +639,7 @@ He gets into the vehicle. The engines start. The vehicles move out.
 - Let the humour feel natural. The team should look comfortable around one another.
 - Avoid an unnecessarily long action montage.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 7: The Road to Kordai
 **Location:** Nambara to Kordai, Veyara Region  
@@ -632,7 +652,7 @@ Two SDF transport vehicles travel along a highway heading north from Nambara.
 
 The landscape gradually changes. The busy outskirts of the capital give way to open countryside, scattered settlements and wide stretches of savannah. Traders arrange goods at roadside shops. Farmers move along the roadside with their produce.
 
-### INT. LEAD SDF VEHICLE – MOVING – MORNING
+### INT. LEAD SDF VEHICLE – MOVING – LATE MORNING
 
 Ibrahim sits in the front passenger seat. Chukwudi sits beside him, reviewing the route information. Musa and Tunde sit behind them.
 
@@ -644,11 +664,11 @@ The radio crackles.
 
 **TAMUNO (V.O.):** Good. I just wanted to confirm that the equipment is still behaving itself.
 
-**TUNDE:** Tell it to behave when we need it. That's when we'll know.
+**TUNDE:** It can behave now. I would prefer not to negotiate with it when we need help.
 
 Musa looks out through the window.
 
-**MUSA:** Kordai has changed since I was last there.
+**MUSA:** I haven't been through Kordai in a while. The approach looks busier than I remember.
 
 **CHUKWUDI:** For better or worse?
 
@@ -656,11 +676,11 @@ Musa looks out through the window.
 
 **IBRAHIM:** How much farther to the forward base?
 
-**CHUKWUDI:** Several hours, sir. The road conditions will determine the exact time. I'll update you as we get closer.
+**CHUKWUDI:** We have covered most of the journey. The forward base is expecting us early afternoon, assuming the road stays clear.
 
 **IBRAHIM:** Keep monitoring the route.
 
-### INT. SECOND SDF VEHICLE – MOVING – MORNING
+### INT. SECOND SDF VEHICLE – MOVING – LATE MORNING
 
 Zainab sits beside Tamuno.
 
@@ -680,7 +700,7 @@ Zainab sits beside Tamuno.
 
 Tamuno smiles and returns to his screen.
 
-### EXT. NORTHERN HIGHWAY – LATER
+### EXT. NORTHERN HIGHWAY – EARLY AFTERNOON
 
 The vehicles pass a small settlement. A roadside sign reads: **KORDAI REGION – 42 KM**.
 
@@ -723,11 +743,7 @@ The vehicles turn towards the SDF forward base. The camera remains on the city a
 - Maintain vehicle and character continuity.
 - Use the radio exchange to reinforce the team's familiarity.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
@@ -760,7 +776,7 @@ They shake hands.
 
 **IBRAHIM:** Has anyone been sent to check the last confirmed position?
 
-**ADEBISI:** A local patrol was assigned to make an initial assessment. They haven't reported anything conclusive.
+**ADEBISI:** A local patrol reached the last confirmed position shortly before your arrival. They found no vehicle or reliable sign of the convoy. They're waiting there and can brief your team.
 
 **IBRAHIM:** Let's get the details.
 
@@ -794,9 +810,9 @@ He points to another marker.
 
 **ADEBISI:** This morning.
 
-**CHUKWUDI:** Have they made contact?
+**CHUKWUDI:** Have they sent a written report?
 
-**ADEBISI:** They checked in once. They're still moving towards the last confirmed position. I'll direct them to meet your team there.
+**ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
 
 **MUSA:** Did they report anything unusual along the road?
 
@@ -818,11 +834,11 @@ He points to another marker.
 
 Adebisi nods.
 
-**ADEBISI:** I'll request confirmation for your team to inspect the last confirmed position.
+**ADEBISI:** Your written authority only covers travel to Kordai and coordination with this base. I'll request separate approval for the limited assessment.
 
-Adebisi checks his phone. A few moments later, he receives a message.
+Adebisi makes the request. A few moments later, a reply arrives.
 
-**ADEBISI:** Regional command has approved a limited assessment of that location. Stay within the assigned corridor and report any new findings before taking further action.
+**ADEBISI:** Regional command has approved a limited assessment of the last confirmed position. Stay within the assigned corridor. Report your findings before taking any further action.
 
 **IBRAHIM:** Understood. We'll keep to that scope.
 
@@ -838,11 +854,7 @@ The six gather around the map. The last confirmed position remains highlighted.
 - Show the contrast between the busy civilian city and the focused atmosphere inside the base.
 - The passenger list and patrol report are important information to follow up.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 9: The Last Known Point
 **Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
@@ -863,7 +875,15 @@ The vehicles pull over.
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
-The six Sentinels step out. A local patrol vehicle is parked a short distance away. Its personnel have arrived ahead of the team and are speaking with a few people near the roadside stalls. A narrow secondary road branches away from the main highway.
+The six Sentinels step out. The local patrol vehicle is parked beside the junction. Two patrol personnel approach to brief Ibrahim while the third remains with the vehicle. A narrow secondary road branches away from the main highway.
+
+**PATROL SERGEANT:** We checked the junction and spoke to a few people nearby. Nothing confirms the convoy came through here.
+
+**IBRAHIM:** Any vehicle tracks or obstruction?
+
+**PATROL SERGEANT:** Nothing we can reliably connect to the convoy. The road has regular traffic.
+
+Musa looks towards the narrow secondary road.
 
 **MUSA:** This road leads towards the smaller settlements.
 
@@ -875,25 +895,25 @@ The six Sentinels step out. A local patrol vehicle is parked a short distance aw
 
 Tunde approaches a middle-aged MAN arranging bottled water at a roadside stall.
 
-**TUNDE:** Good morning.
+**TUNDE:** Good afternoon.
 
-**MAN:** Good morning, officer.
+**MAN:** Good afternoon.
 
 **TUNDE:** We're trying to establish whether a relief convoy passed through here recently. Four vehicles.
 
 The man thinks.
 
-**MAN:** I saw some vehicles yesterday. I can't say if they were the ones you're looking for.
+**MAN:** I saw some trucks yesterday. I cannot say if they were part of your convoy.
 
-**TUNDE:** Do you remember what they looked like?
+**TUNDE:** Do you remember how many there were or which direction they went?
 
-**MAN:** There were trucks. I was busy with customers, so I didn't pay much attention.
+**MAN:** I was serving customers. I saw them pass, but I did not count them or follow where they went.
 
 Zainab joins them.
 
-**ZAINAB:** Did you notice whether they continued along the main road or turned towards the settlement?
+**ZAINAB:** Did you notice whether they stayed on the highway or turned onto this road?
 
-**MAN:** I can't be sure. People use both roads.
+**MAN:** I can't be sure. Both roads get traffic.
 
 **ZAINAB:** That's fine. Thank you for your time.
 
@@ -953,11 +973,7 @@ The team gathers around him. The recording continues, but the voice is swallowed
 - The civilian witness must be uncertain.
 - The final radio message should be brief and unsettling.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 10: A Voice in the Static
 **Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
@@ -1012,7 +1028,7 @@ Tamuno checks the file information.
 
 Ibrahim nods.
 
-**IBRAHIM:** Both possibilities stay open.
+**IBRAHIM:** Both possibilities stay open. We preserve the recording as received and ask the base for the transfer details.
 
 **IBRAHIM:** Preserve that recording. I want the original file and its transfer history.
 
@@ -1030,7 +1046,7 @@ A radio crackles.
 
 **IBRAHIM:** What kind of update?
 
-**CAPTAIN ADEBISI (V.O.):** It's about the convoy's communication channel. You'll need to hear it here.
+**CAPTAIN ADEBISI (V.O.):** A new transmission has just come through on the convoy's assigned channel. It was received while your team was at the junction. I want you to hear it at the base.
 
 Ibrahim looks at the team.
 
@@ -1048,11 +1064,7 @@ The Sentinels move towards their vehicles. Tamuno saves the recording and secure
 - Show Tamuno carefully preserving the recording rather than magically recovering everything.
 - The timestamp problem is an investigative clue, not proof of wrongdoing.
 
-
 ---
-
-# THE LAST SENTINELS
-**Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 11: The Call That Should Not Exist
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
@@ -1065,7 +1077,7 @@ The six Sentinels return to the operations room. Captain Adebisi stands beside t
 
 **IBRAHIM:** You said there was another update.
 
-**ADEBISI:** Yes. It came through the convoy's assigned communication channel.
+**ADEBISI:** Yes. It was received while your vehicles were returning from the junction. The operator recorded it immediately.
 
 Tamuno moves towards the console.
 
@@ -1079,7 +1091,7 @@ The communications operator plays the recording. Static fills the room.
 
 Everyone looks towards the speaker.
 
-**UNKNOWN VOICE (V.O.):** We have received your message. Do not send anyone along the approved route.
+**UNKNOWN VOICE (V.O.):** We received your message. Do not send anyone along the route listed in the movement record.
 
 The transmission breaks. A few seconds of static follow. Then the voice returns.
 
@@ -1091,13 +1103,13 @@ Silence.
 
 **TUNDE:** Did they just say not to trust the movement record?
 
-**CHUKWUDI:** When was this received?
+**CHUKWUDI:** Was the transmission live, or was this another forwarded recording?
 
-**ADEBISI:** While your team was returning from the last confirmed position.
+**ADEBISI:** Live. The operator received it while your team was on the road back here.
 
 Tamuno checks the recording details.
 
-**TAMUNO:** The transmission came through the convoy's assigned channel.
+**TAMUNO:** It came through the channel assigned to the convoy. That confirms the channel used, not the identity or location of the sender.
 
 **ZAINAB:** Can we confirm it came from one of their vehicles?
 
@@ -1137,7 +1149,7 @@ Ibrahim studies the map.
 
 **ADEBISI:** Understood.
 
-**IBRAHIM:** We came here to find a missing convoy. Now we have reason to question the information surrounding its disappearance.
+**IBRAHIM:** We came here to find a missing convoy. Now we have a warning that directly challenges the movement record. We still don't know who sent it or whether it is genuine.
 
 He pauses.
 
@@ -1151,7 +1163,7 @@ A communications light begins blinking.
 
 **IBRAHIM:** What is it?
 
-**COMMUNICATIONS OPERATOR:** There's another incoming signal.
+**COMMUNICATIONS OPERATOR:** There's another incoming signal. Very brief. No voice identification.
 
 Everyone turns towards the console. The speaker releases a short burst of static, then silence. The communications light goes dark.
 
@@ -1183,3 +1195,19 @@ The camera slowly moves towards the map. The convoy's last confirmed position re
 - The main unresolved clues are the pre-departure route amendment, missing supporting authorisation, the first distress recording, the separate undated warning fragment, the later live transmission and the final unclassified signal.
 - The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
 - Scene 1 is reconstructed from the approved scene direction and dialogue beats available in the conversation. Compare it with the original chat draft if exact line-for-line recovery is required.
+
+---
+
+## Episode continuity notes
+
+- Unity Relief Convoy V-D/17 departed Kordai on Day One afternoon, travelling towards Meruba.
+- The route amendment was entered before departure. Its supporting approval is missing and its destination field is blank.
+- The convoy's emergency transmission was received on Day One evening. The convoy missed its next scheduled check-in on Day Two morning.
+- The six Sentinels leave Nambara on Day Two morning under limited authority to travel to Kordai and coordinate with the forward base.
+- A separate written approval allows a limited assessment of the last confirmed position. The patrol reaches the location before the Sentinels.
+- The last confirmed position is an unnamed roadside junction approximately two hours by road from Kordai. It is not the convoy's confirmed stopping point.
+- A separate undated recording containing the fragment "don't use the main road" is forwarded to the team at the junction. Its original recording time and source are unknown.
+- A later live transmission arrives on the convoy's assigned channel while the team is returning to Kordai. The channel does not authenticate the sender.
+- A final brief signal is received at the base. It contains no intelligible message and remains unclassified.
+- The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
+- Scene 1 develops an earlier reconstruction of the approved scene direction and dialogue beats. It is not a verbatim recovery of the original chat draft.
