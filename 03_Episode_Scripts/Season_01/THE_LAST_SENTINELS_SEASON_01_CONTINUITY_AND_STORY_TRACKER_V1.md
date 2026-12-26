@@ -46,11 +46,11 @@ When a conflict appears, identify the documents and details involved. Propose a 
 
 ## 3. Master season timeline
 
-Exact calendar dates and elapsed time remain open. Decide them before script lock and keep them consistent.
+Episode One now uses a working two-day sequence. Exact calendar dates and clock times remain open. Use the Missing Convoy Master Case File's Episode One working chronology as the current reference until the episode is locked.
 
 | Episode | Main event | Timeline status |
 |---|---|---|
-| 1. The Last Radio Call | Convoy disappears; distress transmission; SSOG receives assignment | OPEN |
+| 1. The Last Radio Call | Day Two: SSOG receives alert after the convoy misses its scheduled check-in; team travels to Kordai and assesses the last confirmed position | WORKING |
 | 2. No One Left Behind | Field search and first significant evidence | OPEN |
 | 3. Home Front | Family contacts and personal consequences | OPEN |
 | 4. The Informant | Bala and civilian information add a lead | OPEN |
