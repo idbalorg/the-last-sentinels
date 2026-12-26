@@ -4,6 +4,11 @@
 
 This folder contains the scene-by-scene screenplay draft for Season 1, Episode 1.
 
+## Master documents
+
+- [Complete Screenplay V1.1](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md)
+- [Episode One Continuity Review V1.0](EPISODE_01_CONTINUITY_REVIEW_V1.md)
+
 ## Scene files
 
 1. [SCENE 01 BEFORE THE BRIEFING](SCENE_01_BEFORE_THE_BRIEFING.md)
@@ -19,10 +24,13 @@ This folder contains the scene-by-scene screenplay draft for Season 1, Episode 1
 11. [SCENE 11 THE CALL THAT SHOULD NOT EXIST](SCENE_11_THE_CALL_THAT_SHOULD_NOT_EXIST.md)
 
 ## Draft status
-- 11 scene files created.
+- 11 individual scene files created as the initial V1.0 scene drafts.
+- Complete screenplay master revised to V1.1 with continuity corrections.
+- Continuity Review V1.0 added.
 - Scene 1 is reconstructed from the approved scene direction and dialogue beats in the conversation. It is marked inside the file for comparison with the original chat draft if exact line-for-line recovery is needed.
 - Scenes 2–11 reflect the drafts developed in the conversation.
-- This is a working screenplay draft. Continuity, timing, dialogue and production feasibility should be reviewed before production.
+- The complete master is a working V1.1 draft. The individual scene files remain the original V1.0 drafts and should be synchronised after the master is approved.
+- The screenplay is not locked for production. Remaining decisions are listed in the continuity review.
 
 ## Continuity points to review
 - The episode currently moves from Nambara to Kordai and then to the last confirmed point on the Veyara-Darsen corridor.
