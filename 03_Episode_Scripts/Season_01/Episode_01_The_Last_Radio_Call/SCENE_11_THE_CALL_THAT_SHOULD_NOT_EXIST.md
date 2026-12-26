@@ -1,11 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 11: The Call That Should Not Exist
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
 **Day:** Two  
-**Time:** Evening
+**Time:** 18:22–19:18, evening
 
 ### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EVENING
 
@@ -13,7 +13,7 @@ The six Sentinels return to the operations room. Captain Adebisi stands beside t
 
 **IBRAHIM:** You said there was another update.
 
-**ADEBISI:** Yes. It was received while your vehicles were returning from the junction. The operator recorded it immediately.
+**ADEBISI:** Yes. It was received at 18:22 while your vehicles were returning from Dabira Junction. The operator preserved the live reception immediately.
 
 Tamuno moves towards the console.
 
@@ -93,7 +93,7 @@ He pauses.
 
 The six Sentinels stand around the operations table. The main display shows the last confirmed convoy position.
 
-A communications light begins blinking.
+At 19:18, a communications light begins blinking.
 
 **COMMUNICATIONS OPERATOR:** Sir...
 
