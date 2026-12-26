@@ -406,9 +406,3 @@ These items should be developed in the relevant episode outlines, not improvised
 **End of Season One Master Case File V1.3**
 
 **Canon note:** The Episode One manifest, location, relative chronology and radio receipt sequence are now the controlling working decisions. Names and details marked as unresolved above remain open until developed and approved.
-
----
-
-**End of Season One Master Case File V1.1**
-
-**Canon note:** This file proposes the hidden truth behind the missing convoy. All names and case details marked WORKING or OPEN require approval before they become locked story canon. Existing character histories, Aderia geography and SDF structure remain governed by their approved reference documents.
