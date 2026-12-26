@@ -1,15 +1,17 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 3: Two Different Accounts
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning, moments after Scene 2
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
 The raw audio waveform fills Tamuno's screen. He replays a section, adjusting the playback speed.
 
-**CONVOY RADIO OPERATOR (V.O.):** ...received new movement instructions. Confirming with Kordai Control...
+**CONVOY RADIO OPERATOR (V.O.):** ...we received the amended movement sheet before departure. Confirming the route with Kordai Control...
 
 The recording cuts. A second voice comes through, faint and distorted.
 
@@ -39,13 +41,13 @@ He plays it again.
 
 Chukwudi opens the movement summary.
 
-**CHUKWUDI:** The convoy was cleared to use the main Veyara-Darsen highway. Departure from Kordai was recorded. Four vehicles. No approved route change listed.
+**CHUKWUDI:** The convoy was cleared for the Veyara-Darsen corridor. Departure from Kordai was recorded. Four vehicles. The summary refers to an amended route, but the supporting approval is missing.
 
 **ZAINAB:** Check the authorisation section.
 
 Chukwudi scrolls.
 
-**CHUKWUDI:** There's an entry here. A movement update was issued after departure.
+**CHUKWUDI:** There's an entry here. The route amendment was entered before departure, but the supporting approval is missing.
 
 **IBRAHIM:** By whom?
 
@@ -65,9 +67,9 @@ Chukwudi scrolls.
 
 They compare the two screens.
 
-**ZAINAB:** The operator asks Kordai Control to confirm the instruction.
+**ZAINAB:** The operator is asking Kordai Control to confirm the amended route before proceeding.
 
-**CHUKWUDI:** But the movement record says the instruction was already authorised.
+**CHUKWUDI:** But the movement summary treats the amendment as approved, even though the supporting authorisation is missing.
 
 **TAMUNO:** And the voice on the recording says the same thing.
 
