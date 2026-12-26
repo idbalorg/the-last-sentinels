@@ -104,7 +104,7 @@ The six Sentinels enter. A large digital display shows northern Aderia. An SDF D
 
 **IBRAHIM:** What have we got?
 
-**DUTY OFFICER:** An emergency transmission from a relief convoy. They were travelling from Kordai towards Meruba. We lost contact during their last scheduled check-in.
+**DUTY OFFICER:** An emergency transmission from a relief convoy. It came in last night. They were travelling from Kordai towards Meruba. We lost contact during their last scheduled check-in.
 
 **CHUKWUDI:** How long have they been overdue?
 
