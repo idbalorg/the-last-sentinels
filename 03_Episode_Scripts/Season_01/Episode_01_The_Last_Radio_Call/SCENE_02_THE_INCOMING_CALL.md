@@ -1,11 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 2: The Incoming Call
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 06:50, early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
@@ -13,11 +13,11 @@ The six Sentinels enter. A large digital display shows northern Aderia. An SDF D
 
 **IBRAHIM:** What have we got?
 
-**DUTY OFFICER:** An emergency transmission from Unity Relief Convoy V-D/17 came in yesterday evening. The convoy had departed Kordai that afternoon and was travelling towards Meruba. It missed its next scheduled check-in this morning.
+**DUTY OFFICER:** An emergency transmission from Unity Relief Convoy V-D/17 came in at 18:42 yesterday evening. The convoy had departed Kordai at 13:20 and was travelling towards Meruba. It missed its next scheduled check-in at 06:00 this morning.
 
 **CHUKWUDI:** How long have they been overdue?
 
-**DUTY OFFICER:** Their next check-in was due this morning. No contact has been confirmed since the emergency transmission.
+**DUTY OFFICER:** The control station raised the alert at 06:20 after the 06:00 check-in was missed. No contact has been confirmed since the emergency transmission.
 
 **IBRAHIM:** How many vehicles?
 
