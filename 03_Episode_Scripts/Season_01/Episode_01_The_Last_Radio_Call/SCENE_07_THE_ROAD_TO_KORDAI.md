@@ -1,9 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 7: The Road to Kordai
 **Location:** Nambara to Kordai, Veyara Region  
-**Time:** Morning
+**Day:** Two  
+**Time:** Morning, continuing into early afternoon
 
 ### EXT. NORTHERN HIGHWAY – MORNING
 
@@ -35,7 +37,7 @@ Musa looks out through the window.
 
 **IBRAHIM:** How much farther to the forward base?
 
-**CHUKWUDI:** At this pace, a little over an hour.
+**CHUKWUDI:** Several hours, sir. The road conditions will determine the exact time. I'll update you as we get closer.
 
 **IBRAHIM:** Keep monitoring the route.
 
@@ -71,7 +73,7 @@ The lead vehicle slows as a civilian vehicle pulls onto the highway ahead. Musa 
 
 The vehicles continue.
 
-### INT. LEAD SDF VEHICLE – MOVING – MORNING
+### INT. LEAD SDF VEHICLE – MOVING – EARLY AFTERNOON
 
 **CHUKWUDI:** Sir, we're approaching the Kordai forward base.
 
@@ -85,7 +87,7 @@ Ibrahim looks through the windscreen.
 
 **IBRAHIM:** Good. Let's get there.
 
-### EXT. APPROACH TO KORDAI – MORNING
+### EXT. APPROACH TO KORDAI – EARLY AFTERNOON
 
 The vehicles approach the outskirts of the city. Commercial vehicles move through the streets. Market stalls line the roads. Residents go about their daily activities.
 
