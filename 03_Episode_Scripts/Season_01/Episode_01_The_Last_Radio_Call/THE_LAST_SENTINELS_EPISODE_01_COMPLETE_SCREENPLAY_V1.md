@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.1
+### Complete Screenplay Draft – Version 1.2
 
-**Status:** Revised working draft. Continuity corrections applied; pending user review and production sign-off.
+**Status:** Revised working draft. Two-day timeline and radio chronology aligned; pending user review and production sign-off.
 
 ---
 
@@ -692,7 +692,7 @@ The lead vehicle slows as a civilian vehicle pulls onto the highway ahead. Musa 
 
 The vehicles continue.
 
-### INT. LEAD SDF VEHICLE – MOVING – MORNING
+### INT. LEAD SDF VEHICLE – MOVING – EARLY AFTERNOON
 
 **CHUKWUDI:** Sir, we're approaching the Kordai forward base.
 
@@ -706,7 +706,7 @@ Ibrahim looks through the windscreen.
 
 **IBRAHIM:** Good. Let's get there.
 
-### EXT. APPROACH TO KORDAI – MORNING
+### EXT. APPROACH TO KORDAI – EARLY AFTERNOON
 
 The vehicles approach the outskirts of the city. Commercial vehicles move through the streets. Market stalls line the roads. Residents go about their daily activities.
 
