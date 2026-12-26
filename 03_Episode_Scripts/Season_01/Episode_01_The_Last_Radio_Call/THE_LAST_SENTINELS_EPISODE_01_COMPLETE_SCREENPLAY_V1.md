@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.0
+### Complete Screenplay Draft – Version 1.1
 
-**Status:** Working draft for review and production development.
+**Status:** Revised working draft. Continuity corrections applied; pending user review and production sign-off.
 
 ---
 
@@ -381,7 +381,7 @@ Chukwudi studies the map.
 
 Ibrahim looks around the table.
 
-**IBRAHIM:** A relief convoy departed Kordai. A movement update was recorded after departure. The convoy questioned the instruction. We have an incomplete transmission and no confirmed contact since. We do not know who issued the instruction, whether the convoy changed its route or what happened to the people inside those vehicles.
+**IBRAHIM:** A relief convoy departed Kordai under a movement plan that included an amended route. The convoy questioned that amendment over the radio. We have an incomplete transmission and no confirmed contact since. We do not know who prepared the amendment, whether the convoy followed it or what happened to the people inside those vehicles.
 
 The Duty Officer approaches with a printed communication summary.
 
@@ -430,7 +430,7 @@ The Duty Officer returns.
 
 **REGIONAL COMMANDER (V.O.):** Captain Danjuma, I've received your request.
 
-**IBRAHIM:** Yes, sir. We need the complete movement record and confirmation of who authorised the route update.
+**IBRAHIM:** Yes, sir. We need the complete movement record and confirmation of who prepared and approved the route amendment.
 
 **REGIONAL COMMANDER (V.O.):** The records are being reviewed. There are procedures to follow.
 
@@ -456,7 +456,7 @@ He gives the team tasks.
 
 **CHUKWUDI:** Understood.
 
-**IBRAHIM:** Zainab, continue tracing the communications history. I want to know what we can establish about the route update.
+**IBRAHIM:** Zainab, continue tracing the communications history. I want to know what we can establish about the route amendment.
 
 **ZAINAB:** I'll work with the available station records.
 
@@ -566,7 +566,7 @@ Zainab approaches Ibrahim with the map.
 
 **ZAINAB:** Understood.
 
-**CHUKWUDI:** I've reviewed the available movement information. The original route is clear enough, but we still don't have the destination for the later movement update.
+**CHUKWUDI:** I've reviewed the available movement information. The original route is clear enough, but the amended movement sheet does not clearly identify the approved destination or provide its supporting authorisation.
 
 **IBRAHIM:** Keep the original route as our reference. We'll update our assessment when we have verified information.
 
@@ -760,7 +760,7 @@ They shake hands.
 
 Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen corridor is displayed.
 
-**ADEBISI:** This is the convoy's approved route. They departed Kordai and were expected to continue along the main highway towards Meruba.
+**ADEBISI:** This is the route shown on the original movement plan. The convoy departed Kordai and was expected to continue towards Meruba. The amended sheet points to a different route, but the supporting approval is missing.
 
 He points to another marker.
 
@@ -810,7 +810,13 @@ He points to another marker.
 
 Adebisi nods.
 
-**IBRAHIM:** Let's review everything we've got before we move.
+**ADEBISI:** I'll request confirmation for your team to inspect the last confirmed position.
+
+Adebisi checks his phone. A few moments later, he receives a message.
+
+**ADEBISI:** Regional command has approved a limited assessment of that location. Stay within the assigned corridor and report any new findings before taking further action.
+
+**IBRAHIM:** Understood. We'll keep to that scope.
 
 The six gather around the map. The last confirmed position remains highlighted.
 
@@ -854,7 +860,7 @@ The six Sentinels step out. A few roadside stalls stand nearby. A narrow seconda
 
 **ZAINAB:** The convoy's original route continues along the main highway.
 
-**CHUKWUDI:** If they followed the movement update, this could be relevant.
+**CHUKWUDI:** If they followed the amended route, this could be relevant.
 
 **IBRAHIM:** Could be. We don't know that they came this way.
 
@@ -1163,6 +1169,6 @@ The camera slowly moves towards the map. The convoy's last confirmed position re
 
 ## Episode continuity notes
 - The missing convoy is Unity Relief Convoy V-D/17, travelling from Kordai towards Meruba.
-- The main unresolved clues are the post-departure movement update, missing authorisation attachment, conflicting audio records, uncertain timestamps and unexpected transmissions.
+- The main unresolved clues are the pre-departure route amendment, missing supporting authorisation, conflicting audio records, uncertain timestamps and unexpected transmissions.
 - The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
 - Scene 1 is reconstructed from the approved scene direction and dialogue beats available in the conversation. Compare it with the original chat draft if exact line-for-line recovery is required.
