@@ -1,5 +1,5 @@
 # THE LAST SENTINELS
-## Aderia World and Geography Bible V2.0
+## Aderia World and Geography Bible V2.1
 **Status:** Approved working geography and world reference  
 **Country:** Republic of Aderia  
 **Capital:** Nambara, Federal Capital District  
