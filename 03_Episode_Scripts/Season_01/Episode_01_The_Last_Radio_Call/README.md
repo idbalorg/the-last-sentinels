@@ -6,8 +6,8 @@ This folder contains the scene-by-scene screenplay draft for Season 1, Episode 1
 
 ## Master documents
 
-- [Complete Screenplay V1.1](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md)
-- [Episode One Continuity Review V1.0](EPISODE_01_CONTINUITY_REVIEW_V1.md)
+- [Complete Screenplay V1.2](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md)
+- [Episode One Continuity Review V1.1](EPISODE_01_CONTINUITY_REVIEW_V1.md)
 
 ## Scene files
 
@@ -25,11 +25,11 @@ This folder contains the scene-by-scene screenplay draft for Season 1, Episode 1
 
 ## Draft status
 - 11 individual scene files created as the initial V1.0 scene drafts.
-- Complete screenplay master revised to V1.1 with continuity corrections.
-- Continuity Review V1.0 added.
+- Complete screenplay master revised to V1.2 with the two-day timeline, location description and radio chronology aligned.
+- Continuity Review V1.1 records the working timeline and transmission sequence.
 - Scene 1 is reconstructed from the approved scene direction and dialogue beats in the conversation. It is marked inside the file for comparison with the original chat draft if exact line-for-line recovery is needed.
 - Scenes 2–11 reflect the drafts developed in the conversation.
-- The complete master is a working V1.1 draft. The individual scene files remain the original V1.0 drafts and should be synchronised after the master is approved.
+- The complete master is a working V1.2 draft. The individual scene files remain the original V1.0 drafts and should be synchronised after the master is approved.
 - The screenplay is not locked for production. Remaining decisions are listed in the continuity review.
 
 ## Continuity points to review
