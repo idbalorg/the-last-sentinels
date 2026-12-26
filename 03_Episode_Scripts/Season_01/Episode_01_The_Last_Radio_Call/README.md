@@ -7,7 +7,7 @@ This folder contains the current scene-by-scene screenplay draft for Season 1, E
 ## Master documents
 
 - [Complete Screenplay V1.3](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md)
-- [Episode One Continuity Review V1.1](EPISODE_01_CONTINUITY_REVIEW_V1.md)
+- [Episode One Continuity Review V1.2](EPISODE_01_CONTINUITY_REVIEW_V1.md)
 
 ## Scene files
 
