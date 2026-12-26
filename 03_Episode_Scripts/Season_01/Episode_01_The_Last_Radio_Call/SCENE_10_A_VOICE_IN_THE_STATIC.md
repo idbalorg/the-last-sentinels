@@ -1,9 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 10: A Voice in the Static
-**Location:** Veyara-Darsen Highway, outskirts of Kordai  
-**Time:** Late morning
+**Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
+**Day:** Two  
+**Time:** Late afternoon
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
