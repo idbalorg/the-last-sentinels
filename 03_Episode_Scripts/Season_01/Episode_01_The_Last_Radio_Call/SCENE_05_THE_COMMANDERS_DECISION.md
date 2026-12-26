@@ -1,8 +1,10 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 5: The Commander's Decision
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
@@ -17,7 +19,7 @@ The Duty Officer returns.
 
 **REGIONAL COMMANDER (V.O.):** Captain Danjuma, I've received your request.
 
-**IBRAHIM:** Yes, sir. We need the complete movement record and confirmation of who authorised the route update.
+**IBRAHIM:** Yes, sir. We need the complete movement record and confirmation of who prepared and approved the route amendment.
 
 **REGIONAL COMMANDER (V.O.):** The records are being reviewed. There are procedures to follow.
 
@@ -43,7 +45,7 @@ He gives the team tasks.
 
 **CHUKWUDI:** Understood.
 
-**IBRAHIM:** Zainab, continue tracing the communications history. I want to know what we can establish about the route update.
+**IBRAHIM:** Zainab, continue tracing the communications history. I want to know what we can establish about the route amendment.
 
 **ZAINAB:** I'll work with the available station records.
 
@@ -66,6 +68,16 @@ He gives the team tasks.
 **CHUKWUDI:** And if we lose more time?
 
 **IBRAHIM:** We document every request and every response. I want a clear record of what we knew and when we knew it.
+
+The Duty Officer returns with a new message on the command terminal.
+
+**DUTY OFFICER:** Sir, regional command has amended its instruction. Your team is authorised to proceed to Kordai for a limited initial assessment and to coordinate with the forward base. Any further field action will require confirmation from the regional commander.
+
+Ibrahim reads the message carefully.
+
+**IBRAHIM:** Acknowledge receipt. Chukwudi, record the authorisation and its limits.
+
+**CHUKWUDI:** Understood, sir.
 
 **IBRAHIM:** Nobody is to turn an assumption into a fact. We don't know what happened to that convoy. We owe them the truth, not a story we've invented.
 
