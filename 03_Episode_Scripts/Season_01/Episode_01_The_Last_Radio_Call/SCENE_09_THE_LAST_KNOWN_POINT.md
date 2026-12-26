@@ -1,11 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 9: The Last Known Point
-**Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
+**Location:** Dabira Junction, Veyara-Darsen corridor, approximately two hours by road from Kordai  
 **Day:** Two  
-**Time:** Late afternoon
+**Time:** 16:20–16:50, late afternoon
 
 ### EXT. VEYARA-DARSEN HIGHWAY – LATE AFTERNOON
 
@@ -89,11 +89,11 @@ A radio crackles.
 
 **IBRAHIM:** Go ahead.
 
-**CAPTAIN ADEBISI (V.O.):** We've received an additional transmission on the convoy channel. The recording has been preserved by communications.
+**CAPTAIN ADEBISI (V.O.):** Regional communications has forwarded a separate audio file. Its original recording timestamp is missing.
 
 **IBRAHIM:** When was it received?
 
-**CAPTAIN ADEBISI (V.O.):** The timestamp is unclear. We're forwarding the recording now.
+**CAPTAIN ADEBISI (V.O.):** It reached Kordai Base at 16:38. That tells us when it was received, not when it was recorded. We're forwarding it now.
 
 Tamuno checks his tablet. A new audio file appears. He opens it.
 
