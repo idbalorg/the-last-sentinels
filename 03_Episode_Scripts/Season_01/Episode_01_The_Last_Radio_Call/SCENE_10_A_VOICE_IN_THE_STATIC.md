@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 10: A Voice in the Static
 **Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
@@ -55,7 +55,7 @@ Tamuno checks the file information.
 
 Ibrahim nods.
 
-**IBRAHIM:** Both possibilities stay open.
+**IBRAHIM:** Both possibilities stay open. We preserve the recording as received and ask the base for the transfer details.
 
 **IBRAHIM:** Preserve that recording. I want the original file and its transfer history.
 
@@ -73,7 +73,7 @@ A radio crackles.
 
 **IBRAHIM:** What kind of update?
 
-**CAPTAIN ADEBISI (V.O.):** It's about the convoy's communication channel. You'll need to hear it here.
+**CAPTAIN ADEBISI (V.O.):** A new transmission has just come through on the convoy's assigned channel. It was received while your team was at the junction. I want you to hear it at the base.
 
 Ibrahim looks at the team.
 
