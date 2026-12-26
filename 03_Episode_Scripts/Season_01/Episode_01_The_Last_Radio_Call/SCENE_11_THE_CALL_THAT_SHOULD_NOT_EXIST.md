@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 11: The Call That Should Not Exist
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
@@ -13,7 +13,7 @@ The six Sentinels return to the operations room. Captain Adebisi stands beside t
 
 **IBRAHIM:** You said there was another update.
 
-**ADEBISI:** Yes. It came through the convoy's assigned communication channel.
+**ADEBISI:** Yes. It was received while your vehicles were returning from the junction. The operator recorded it immediately.
 
 Tamuno moves towards the console.
 
@@ -27,7 +27,7 @@ The communications operator plays the recording. Static fills the room.
 
 Everyone looks towards the speaker.
 
-**UNKNOWN VOICE (V.O.):** We have received your message. Do not send anyone along the approved route.
+**UNKNOWN VOICE (V.O.):** We received your message. Do not send anyone along the route listed in the movement record.
 
 The transmission breaks. A few seconds of static follow. Then the voice returns.
 
@@ -39,13 +39,13 @@ Silence.
 
 **TUNDE:** Did they just say not to trust the movement record?
 
-**CHUKWUDI:** When was this received?
+**CHUKWUDI:** Was the transmission live, or was this another forwarded recording?
 
-**ADEBISI:** While your team was returning from the last confirmed position.
+**ADEBISI:** Live. The operator received it while your team was on the road back here.
 
 Tamuno checks the recording details.
 
-**TAMUNO:** The transmission came through the convoy's assigned channel.
+**TAMUNO:** It came through the channel assigned to the convoy. That confirms the channel used, not the identity or location of the sender.
 
 **ZAINAB:** Can we confirm it came from one of their vehicles?
 
@@ -85,7 +85,7 @@ Ibrahim studies the map.
 
 **ADEBISI:** Understood.
 
-**IBRAHIM:** We came here to find a missing convoy. Now we have reason to question the information surrounding its disappearance.
+**IBRAHIM:** We came here to find a missing convoy. Now we have a warning that directly challenges the movement record. We still don't know who sent it or whether it is genuine.
 
 He pauses.
 
@@ -99,7 +99,7 @@ A communications light begins blinking.
 
 **IBRAHIM:** What is it?
 
-**COMMUNICATIONS OPERATOR:** There's another incoming signal.
+**COMMUNICATIONS OPERATOR:** There's another incoming signal. Very brief. No voice identification.
 
 Everyone turns towards the console. The speaker releases a short burst of static, then silence. The communications light goes dark.
 
