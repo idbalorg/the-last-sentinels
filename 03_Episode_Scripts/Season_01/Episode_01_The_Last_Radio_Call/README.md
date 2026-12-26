@@ -1,12 +1,12 @@
 # Episode 1: The Last Radio Call
 
-**Screenplay draft – Version 1.2**
+**Screenplay draft – Version 1.3**
 
 This folder contains the current scene-by-scene screenplay draft for Season 1, Episode 1.
 
 ## Master documents
 
-- [Complete Screenplay V1.2](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md)
+- [Complete Screenplay V1.3](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md)
 - [Episode One Continuity Review V1.1](EPISODE_01_CONTINUITY_REVIEW_V1.md)
 
 ## Scene files
@@ -25,7 +25,7 @@ This folder contains the current scene-by-scene screenplay draft for Season 1, E
 
 ## Draft status
 
-- All 11 individual scene files have been synchronised with the Complete Screenplay V1.2.
+- All 11 individual scene files have been synchronised with the Complete Screenplay V1.3.
 - The individual files and master now share the same two-day timeline, deployment limits, journey timing, last-known-position description and radio chronology.
 - Scene 1 retains its editorial note: it was reconstructed from the approved scene direction and dialogue beats available in the conversation. Compare it with the original chat draft if exact line-for-line recovery is required.
 - The screenplay remains a working draft, not a production-locked script. Remaining decisions are listed in the continuity review.
