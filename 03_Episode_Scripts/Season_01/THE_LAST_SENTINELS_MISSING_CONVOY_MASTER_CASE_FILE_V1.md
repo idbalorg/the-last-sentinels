@@ -1,7 +1,7 @@
 # THE LAST SENTINELS
 ## Season One Master Case File: The Missing Convoy
-**Document version:** 1.2  
-**Status:** Proposed story canon for approval  
+**Document version:** 1.3  
+**Status:** Episode One working canon, pending user approval  
 **Season:** The Missing Convoy  
 **Setting:** Republic of Aderia  
 **Primary area:** Veyara-Darsen corridor
@@ -81,22 +81,24 @@ Only a small number of people know the case is travelling with the convoy.
 
 ## 4. Personnel manifest
 
-The convoy has a small mixed team. The final number of vehicles and personnel can be set during script planning, but the following roles should remain represented.
+**Locked working configuration:** Four vehicles and eleven people.
 
-| Person / role | Function | Story importance | Status |
+| Vehicle | Type | Personnel | Function |
 |---|---|---|---|
-| Convoy commander | Responsible for the movement and personnel | Can explain the authorised plan and the changes made before departure | WORKING |
-| SDF escort personnel | Provide official security and movement support | Establish the military chain of responsibility | WORKING |
-| Civilian logistics coordinator | Responsible for delivery documentation | Knows the cargo and notices discrepancies | WORKING |
-| Medical supply officer | Oversees medical cargo and receiving records | Connects the missing cargo to the needs of local clinics | WORKING |
-| Vehicle drivers and support staff | Transport the convoy and its cargo | Provide practical knowledge of the journey and what went wrong | WORKING |
-| Records custodian | Responsible for the sealed administrative case | Knows why the duplicate records were included | WORKING |
+| 1 | SDF escort vehicle | Lieutenant Femi Akinwale; Sergeant Sani Adamu; Corporal Chinedu Eze | Convoy commander and two escort personnel |
+| 2 | Relief cargo truck | Driver Kabiru Musa; vehicle assistant Peter Nwosu | Medical and general relief cargo |
+| 3 | Relief cargo truck | Driver Emeka Nwafor; vehicle assistant Tayo Bakare | Water purification and portable power equipment |
+| 4 | Logistics and medical support vehicle | Driver Amina Yusuf; logistics coordinator Nneka Obi; medical supply officer Bisi Afolayan; records custodian Hauwa Bukar | Communications components, medical supplies, delivery records and sealed case |
 
-The convoy must feel like a real working movement, not a group of characters assembled only to explain the plot.
+**Total:** 11 people across four vehicles: three SDF escort personnel and eight civilian transport, logistics and supply personnel.
+
+The convoy commander is Lieutenant Femi Akinwale. Hauwa Bukar remains the records custodian and key documentary witness. Nneka Obi is responsible for the civilian logistics paperwork. Bisi Afolayan oversees medical supplies and receiving records.
+
+This manifest replaces the earlier generic role-only list. These names are fictional supporting characters and do not alter the six principal Sentinels.
 
 ### Key witness: the records custodian
 
-**Working name:** Hauwa Bukar  
+**Name:** Hauwa Bukar  
 **Role:** Civilian records officer attached to the relief programme.
 
 Hauwa discovered inconsistencies while reconciling delivery records. She did not initially understand the full political or commercial network behind them. She copied records through an authorised process and arranged for a duplicate set to travel with the convoy to a regional oversight office.
@@ -104,8 +106,6 @@ Hauwa discovered inconsistencies while reconciling delivery records. She did not
 She is not an intelligence agent or action hero. Her value is that she knows how the records were created and what the discrepancies mean.
 
 **Character principle:** Hauwa is careful, observant and frightened by the consequences of what she has found. She should still have agency and make decisions of her own.
-
-Her name is provisional.
 
 ## 5. Destination and route
 
@@ -133,29 +133,48 @@ The amendment appears to carry the correct administrative authority. Later inves
 
 The route change is the first important administrative clue. It should not immediately prove who was responsible.
 
-## 5A. Episode One working chronology
+## 5A. Episode One locked working chronology
 
-The following relative timeline is proposed for Episode One. It establishes sequence without assigning a calendar date or exact clock time.
+The episode uses a two-day sequence. The calendar date is intentionally not displayed because Aderia's calendar system has not been established. Production documents should use Day One and Day Two with the clock times below.
 
-### Day One
-- **Afternoon:** Unity Relief Convoy V-D/17 departs Kordai Logistics Depot.
-- **Later afternoon:** The convoy makes its last routine check-in from a point approximately two hours by road from Kordai. This becomes the last confirmed position in the official record.
-- **Evening:** The convoy sends an emergency transmission questioning the amended route instruction. The surviving recording includes an unidentified second voice saying the instruction has already been approved. Contact is then lost.
+### Day One: convoy movement
+- **13:20:** Unity Relief Convoy V-D/17 departs Kordai Logistics Depot.
+- **15:35:** The convoy makes its last routine check-in from **Dabira Junction**, on the Veyara-Darsen corridor, approximately two hours by road from Kordai under normal conditions.
+- **18:42:** The convoy sends the incomplete emergency transmission questioning the amended route instruction. The recording includes an unidentified second voice saying the instruction has already been approved.
+- **18:46:** The transmission ends. No confirmed two-way contact is established after this point.
+- The convoy's next scheduled check-in is set for **06:00 on Day Two**, following its planned overnight movement and rest/holding arrangements.
 
-### Day Two
-- **Early morning:** The convoy misses its next scheduled check-in. Regional command alerts the SSOG at its facility near Nambara.
-- **Morning:** The six Sentinels depart Nambara under limited authorisation to travel to Kordai and coordinate with the forward base.
-- **Early afternoon:** The team arrives at Kordai Forward Operations Base. Regional command separately approves a limited assessment of the last confirmed position.
-- **Late afternoon:** The Sentinels visit the roadside junction. A civilian witness recalls seeing vehicles the previous day but cannot identify them. Kordai Base forwards a separate, undated recording containing the fragment, "don't use the main road".
-- **Evening:** While the team is returning to Kordai, a further transmission is received on the convoy's assigned channel. It uses the convoy call sign and warns against trusting the movement record, but its source is not authenticated. A final brief incoming signal is detected after the team returns.
+### Day Two: SSOG response
+- **06:00:** Unity Relief Convoy V-D/17 misses its scheduled check-in.
+- **06:20:** Regional command alerts the SSOG at its facility near Nambara.
+- **06:45:** The six Sentinels begin their briefing.
+- **07:30:** The team departs Nambara under written limited authority to travel to Kordai and coordinate with the forward base.
+- **13:30:** The team arrives at Kordai Forward Operations Base. The journey is treated as approximately six hours.
+- **13:30–14:15:** The team receives the available movement records and briefings. Regional command separately approves a limited assessment of the last confirmed position.
+- **14:20:** The Sentinels leave Kordai for Dabira Junction.
+- **16:20:** The team reaches Dabira Junction, approximately two hours by road from Kordai.
+- **16:20–16:50:** The team meets the local patrol, speaks with the uncertain civilian witness and records the absence of reliable physical confirmation.
+- **16:38:** Kordai Base receives a separate audio file from regional communications. The original recording timestamp is absent. The file is forwarded to the Sentinels at the junction at approximately **16:50**.
+- **16:50–17:05:** The team reviews the fragment containing the words “don't use the main road”. Its original recording time and source remain unknown.
+- **17:05:** The Sentinels leave Dabira Junction and return to Kordai.
+- **18:22:** A further transmission is received live on the convoy's assigned channel while the Sentinels are returning. It uses the convoy call sign and warns against trusting the movement record. The sender's identity and location are not authenticated.
+- **19:05:** The Sentinels return to Kordai Forward Operations Base and hear the preserved recording.
+- **19:18:** A final brief incoming signal is received at the base. It contains no intelligible message and is logged as unclassified.
+
+### Radio evidence rules
+1. The **18:42 Day One distress transmission** is the first recording. It questions the amended route and contains the unidentified second voice.
+2. The **16:38 Day Two file receipt** is a separate, undated warning fragment. The receipt time is known; its original recording time and source are not.
+3. The **18:22 Day Two live reception** is a separate transmission on the convoy's assigned channel. A call sign or channel match does not authenticate the sender.
+4. The **19:18 Day Two signal** is a separate brief event. Do not assume it is a continuation of the 18:22 transmission.
+5. Preserve original files, receipt logs and transfer history. Never treat a forwarded file's receipt time as its recording time.
 
 ### Timeline rules
 - The last routine check-in and the later emergency transmission are separate events.
-- The missed scheduled check-in occurs on Day Two, not on the same morning as the initial departure.
-- The second recording's original recording time remains unknown. Its receipt by Kordai Base on Day Two does not establish when it was recorded.
-- The third transmission is received live on Day Two evening, but the call sign alone does not prove that it came from a convoy member.
-- The final signal is logged as an unclassified event. Do not assume it is a continuation of the third transmission until the original recording is examined.
-- Exact dates and clock times remain open until the episode master timeline is approved.
+- The convoy's missed scheduled check-in occurs at 06:00 on Day Two.
+- Dabira Junction is the last confirmed position in the official movement record, not proof that the convoy stopped there or that the later emergency transmission originated there.
+- The undated warning fragment and the later live transmission are separate pieces of evidence.
+- The Sentinels' journey from Nambara to Kordai is approximately six hours; Kordai to Dabira Junction is approximately two hours each way.
+- These are locked working production times. Adjustments require updating the screenplay, continuity review and tracker together.
 
 ## 6. What actually happened
 
@@ -349,24 +368,44 @@ Possible directions for later development:
 
 These are possibilities, not confirmed Season Two canon.
 
-## 15. Decisions still requiring approval
+## 15. Episode One decisions resolved for working canon
 
-Before Episode One is locked, confirm:
+| ID | Decision | Working-canon resolution |
+|---|---|---|
+| M-01 | Convoy designation | Unity Relief Convoy, SDF movement reference V-D/17 |
+| M-02 | Departure point | Kordai Logistics Depot, Veyara |
+| M-03 | Destination | Meruba Regional Distribution Centre, Darsen |
+| M-04 | Cargo | Medical supplies, water purification units, portable power equipment, communications relay components and general relief supplies |
+| M-05 | Hidden material | Duplicate procurement and delivery records in a sealed administrative case |
+| M-06 | Key witness | Hauwa Bukar, civilian records custodian |
+| M-07 | Contractor | Gidado Haulage and Logistics |
+| M-08 | Compromised SDF official | Bashir Lawal, senior logistics authorisation officer; exact rank remains subject to institutional review |
+| M-09 | Political connection | Olusegun Adebayo, ministerial adviser |
+| M-10 | Local intermediary | Identity remains deliberately undisclosed; define before the relevant episode is scripted |
+| M-11 | Convoy manifest | Four vehicles, eleven people, as set out in Section 4 |
+| M-12 | Last confirmed position | Dabira Junction, Veyara-Darsen corridor, approximately two hours by road from Kordai |
+| M-13 | Timeline | Day One 13:20 departure through Day Two 19:18 final signal, as set out in Section 5A |
+| M-14 | Radio evidence | Four distinct events: Day One distress call; undated warning fragment received 16:38 Day Two; live channel transmission received 18:22; unclassified signal at 19:18 |
+| M-15 | Convoy fate | All eleven convoy personnel are ultimately located alive by the end of Episode Eight. Some require medical attention. No deaths among the eleven are confirmed in Season One. Two personnel remain unaccounted for until the final episode, preserving the investigation's stakes. |
+| M-16 | Cargo outcome | Part of the cargo is recovered; some supplies have already been diverted through an unauthorised distribution chain. |
+| M-17 | Records outcome | The sealed duplicate records case is recovered or reconstructed through corroborating copies by the finale. No single file proves the entire conspiracy. |
 
-| ID | Decision | Current proposal | Status |
-|---|---|---|---|
-| M-01 | Convoy designation | Unity Relief Convoy / V-D/17 | WORKING |
-| M-02 | Departure point | Kordai Logistics Depot | WORKING |
-| M-03 | Destination | Meruba Regional Distribution Centre | WORKING |
-| M-04 | Cargo | Medical, water, power, communications and relief supplies | WORKING |
-| M-05 | Hidden material | Duplicate procurement and delivery records | WORKING |
-| M-06 | Key witness | Hauwa Bukar, civilian records officer | WORKING |
-| M-07 | Contractor | Gidado Haulage and Logistics | WORKING |
-| M-08 | Compromised SDF official | Bashir Lawal | WORKING |
-| M-09 | Political connection | Olusegun Adebayo, ministerial adviser | WORKING |
-| M-10 | Local intermediary | Identity and motive not yet set | OPEN |
-| M-11 | Survivor and casualty outcomes | Some survivors; exact outcomes open | OPEN |
-| M-12 | Final recovery circumstances | To be designed for Episode Eight | OPEN |
+### Remaining decisions before later episodes
+
+The following are intentionally not settled in Episode One:
+- The identity, motive and precise role of the local intermediary.
+- The exact physical events during the convoy's diversion.
+- Which two convoy personnel remain unaccounted for until the finale.
+- The exact locations where survivors and cargo are found.
+- The full evidence needed to prove each person's role in the conspiracy.
+
+These items should be developed in the relevant episode outlines, not improvised in Episode One.
+
+---
+
+**End of Season One Master Case File V1.3**
+
+**Canon note:** The Episode One manifest, location, relative chronology and radio receipt sequence are now the controlling working decisions. Names and details marked as unresolved above remain open until developed and approved.
 
 ---
 
