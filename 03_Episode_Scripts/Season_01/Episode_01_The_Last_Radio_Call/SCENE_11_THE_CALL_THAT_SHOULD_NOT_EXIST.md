@@ -1,11 +1,13 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 11: The Call That Should Not Exist
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
-**Time:** Late morning
+**Day:** Two  
+**Time:** Evening
 
-### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – LATE MORNING
+### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EVENING
 
 The six Sentinels return to the operations room. Captain Adebisi stands beside the communications console.
 
@@ -39,7 +41,7 @@ Silence.
 
 **CHUKWUDI:** When was this received?
 
-**ADEBISI:** A few minutes before your team returned.
+**ADEBISI:** While your team was returning from the last confirmed position.
 
 Tamuno checks the recording details.
 
@@ -120,3 +122,12 @@ The camera slowly moves towards the map. The convoy's last confirmed position re
 - The voice should not be conclusively identified as a convoy member.
 - Do not reveal the source of the warning or the conspiracy.
 - End on the silent communications console and highlighted map.
+
+
+---
+
+## Episode continuity notes
+- The missing convoy is Unity Relief Convoy V-D/17, travelling from Kordai towards Meruba.
+- The main unresolved clues are the pre-departure route amendment, missing supporting authorisation, the first distress recording, the separate undated warning fragment, the later live transmission and the final unclassified signal.
+- The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
+- Scene 1 is reconstructed from the approved scene direction and dialogue beats available in the conversation. Compare it with the original chat draft if exact line-for-line recovery is required.
