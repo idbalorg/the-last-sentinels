@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 6: Ready to Move
 **Location:** SSOG Operational Facility, Nambara  
@@ -19,7 +19,7 @@ Ibrahim enters.
 
 **MUSA:** Equipment is being checked. Nothing outstanding so far.
 
-**TUNDE:** Medical supplies are ready. I've added extra water and emergency treatment supplies.
+**TUNDE:** Medical supplies are ready. I've added extra water, basic trauma supplies and enough to stabilise someone until we can get them proper care.
 
 **IBRAHIM:** Good.
 
@@ -35,7 +35,7 @@ A brief laugh.
 
 Zainab approaches Ibrahim with the map.
 
-**ZAINAB:** I've marked the last confirmed position and the nearby settlements. There are a few places where we may be able to obtain information about the convoy.
+**ZAINAB:** I've marked the last confirmed position and nearby settlements. I'll keep possible witness locations separate from verified sightings.
 
 **IBRAHIM:** Good. Keep those locations separate from confirmed sightings. We don't know whether anyone has seen the convoy.
 
