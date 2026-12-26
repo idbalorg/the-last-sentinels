@@ -1,11 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 1: Before the Briefing
 **Location:** Sentinel Special Operations Group (SSOG) Operational Facility, near Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 06:45, early morning
 
 ### INT. SSOG OPERATIONAL FACILITY – COMMON AREA – EARLY MORNING
 
@@ -71,7 +71,7 @@ Ibrahim stands.
 
 **IBRAHIM:** What's happened?
 
-**DUTY OFFICER:** A relief convoy missed its scheduled check-in this morning. There was also an emergency transmission last night. Regional command wants your team briefed.
+**DUTY OFFICER:** A relief convoy missed its scheduled check-in at 06:00 this morning. There was also an emergency transmission at 18:42 yesterday evening. Regional command wants your team briefed.
 
 The room becomes quiet.
 
