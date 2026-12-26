@@ -776,7 +776,7 @@ They shake hands.
 
 **IBRAHIM:** Has anyone been sent to check the last confirmed position?
 
-**ADEBISI:** A local patrol is heading back to the last confirmed position. They will meet your team there and provide a briefing.
+**ADEBISI:** A local patrol is already at the last confirmed position. They have completed an initial check and will brief your team there.
 
 **IBRAHIM:** Let's get the details.
 
@@ -806,11 +806,9 @@ He points to another marker.
 
 **ADEBISI:** I'll have someone check.
 
-**CHUKWUDI:** You mentioned a local patrol was sent out. When did they leave?
-
-**ADEBISI:** They have just left the base and are heading there now.
-
 **CHUKWUDI:** Have they sent a written report?
+
+**ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
 
 **ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
 
@@ -1196,7 +1194,7 @@ The camera slowly moves towards the map. The convoy's last confirmed position re
 - The route amendment was entered before departure. Its supporting approval is missing and its destination field is blank.
 - The convoy's emergency transmission was received at 18:42 on Day One. It missed its next scheduled check-in at 06:00 on Day Two.
 - The six Sentinels leave Nambara at 07:30 on Day Two under limited authority to travel to Kordai and coordinate with the forward base.
-- A separate written approval allows a limited assessment of the last confirmed position. The local patrol is returning to the location and meets the Sentinels there.
+- A separate written approval allows a limited assessment of the last confirmed position. The local patrol has completed an initial check and is waiting at Dabira Junction when the Sentinels arrive.
 - The last confirmed position is Dabira Junction, a small roadside junction approximately two hours by road from Kordai. It is not the convoy's confirmed stopping point.
 - A separate undated recording containing the fragment "don't use the main road" is received by Kordai Base at 16:38 and forwarded to the team at the junction at approximately 16:50. Its original recording time and source are unknown.
 - A separate live transmission arrives on the convoy's assigned channel at 18:22 while the team is returning to Kordai. The channel does not authenticate the sender.
