@@ -1,11 +1,13 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 9: The Last Known Point
-**Location:** Veyara-Darsen Highway, outskirts of Kordai  
-**Time:** Late morning
+**Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
+**Day:** Two  
+**Time:** Late afternoon
 
-### EXT. VEYARA-DARSEN HIGHWAY – LATE MORNING
+### EXT. VEYARA-DARSEN HIGHWAY – LATE AFTERNOON
 
 The two SDF vehicles travel along the highway. The surroundings become quieter as they move away from Kordai.
 
@@ -19,13 +21,13 @@ The vehicles pull over.
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
-The six Sentinels step out. A few roadside stalls stand nearby. A narrow secondary road branches away from the main highway.
+The six Sentinels step out. A local patrol vehicle is parked a short distance away. Its personnel have arrived ahead of the team and are speaking with a few people near the roadside stalls. A narrow secondary road branches away from the main highway.
 
 **MUSA:** This road leads towards the smaller settlements.
 
 **ZAINAB:** The convoy's original route continues along the main highway.
 
-**CHUKWUDI:** If they followed the movement update, this could be relevant.
+**CHUKWUDI:** If they followed the amended route, this could be relevant.
 
 **IBRAHIM:** Could be. We don't know that they came this way.
 
@@ -79,7 +81,7 @@ A radio crackles.
 
 **IBRAHIM:** Go ahead.
 
-**CAPTAIN ADEBISI (V.O.):** We've received a report from the communications section. There's an additional transmission on the convoy channel.
+**CAPTAIN ADEBISI (V.O.):** We've received an additional transmission on the convoy channel. The recording has been preserved by communications.
 
 **IBRAHIM:** When was it received?
 
