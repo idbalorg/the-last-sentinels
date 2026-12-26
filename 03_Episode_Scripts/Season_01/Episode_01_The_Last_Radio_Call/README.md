@@ -6,6 +6,9 @@ This folder contains the current scene-by-scene screenplay draft for Season 1, E
 
 ## Master documents
 
+- [Episode One Storyboard V1.1](EPISODE_01_STORYBOARD_V1_1.md) (current production reference)
+- [Episode One Storyboard V1.0](../EPISODE_01_STORYBOARD_V1.md) (previous version, retained for history)
+
 - [Complete Screenplay V1.4](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md)
 - [Episode One Continuity Review V1.3](EPISODE_01_CONTINUITY_REVIEW_V1.md)
 
