@@ -1,15 +1,15 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.3
+### Complete Screenplay Draft – Version 1.4
 
-**Status:** Revised working draft. All 11 scenes revised and synchronised. Two-day timeline, deployment authority, patrol movement and radio chronology aligned. Pending user review and production sign-off.
+**Status:** Revised working draft. All 11 scenes revised and synchronised. Convoy manifest, Dabira Junction location, two-day clock chronology, deployment authority, patrol movement and four-part radio evidence sequence aligned. Pending user review and production sign-off.
 
 ---
 
 ## Scene 1: Before the Briefing
 **Location:** Sentinel Special Operations Group (SSOG) Operational Facility, near Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 06:45, early morning
 
 ### INT. SSOG OPERATIONAL FACILITY – COMMON AREA – EARLY MORNING
 
@@ -75,7 +75,7 @@ Ibrahim stands.
 
 **IBRAHIM:** What's happened?
 
-**DUTY OFFICER:** A relief convoy missed its scheduled check-in this morning. There was also an emergency transmission last night. Regional command wants your team briefed.
+**DUTY OFFICER:** A relief convoy missed its scheduled check-in at 06:00 this morning. There was also an emergency transmission at 18:42 yesterday evening. Regional command wants your team briefed.
 
 The room becomes quiet.
 
@@ -132,7 +132,7 @@ The team enters the operations room.
 ## Scene 2: The Incoming Call
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 06:50, early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
@@ -140,11 +140,11 @@ The six Sentinels enter. A large digital display shows northern Aderia. An SDF D
 
 **IBRAHIM:** What have we got?
 
-**DUTY OFFICER:** An emergency transmission from Unity Relief Convoy V-D/17 came in yesterday evening. The convoy had departed Kordai that afternoon and was travelling towards Meruba. It missed its next scheduled check-in this morning.
+**DUTY OFFICER:** An emergency transmission from Unity Relief Convoy V-D/17 came in at 18:42 yesterday evening. The convoy had departed Kordai at 13:20 and was travelling towards Meruba. It missed its next scheduled check-in at 06:00 this morning.
 
 **CHUKWUDI:** How long have they been overdue?
 
-**DUTY OFFICER:** Their next check-in was due this morning. No contact has been confirmed since the emergency transmission.
+**DUTY OFFICER:** The control station raised the alert at 06:20 after the 06:00 check-in was missed. No contact has been confirmed since the emergency transmission.
 
 **IBRAHIM:** How many vehicles?
 
@@ -246,7 +246,7 @@ Everyone turns.
 ## Scene 3: Two Different Accounts
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning, moments after Scene 2
+**Time:** 07:00, early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
@@ -332,7 +332,7 @@ He turns to the Duty Officer.
 
 **IBRAHIM:** How far is the last confirmed position from Kordai?
 
-**DUTY OFFICER:** Approximately two hours by road, depending on conditions.
+**DUTY OFFICER:** Dabira Junction, approximately two hours by road from Kordai under normal conditions.
 
 **CHUKWUDI:** We should request the full movement authorisation trail before we leave.
 
@@ -359,11 +359,11 @@ He turns to the Duty Officer.
 ## Scene 4: What We Know
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 07:10, early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The main display shows a map of northern Aderia. A marker identifies the convoy's last confirmed position along the Veyara-Darsen corridor.
+The main display shows a map of northern Aderia. A marker identifies Dabira Junction on the Veyara-Darsen corridor as the convoy's last confirmed position.
 
 Ibrahim stands before the display. The others gather around the operations table.
 
@@ -449,7 +449,7 @@ The Duty Officer leaves.
 ## Scene 5: The Commander's Decision
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 07:20, early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
@@ -560,7 +560,7 @@ He studies the document.
 ## Scene 6: Ready to Move
 **Location:** SSOG Operational Facility, Nambara  
 **Day:** Two  
-**Time:** Early morning
+**Time:** 07:25–07:30, morning
 
 ### INT. SSOG EQUIPMENT AND PREPARATION ROOM – MORNING
 
@@ -644,7 +644,7 @@ He gets into the vehicle. The engines start. The vehicles move out.
 ## Scene 7: The Road to Kordai
 **Location:** Nambara to Kordai, Veyara Region  
 **Day:** Two  
-**Time:** Morning, continuing into early afternoon
+**Time:** 07:30–13:30, morning to early afternoon
 
 ### EXT. NORTHERN HIGHWAY – MORNING
 
@@ -676,7 +676,7 @@ Musa looks out through the window.
 
 **IBRAHIM:** How much farther to the forward base?
 
-**CHUKWUDI:** We have covered most of the journey. The forward base is expecting us early afternoon, assuming the road stays clear.
+**CHUKWUDI:** We are on schedule. Kordai is expecting us at 13:30, assuming the road stays clear.
 
 **IBRAHIM:** Keep monitoring the route.
 
@@ -748,7 +748,7 @@ The vehicles turn towards the SDF forward base. The camera remains on the city a
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
 **Day:** Two  
-**Time:** Early afternoon
+**Time:** 13:30–14:15, early afternoon
 
 ### EXT. SDF KORDAI FORWARD OPERATIONS BASE – EARLY AFTERNOON
 
@@ -776,7 +776,7 @@ They shake hands.
 
 **IBRAHIM:** Has anyone been sent to check the last confirmed position?
 
-**ADEBISI:** A local patrol reached the last confirmed position shortly before your arrival. They found no vehicle or reliable sign of the convoy. They're waiting there and can brief your team.
+**ADEBISI:** A local patrol is heading back to the last confirmed position. They will meet your team there and provide a briefing.
 
 **IBRAHIM:** Let's get the details.
 
@@ -788,7 +788,7 @@ Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen
 
 He points to another marker.
 
-**ADEBISI:** This is the last confirmed position.
+**ADEBISI:** This is Dabira Junction, the last confirmed position in the movement record.
 
 **ZAINAB:** Who confirmed this position?
 
@@ -808,7 +808,7 @@ He points to another marker.
 
 **CHUKWUDI:** You mentioned a local patrol was sent out. When did they leave?
 
-**ADEBISI:** This morning.
+**ADEBISI:** They have just left the base and are heading there now.
 
 **CHUKWUDI:** Have they sent a written report?
 
@@ -857,9 +857,9 @@ The six gather around the map. The last confirmed position remains highlighted.
 ---
 
 ## Scene 9: The Last Known Point
-**Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
+**Location:** Dabira Junction, Veyara-Darsen corridor, approximately two hours by road from Kordai  
 **Day:** Two  
-**Time:** Late afternoon
+**Time:** 16:20–16:50, late afternoon
 
 ### EXT. VEYARA-DARSEN HIGHWAY – LATE AFTERNOON
 
@@ -943,11 +943,11 @@ A radio crackles.
 
 **IBRAHIM:** Go ahead.
 
-**CAPTAIN ADEBISI (V.O.):** We've received an additional transmission on the convoy channel. The recording has been preserved by communications.
+**CAPTAIN ADEBISI (V.O.):** Regional communications has forwarded a separate audio file. Its original recording timestamp is missing.
 
 **IBRAHIM:** When was it received?
 
-**CAPTAIN ADEBISI (V.O.):** The timestamp is unclear. We're forwarding the recording now.
+**CAPTAIN ADEBISI (V.O.):** It reached Kordai Base at 16:38. That tells us when it was received, not when it was recorded. We're forwarding it now.
 
 Tamuno checks his tablet. A new audio file appears. He opens it.
 
@@ -976,9 +976,9 @@ The team gathers around him. The recording continues, but the voice is swallowed
 ---
 
 ## Scene 10: A Voice in the Static
-**Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
+**Location:** Dabira Junction, Veyara-Darsen corridor, approximately two hours by road from Kordai  
 **Day:** Two  
-**Time:** Late afternoon
+**Time:** 16:50–17:05, late afternoon
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
@@ -1042,11 +1042,11 @@ Ibrahim nods.
 
 A radio crackles.
 
-**CAPTAIN ADEBISI (V.O.):** Sentinels, please return to the forward base. We have received another update from regional communications.
+**CAPTAIN ADEBISI (V.O.):** Sentinels, regional communications has asked us to monitor the convoy's assigned channel. Return to the forward base so we can monitor it with the communications team.
 
 **IBRAHIM:** What kind of update?
 
-**CAPTAIN ADEBISI (V.O.):** A further transmission has come through on the convoy's assigned channel. Please return to base. I want you to hear the recording there.
+**CAPTAIN ADEBISI (V.O.):** We may receive further traffic on that channel. I want your team present when we review it.
 
 Ibrahim looks at the team.
 
@@ -1069,7 +1069,7 @@ The Sentinels move towards their vehicles. Tamuno saves the recording and secure
 ## Scene 11: The Call That Should Not Exist
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
 **Day:** Two  
-**Time:** Evening
+**Time:** 18:22–19:18, evening
 
 ### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EVENING
 
@@ -1077,7 +1077,7 @@ The six Sentinels return to the operations room. Captain Adebisi stands beside t
 
 **IBRAHIM:** You said there was another update.
 
-**ADEBISI:** Yes. It was received while your vehicles were returning from the junction. The operator recorded it immediately.
+**ADEBISI:** Yes. It was received at 18:22 while your vehicles were returning from Dabira Junction. The operator preserved the live reception immediately.
 
 Tamuno moves towards the console.
 
@@ -1157,7 +1157,7 @@ He pauses.
 
 The six Sentinels stand around the operations table. The main display shows the last confirmed convoy position.
 
-A communications light begins blinking.
+At 19:18, a communications light begins blinking.
 
 **COMMUNICATIONS OPERATOR:** Sir...
 
