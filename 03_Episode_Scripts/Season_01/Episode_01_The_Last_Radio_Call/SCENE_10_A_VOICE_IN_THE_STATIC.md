@@ -73,7 +73,7 @@ A radio crackles.
 
 **IBRAHIM:** What kind of update?
 
-**CAPTAIN ADEBISI (V.O.):** A new transmission has just come through on the convoy's assigned channel. It was received while your team was at the junction. I want you to hear it at the base.
+**CAPTAIN ADEBISI (V.O.):** A further transmission has come through on the convoy's assigned channel. Please return to base. I want you to hear the recording there.
 
 Ibrahim looks at the team.
 
