@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 4: What We Know
 **Location:** SSOG Operational Facility, Nambara  
@@ -39,15 +39,15 @@ Ibrahim stands before the display. The others gather around the operations table
 
 **IBRAHIM:** Keep working on it. Don't force a conclusion from incomplete audio.
 
-**IBRAHIM:** Tunde. Medical and civilian considerations.
+**IBRAHIM:** Tunde. What do we need to prepare for?
 
-**TUNDE:** We have no confirmed casualties, no medical request and no indication of the condition of anyone in the convoy. But if they've been stranded since their last transmission, we should prepare for injuries, dehydration and people who may need urgent medical attention.
+**TUNDE:** We have no confirmed casualties or medical request. We don't know the condition of the drivers, escort personnel or relief workers. I'll prepare for injuries, dehydration and anyone who may need urgent care. We should also get the passenger list before we leave.
 
 **IBRAHIM:** Agreed.
 
 Musa steps towards the map.
 
-**MUSA:** The last confirmed position is not a settlement. There are a few smaller communities in that stretch, but much of the road is isolated.
+**MUSA:** The last confirmed position is outside the main settlements. There are smaller communities along that stretch, but long gaps between them. If the convoy stopped, someone may have seen it. That doesn't mean they will know what happened.
 
 **ZAINAB:** Could someone from those communities have seen the convoy?
 
@@ -77,7 +77,7 @@ The Duty Officer approaches with a printed communication summary.
 
 The Duty Officer leaves.
 
-**IBRAHIM:** We have enough to prepare. Not enough to explain what happened. Let's get ready.
+**IBRAHIM:** We have enough to prepare. We do not have enough to explain what happened. Keep those two things separate.
 
 **CUT TO BLACK.**
 
