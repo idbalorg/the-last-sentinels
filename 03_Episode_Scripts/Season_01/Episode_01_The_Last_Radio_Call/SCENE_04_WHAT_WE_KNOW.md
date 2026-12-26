@@ -1,8 +1,10 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 4: What We Know
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
@@ -19,7 +21,7 @@ Ibrahim stands before the display. The others gather around the operations table
 
 **IBRAHIM:** Any confirmed change to that route?
 
-**CHUKWUDI:** The record shows a movement update after departure. But the destination field is blank, and the supporting authorisation isn't attached.
+**CHUKWUDI:** The record refers to a route amendment entered before departure. But the destination field is blank, and the supporting authorisation isn't attached.
 
 **IBRAHIM:** Zainab. Communications.
 
@@ -61,7 +63,7 @@ Chukwudi studies the map.
 
 Ibrahim looks around the table.
 
-**IBRAHIM:** A relief convoy departed Kordai. A movement update was recorded after departure. The convoy questioned the instruction. We have an incomplete transmission and no confirmed contact since. We do not know who issued the instruction, whether the convoy changed its route or what happened to the people inside those vehicles.
+**IBRAHIM:** A relief convoy departed Kordai under a movement plan that included an amended route. The convoy questioned that amendment over the radio. We have an incomplete transmission and no confirmed contact since. We do not know who prepared the amendment, whether the convoy followed it or what happened to the people inside those vehicles.
 
 The Duty Officer approaches with a printed communication summary.
 
