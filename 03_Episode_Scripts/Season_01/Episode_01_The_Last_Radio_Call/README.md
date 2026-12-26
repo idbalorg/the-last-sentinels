@@ -32,13 +32,7 @@ This folder contains the current scene-by-scene screenplay draft for Season 1, E
 
 ## Continuity points
 
-- The convoy comprises four vehicles and eleven people. See the Missing Convoy Master Case File for the manifest.
-- The last confirmed position is Dabira Junction, approximately two hours by road from Kordai.
+- The convoy comprises four vehicles and eleven people. See the Missing Convoy Master Case File V1.3 for the full manifest.
+- The last confirmed position is Dabira Junction, approximately two hours by road from Kordai. It is not a confirmed disappearance site.
 - The Day One / Day Two clock timeline and four separate radio events are recorded in the Episode One Continuity Review V1.3.
-
-
-- The episode moves from Nambara to Kordai, then to an unnamed roadside junction on the Veyara-Darsen corridor.
-- The last confirmed position is approximately two hours by road from Kordai. It is not described as being on Kordai's outskirts.
-- The convoy is Unity Relief Convoy V-D/17, travelling from Kordai towards Meruba.
-- The central clues include the unexplained route amendment, missing supporting authorisation, conflicting audio records, unclear timestamps and unexpected transmissions.
 - The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records, not betrayal within the team.
