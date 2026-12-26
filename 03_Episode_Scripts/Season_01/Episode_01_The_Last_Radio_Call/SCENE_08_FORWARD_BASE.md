@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
@@ -33,7 +33,7 @@ They shake hands.
 
 **IBRAHIM:** Has anyone been sent to check the last confirmed position?
 
-**ADEBISI:** A local patrol was assigned to make an initial assessment. They haven't reported anything conclusive.
+**ADEBISI:** A local patrol reached the last confirmed position shortly before your arrival. They found no vehicle or reliable sign of the convoy. They're waiting there and can brief your team.
 
 **IBRAHIM:** Let's get the details.
 
@@ -67,9 +67,9 @@ He points to another marker.
 
 **ADEBISI:** This morning.
 
-**CHUKWUDI:** Have they made contact?
+**CHUKWUDI:** Have they sent a written report?
 
-**ADEBISI:** They checked in once. They're still moving towards the last confirmed position. I'll direct them to meet your team there.
+**ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
 
 **MUSA:** Did they report anything unusual along the road?
 
@@ -91,11 +91,11 @@ He points to another marker.
 
 Adebisi nods.
 
-**ADEBISI:** I'll request confirmation for your team to inspect the last confirmed position.
+**ADEBISI:** Your written authority only covers travel to Kordai and coordination with this base. I'll request separate approval for the limited assessment.
 
-Adebisi checks his phone. A few moments later, he receives a message.
+Adebisi makes the request. A few moments later, a reply arrives.
 
-**ADEBISI:** Regional command has approved a limited assessment of that location. Stay within the assigned corridor and report any new findings before taking further action.
+**ADEBISI:** Regional command has approved a limited assessment of the last confirmed position. Stay within the assigned corridor. Report your findings before taking any further action.
 
 **IBRAHIM:** Understood. We'll keep to that scope.
 
