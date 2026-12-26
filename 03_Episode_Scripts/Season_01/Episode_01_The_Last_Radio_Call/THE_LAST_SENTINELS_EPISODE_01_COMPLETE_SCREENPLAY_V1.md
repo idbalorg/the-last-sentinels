@@ -11,6 +11,7 @@
 
 ## Scene 1: Before the Briefing
 **Location:** SSOG Operational Facility, near Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG OPERATIONAL FACILITY – COMMON AREA – MORNING
@@ -94,6 +95,7 @@ The camera holds on the communications equipment. A faint burst of static comes 
 
 ## Scene 2: The Incoming Call
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
@@ -209,6 +211,7 @@ Everyone turns.
 
 ## Scene 3: Two Different Accounts
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning, moments after Scene 2
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
@@ -323,6 +326,7 @@ He turns to the Duty Officer.
 
 ## Scene 4: What We Know
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
@@ -416,6 +420,7 @@ The Duty Officer leaves.
 
 ## Scene 5: The Commander's Decision
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
@@ -530,6 +535,7 @@ He studies the document.
 
 ## Scene 6: Ready to Move
 **Location:** SSOG Operational Facility, Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG EQUIPMENT AND PREPARATION ROOM – MORNING
@@ -617,7 +623,8 @@ He gets into the vehicle. The engines start. The vehicles move out.
 
 ## Scene 7: The Road to Kordai
 **Location:** Nambara to Kordai, Veyara Region  
-**Time:** Morning
+**Day:** Two  
+**Time:** Morning, continuing into early afternoon
 
 ### EXT. NORTHERN HIGHWAY – MORNING
 
@@ -724,9 +731,10 @@ The vehicles turn towards the SDF forward base. The camera remains on the city a
 
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
+**Day:** Two  
 **Time:** Early afternoon
 
-### EXT. SDF KORDAI FORWARD OPERATIONS BASE – LATE MORNING
+### EXT. SDF KORDAI FORWARD OPERATIONS BASE – EARLY AFTERNOON
 
 The two SDF transport vehicles approach the entrance. A sentry checks their identification before allowing them through.
 
@@ -756,7 +764,7 @@ They shake hands.
 
 **IBRAHIM:** Let's get the details.
 
-### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – LATE MORNING
+### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EARLY AFTERNOON
 
 Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen corridor is displayed.
 
@@ -788,7 +796,7 @@ He points to another marker.
 
 **CHUKWUDI:** Have they made contact?
 
-**ADEBISI:** They checked in once. They were still moving towards the last confirmed position.
+**ADEBISI:** They checked in once. They're still moving towards the last confirmed position. I'll direct them to meet your team there.
 
 **MUSA:** Did they report anything unusual along the road?
 
@@ -837,10 +845,11 @@ The six gather around the map. The last confirmed position remains highlighted.
 **Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 9: The Last Known Point
-**Location:** Veyara-Darsen Highway, outskirts of Kordai  
+**Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
+**Day:** Two  
 **Time:** Late afternoon
 
-### EXT. VEYARA-DARSEN HIGHWAY – LATE MORNING
+### EXT. VEYARA-DARSEN HIGHWAY – LATE AFTERNOON
 
 The two SDF vehicles travel along the highway. The surroundings become quieter as they move away from Kordai.
 
@@ -854,7 +863,7 @@ The vehicles pull over.
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
-The six Sentinels step out. A few roadside stalls stand nearby. A narrow secondary road branches away from the main highway.
+The six Sentinels step out. A local patrol vehicle is parked a short distance away. Its personnel have arrived ahead of the team and are speaking with a few people near the roadside stalls. A narrow secondary road branches away from the main highway.
 
 **MUSA:** This road leads towards the smaller settlements.
 
@@ -951,7 +960,8 @@ The team gathers around him. The recording continues, but the voice is swallowed
 **Season 1, Episode 1: The Last Radio Call**
 
 ## Scene 10: A Voice in the Static
-**Location:** Veyara-Darsen Highway, outskirts of Kordai  
+**Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
+**Day:** Two  
 **Time:** Late afternoon
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
@@ -1046,9 +1056,10 @@ The Sentinels move towards their vehicles. Tamuno saves the recording and secure
 
 ## Scene 11: The Call That Should Not Exist
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
-**Time:** Late afternoon
+**Day:** Two  
+**Time:** Evening
 
-### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – LATE MORNING
+### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EVENING
 
 The six Sentinels return to the operations room. Captain Adebisi stands beside the communications console.
 
@@ -1169,6 +1180,6 @@ The camera slowly moves towards the map. The convoy's last confirmed position re
 
 ## Episode continuity notes
 - The missing convoy is Unity Relief Convoy V-D/17, travelling from Kordai towards Meruba.
-- The main unresolved clues are the pre-departure route amendment, missing supporting authorisation, conflicting audio records, uncertain timestamps and unexpected transmissions.
+- The main unresolved clues are the pre-departure route amendment, missing supporting authorisation, the first distress recording, the separate undated warning fragment, the later live transmission and the final unclassified signal.
 - The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
 - Scene 1 is reconstructed from the approved scene direction and dialogue beats available in the conversation. Compare it with the original chat draft if exact line-for-line recovery is required.
