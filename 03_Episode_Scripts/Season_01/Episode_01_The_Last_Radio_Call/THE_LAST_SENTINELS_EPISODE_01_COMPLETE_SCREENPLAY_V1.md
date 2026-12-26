@@ -724,7 +724,7 @@ The vehicles turn towards the SDF forward base. The camera remains on the city a
 
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
-**Time:** Late afternoon
+**Time:** Early afternoon
 
 ### EXT. SDF KORDAI FORWARD OPERATIONS BASE – LATE MORNING
 
@@ -838,7 +838,7 @@ The six gather around the map. The last confirmed position remains highlighted.
 
 ## Scene 9: The Last Known Point
 **Location:** Veyara-Darsen Highway, outskirts of Kordai  
-**Time:** Early evening
+**Time:** Late afternoon
 
 ### EXT. VEYARA-DARSEN HIGHWAY – LATE MORNING
 
@@ -952,7 +952,7 @@ The team gathers around him. The recording continues, but the voice is swallowed
 
 ## Scene 10: A Voice in the Static
 **Location:** Veyara-Darsen Highway, outskirts of Kordai  
-**Time:** Early evening
+**Time:** Late afternoon
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
@@ -1046,7 +1046,7 @@ The Sentinels move towards their vehicles. Tamuno saves the recording and secure
 
 ## Scene 11: The Call That Should Not Exist
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
-**Time:** Early evening
+**Time:** Late afternoon
 
 ### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – LATE MORNING
 
