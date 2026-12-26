@@ -1191,23 +1191,15 @@ The camera slowly moves towards the map. The convoy's last confirmed position re
 ---
 
 ## Episode continuity notes
-- The missing convoy is Unity Relief Convoy V-D/17, travelling from Kordai towards Meruba.
-- The main unresolved clues are the pre-departure route amendment, missing supporting authorisation, the first distress recording, the separate undated warning fragment, the later live transmission and the final unclassified signal.
-- The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
-- Scene 1 is reconstructed from the approved scene direction and dialogue beats available in the conversation. Compare it with the original chat draft if exact line-for-line recovery is required.
 
----
-
-## Episode continuity notes
-
-- Unity Relief Convoy V-D/17 departed Kordai on Day One afternoon, travelling towards Meruba.
+- Unity Relief Convoy V-D/17 departed Kordai Logistics Depot at 13:20 on Day One, travelling towards Meruba.
 - The route amendment was entered before departure. Its supporting approval is missing and its destination field is blank.
-- The convoy's emergency transmission was received on Day One evening. The convoy missed its next scheduled check-in on Day Two morning.
-- The six Sentinels leave Nambara on Day Two morning under limited authority to travel to Kordai and coordinate with the forward base.
-- A separate written approval allows a limited assessment of the last confirmed position. The patrol reaches the location before the Sentinels.
-- The last confirmed position is an unnamed roadside junction approximately two hours by road from Kordai. It is not the convoy's confirmed stopping point.
-- A separate undated recording containing the fragment "don't use the main road" is forwarded to the team at the junction. Its original recording time and source are unknown.
-- A later live transmission arrives on the convoy's assigned channel while the team is returning to Kordai. The channel does not authenticate the sender.
-- A final brief signal is received at the base. It contains no intelligible message and remains unclassified.
+- The convoy's emergency transmission was received at 18:42 on Day One. It missed its next scheduled check-in at 06:00 on Day Two.
+- The six Sentinels leave Nambara at 07:30 on Day Two under limited authority to travel to Kordai and coordinate with the forward base.
+- A separate written approval allows a limited assessment of the last confirmed position. The local patrol is returning to the location and meets the Sentinels there.
+- The last confirmed position is Dabira Junction, a small roadside junction approximately two hours by road from Kordai. It is not the convoy's confirmed stopping point.
+- A separate undated recording containing the fragment "don't use the main road" is received by Kordai Base at 16:38 and forwarded to the team at the junction at approximately 16:50. Its original recording time and source are unknown.
+- A separate live transmission arrives on the convoy's assigned channel at 18:22 while the team is returning to Kordai. The channel does not authenticate the sender.
+- A final brief signal is received at 19:18 at the base. It contains no intelligible message and remains unclassified.
 - The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
 - Scene 1 develops an earlier reconstruction of the approved scene direction and dialogue beats. It is not a verbatim recovery of the original chat draft.
