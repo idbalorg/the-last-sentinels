@@ -128,11 +128,11 @@ The officer points to the map.
 
 Static fills the room.
 
-**CONVOY RADIO OPERATOR (V.O.):** Kordai Control, this is Unity Relief Convoy V-D/17. We have received a change in movement instructions. Repeat, we have received a change in—
+**CONVOY RADIO OPERATOR (V.O.):** Kordai Control, this is Unity Relief Convoy V-D/17. Our movement sheet shows an amended route instruction. We need confirmation before we proceed—
 
 The signal breaks. A faint voice returns.
 
-**CONVOY RADIO OPERATOR (V.O.):** We were told to leave the main route. Something is not—
+**CONVOY RADIO OPERATOR (V.O.):** The amended route does not match the plan we were briefed on. Please confirm—
 
 Static. Silence.
 
@@ -215,7 +215,7 @@ Everyone turns.
 
 The raw audio waveform fills Tamuno's screen. He replays a section, adjusting the playback speed.
 
-**CONVOY RADIO OPERATOR (V.O.):** ...received new movement instructions. Confirming with Kordai Control...
+**CONVOY RADIO OPERATOR (V.O.):** ...we received the amended movement sheet before departure. Confirming the route with Kordai Control...
 
 The recording cuts. A second voice comes through, faint and distorted.
 
@@ -245,13 +245,13 @@ He plays it again.
 
 Chukwudi opens the movement summary.
 
-**CHUKWUDI:** The convoy was cleared to use the main Veyara-Darsen highway. Departure from Kordai was recorded. Four vehicles. No approved route change listed.
+**CHUKWUDI:** The convoy was cleared for the Veyara-Darsen corridor. Departure from Kordai was recorded. Four vehicles. The summary refers to an amended route, but the supporting approval is missing.
 
 **ZAINAB:** Check the authorisation section.
 
 Chukwudi scrolls.
 
-**CHUKWUDI:** There's an entry here. A movement update was issued after departure.
+**CHUKWUDI:** There's an entry here. The route amendment was entered before departure, but the supporting approval is missing.
 
 **IBRAHIM:** By whom?
 
@@ -271,9 +271,9 @@ Chukwudi scrolls.
 
 They compare the two screens.
 
-**ZAINAB:** The operator asks Kordai Control to confirm the instruction.
+**ZAINAB:** The operator is asking Kordai Control to confirm the amended route before proceeding.
 
-**CHUKWUDI:** But the movement record says the instruction was already authorised.
+**CHUKWUDI:** But the movement summary treats the amendment as approved, even though the supporting authorisation is missing.
 
 **TAMUNO:** And the voice on the recording says the same thing.
 
@@ -339,7 +339,7 @@ Ibrahim stands before the display. The others gather around the operations table
 
 **IBRAHIM:** Any confirmed change to that route?
 
-**CHUKWUDI:** The record shows a movement update after departure. But the destination field is blank, and the supporting authorisation isn't attached.
+**CHUKWUDI:** The record refers to a route amendment entered before departure. But the destination field is blank, and the supporting authorisation isn't attached.
 
 **IBRAHIM:** Zainab. Communications.
 
@@ -479,6 +479,16 @@ He gives the team tasks.
 **CHUKWUDI:** And if we lose more time?
 
 **IBRAHIM:** We document every request and every response. I want a clear record of what we knew and when we knew it.
+
+The Duty Officer returns with a new message on the command terminal.
+
+**DUTY OFFICER:** Sir, regional command has amended its instruction. Your team is authorised to proceed to Kordai for a limited initial assessment and to coordinate with the forward base. Any further field action will require confirmation from the regional commander.
+
+Ibrahim reads the message carefully.
+
+**IBRAHIM:** Acknowledge receipt. Chukwudi, record the authorisation and its limits.
+
+**CHUKWUDI:** Understood, sir.
 
 **IBRAHIM:** Nobody is to turn an assumption into a fact. We don't know what happened to that convoy. We owe them the truth, not a story we've invented.
 
@@ -639,7 +649,7 @@ Musa looks out through the window.
 
 **IBRAHIM:** How much farther to the forward base?
 
-**CHUKWUDI:** At this pace, a little over an hour.
+**CHUKWUDI:** Several hours, sir. The road conditions will determine the exact time. I'll update you as we get closer.
 
 **IBRAHIM:** Keep monitoring the route.
 
@@ -714,7 +724,7 @@ The vehicles turn towards the SDF forward base. The camera remains on the city a
 
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
-**Time:** Late morning
+**Time:** Late afternoon
 
 ### EXT. SDF KORDAI FORWARD OPERATIONS BASE – LATE MORNING
 
@@ -822,7 +832,7 @@ The six gather around the map. The last confirmed position remains highlighted.
 
 ## Scene 9: The Last Known Point
 **Location:** Veyara-Darsen Highway, outskirts of Kordai  
-**Time:** Late morning
+**Time:** Early evening
 
 ### EXT. VEYARA-DARSEN HIGHWAY – LATE MORNING
 
@@ -898,7 +908,7 @@ A radio crackles.
 
 **IBRAHIM:** Go ahead.
 
-**CAPTAIN ADEBISI (V.O.):** We've received a report from the communications section. There's an additional transmission on the convoy channel.
+**CAPTAIN ADEBISI (V.O.):** We've received an additional transmission on the convoy channel. The recording has been preserved by communications.
 
 **IBRAHIM:** When was it received?
 
@@ -936,7 +946,7 @@ The team gathers around him. The recording continues, but the voice is swallowed
 
 ## Scene 10: A Voice in the Static
 **Location:** Veyara-Darsen Highway, outskirts of Kordai  
-**Time:** Late morning
+**Time:** Early evening
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
@@ -1030,7 +1040,7 @@ The Sentinels move towards their vehicles. Tamuno saves the recording and secure
 
 ## Scene 11: The Call That Should Not Exist
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
-**Time:** Late morning
+**Time:** Early evening
 
 ### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – LATE MORNING
 
@@ -1066,7 +1076,7 @@ Silence.
 
 **CHUKWUDI:** When was this received?
 
-**ADEBISI:** A few minutes before your team returned.
+**ADEBISI:** While your team was returning from the last confirmed position.
 
 Tamuno checks the recording details.
 
