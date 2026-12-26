@@ -1,11 +1,11 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.3
+### Individual Scene Draft – Version 1.4
 
 ## Scene 10: A Voice in the Static
-**Location:** Remote junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai  
+**Location:** Dabira Junction, Veyara-Darsen corridor, approximately two hours by road from Kordai  
 **Day:** Two  
-**Time:** Late afternoon
+**Time:** 16:50–17:05, late afternoon
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
@@ -69,11 +69,11 @@ Ibrahim nods.
 
 A radio crackles.
 
-**CAPTAIN ADEBISI (V.O.):** Sentinels, please return to the forward base. We have received another update from regional communications.
+**CAPTAIN ADEBISI (V.O.):** Sentinels, regional communications has asked us to monitor the convoy's assigned channel. Return to the forward base so we can monitor it with the communications team.
 
 **IBRAHIM:** What kind of update?
 
-**CAPTAIN ADEBISI (V.O.):** A further transmission has come through on the convoy's assigned channel. Please return to base. I want you to hear the recording there.
+**CAPTAIN ADEBISI (V.O.):** We may receive further traffic on that channel. I want your team present when we review it.
 
 Ibrahim looks at the team.
 
