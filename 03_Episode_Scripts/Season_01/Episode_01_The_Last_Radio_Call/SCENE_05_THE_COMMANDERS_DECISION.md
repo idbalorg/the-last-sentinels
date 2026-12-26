@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 5: The Commander's Decision
 **Location:** SSOG Operational Facility, Nambara  
@@ -25,7 +25,7 @@ The Duty Officer returns.
 
 **IBRAHIM:** Understood, sir. But the convoy is overdue, and we have an incomplete distress transmission.
 
-**REGIONAL COMMANDER (V.O.):** Your unit is not to make an independent deployment based on an unverified recording. Wait for further instructions.
+**REGIONAL COMMANDER (V.O.):** Your unit is not authorised to deploy independently on the strength of an unverified recording. Remain at the facility and wait for further instructions.
 
 Ibrahim pauses.
 
@@ -37,7 +37,7 @@ The line goes silent.
 
 **TUNDE:** So, we're waiting?
 
-**IBRAHIM:** We're not going to ignore an order. But we're not going to sit here doing nothing either.
+**IBRAHIM:** We will follow the order. We can still prepare, preserve the evidence and request a limited assessment through the proper channel.
 
 He gives the team tasks.
 
@@ -71,7 +71,7 @@ He gives the team tasks.
 
 The Duty Officer returns with a new message on the command terminal.
 
-**DUTY OFFICER:** Sir, regional command has amended its instruction. Your team is authorised to proceed to Kordai for a limited initial assessment and to coordinate with the forward base. Any further field action will require confirmation from the regional commander.
+**DUTY OFFICER:** Sir, regional command has amended its instruction. Your team is authorised to travel to Kordai, coordinate with the forward base and prepare for a limited initial assessment. Do not proceed beyond Kordai without separate approval.
 
 Ibrahim reads the message carefully.
 
@@ -79,7 +79,7 @@ Ibrahim reads the message carefully.
 
 **CHUKWUDI:** Understood, sir.
 
-**IBRAHIM:** Nobody is to turn an assumption into a fact. We don't know what happened to that convoy. We owe them the truth, not a story we've invented.
+**IBRAHIM:** We have permission to reach Kordai, not permission to do whatever we think is necessary. We stay within the written limits. Nobody turns an assumption into a fact.
 
 The Duty Officer returns to the display.
 
