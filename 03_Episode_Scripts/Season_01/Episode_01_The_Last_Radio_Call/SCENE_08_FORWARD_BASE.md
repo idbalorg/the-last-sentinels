@@ -1,11 +1,13 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
-**Time:** Late morning
+**Day:** Two  
+**Time:** Early afternoon
 
-### EXT. SDF KORDAI FORWARD OPERATIONS BASE – LATE MORNING
+### EXT. SDF KORDAI FORWARD OPERATIONS BASE – EARLY AFTERNOON
 
 The two SDF transport vehicles approach the entrance. A sentry checks their identification before allowing them through.
 
@@ -35,11 +37,11 @@ They shake hands.
 
 **IBRAHIM:** Let's get the details.
 
-### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – LATE MORNING
+### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EARLY AFTERNOON
 
 Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen corridor is displayed.
 
-**ADEBISI:** This is the convoy's approved route. They departed Kordai and were expected to continue along the main highway towards Meruba.
+**ADEBISI:** This is the route shown on the original movement plan. The convoy departed Kordai and was expected to continue towards Meruba. The amended sheet points to a different route, but the supporting approval is missing.
 
 He points to another marker.
 
@@ -67,7 +69,7 @@ He points to another marker.
 
 **CHUKWUDI:** Have they made contact?
 
-**ADEBISI:** They checked in once. They were still moving towards the last confirmed position.
+**ADEBISI:** They checked in once. They're still moving towards the last confirmed position. I'll direct them to meet your team there.
 
 **MUSA:** Did they report anything unusual along the road?
 
@@ -89,7 +91,13 @@ He points to another marker.
 
 Adebisi nods.
 
-**IBRAHIM:** Let's review everything we've got before we move.
+**ADEBISI:** I'll request confirmation for your team to inspect the last confirmed position.
+
+Adebisi checks his phone. A few moments later, he receives a message.
+
+**ADEBISI:** Regional command has approved a limited assessment of that location. Stay within the assigned corridor and report any new findings before taking further action.
+
+**IBRAHIM:** Understood. We'll keep to that scope.
 
 The six gather around the map. The last confirmed position remains highlighted.
 
