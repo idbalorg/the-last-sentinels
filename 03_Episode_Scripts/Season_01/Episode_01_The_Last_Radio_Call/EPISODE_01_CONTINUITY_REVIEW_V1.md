@@ -1,106 +1,105 @@
 # THE LAST SENTINELS
 ## Episode One Continuity Review
 **Episode:** The Last Radio Call  
-**Review version:** 1.2  
-**Screenplay reviewed:** Complete Screenplay V1.3  
-**Status:** Revised scene set audited; remaining production decisions are listed below.
+**Review version:** 1.3  
+**Screenplay reviewed:** Complete Screenplay V1.4  
+**Status:** Episode One working timeline and convoy manifest aligned; not yet production-locked.
 
 ## 1. Purpose
 
-This review checks the 11-scene Episode One screenplay against the Season One Master Episode Outline, Missing Convoy Master Case File and Season One Continuity and Story Tracker.
+This review checks the 11-scene screenplay against the Season One Master Episode Outline, Missing Convoy Master Case File V1.3, Aderia World and Geography Bible, and Season One Continuity and Story Tracker.
 
-The review preserves the six established Sentinels, Unity Relief Convoy V-D/17, the fictional Republic of Aderia, the Sentinel Defence Force and the episode's unresolved radio mystery.
+## 2. Locked working decisions
 
-## 2. Corrections confirmed in Version 1.3
+### Convoy
+- **Name / reference:** Unity Relief Convoy V-D/17.
+- **Departure:** Kordai Logistics Depot, Veyara.
+- **Destination:** Meruba Regional Distribution Centre, Darsen.
+- **Vehicles:** Four in total: one SDF escort vehicle, two relief cargo trucks and one logistics/medical support vehicle.
+- **Personnel:** Eleven in total. The full names, roles and vehicle allocation are recorded in the Missing Convoy Master Case File V1.3.
+- **Hidden material:** A sealed case containing duplicate procurement and delivery records.
 
-### A. Deployment authority
-Scene Five records a written amendment from regional command authorising travel to Kordai for a limited initial assessment and coordination with the forward base. Scene Eight records separate approval for a limited assessment of the last confirmed position, within the assigned corridor. Ibrahim follows and documents the limits of both authorisations.
+### Last confirmed position
+**Dabira Junction**, a small roadside junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai under normal conditions. It is the last position recorded in the official movement log. It is not proof that the convoy stopped there or that the later distress transmission originated there.
 
-### B. Journey and scene timing
-Scene Seven covers the several-hour journey from Nambara to Kordai, beginning in the morning and arriving early afternoon. Scene Eight takes place early afternoon. Scene Nine and Scene Ten take place late afternoon. Scene Eleven takes place in the evening.
+### Timeline
+| Day / time | Event |
+|---|---|
+| Day One, 13:20 | Convoy departs Kordai Logistics Depot |
+| Day One, 15:35 | Last routine check-in from Dabira Junction |
+| Day One, 18:42–18:46 | Incomplete emergency transmission; contact ends |
+| Day Two, 06:00 | Convoy misses scheduled check-in |
+| Day Two, 06:20 | Regional command alerts SSOG |
+| Day Two, 06:45 | SSOG briefing begins |
+| Day Two, 07:30–13:30 | Sentinels travel from Nambara to Kordai |
+| Day Two, 13:30–14:15 | Forward-base briefing and separate site-assessment approval |
+| Day Two, 14:20–16:20 | Travel from Kordai to Dabira Junction |
+| Day Two, 16:20–17:05 | Junction assessment and review of separate undated warning |
+| Day Two, 17:05–19:05 | Return to Kordai |
+| Day Two, 18:22 | Live transmission received while Sentinels are returning |
+| Day Two, 19:05 | Sentinels arrive at Kordai Base and hear the preserved transmission |
+| Day Two, 19:18 | Final brief, unclassified signal |
 
-The geography bible's approximate 420 km / six-hour Nambara-to-Kordai journey remains a planning estimate, not a fixed production timestamp.
+The calendar date is deliberately not shown because Aderia's calendar system has not been established. Day One and Day Two with 24-hour times are the production reference.
 
-### C. Route amendment chronology
-The route amendment was entered before the convoy departed. The convoy questions the amended route over the radio. The supporting approval is missing and the destination field is blank. The screenplay does not identify the responsible person at this stage.
+## 3. Radio evidence sequence
 
-### D. Patrol and last confirmed position
-Scene Eight establishes that a local patrol has reached the last confirmed position and is waiting there. Scene Nine shows the Sentinels travelling to that same junction and meeting the patrol. The patrol is not shown travelling ahead of the team during the scene transition.
+1. **Day One, 18:42–18:46:** Original distress transmission. The convoy questions the amended route; a second unidentified voice says the instruction has already been approved.
+2. **Day Two, 16:38 receipt:** Separate audio file forwarded to Kordai Base. Its original recording timestamp and source are unknown. It contains the fragment “don't use the main road”. The team receives it at the junction at approximately 16:50.
+3. **Day Two, 18:22:** Separate live reception on the convoy's assigned channel while the Sentinels are returning to Kordai. It warns against trusting the movement record. The channel and call sign do not authenticate the sender.
+4. **Day Two, 19:18:** Final brief signal at Kordai Base. No intelligible message; logged as unclassified.
 
-The location remains an unnamed roadside junction on the Veyara-Darsen corridor, approximately two hours by road from Kordai.
+A file's receipt time must never be presented as its original recording time. Preserve source files, receipt logs and transfer history.
 
-### E. Radio evidence and chronology
-The screenplay distinguishes four separate items:
-1. The incomplete Day One evening distress transmission, in which the convoy questions an amended route.
-2. A separate warning fragment containing the words “don't use the main road”. Its original recording time and source are unknown.
-3. A further transmission on the convoy's assigned channel, received by Kordai Base while the Sentinels are returning from the junction on Day Two evening. The speaker and location are not authenticated.
-4. A final brief incoming signal with no intelligible message, logged as unclassified.
+## 4. Scene continuity audit
 
-Scene Ten now asks the team to return to base to hear the further transmission. Scene Eleven establishes that it arrived while their vehicles were returning. This keeps the undated warning fragment separate from the later live reception.
+| Scene | Continuity result |
+|---|---|
+| 1. Before the Briefing | Alert and missed check-in aligned to Day Two morning. |
+| 2. The Incoming Call | Distress transmission and missed check-in times made explicit. |
+| 3. Two Different Accounts | Dabira Junction identified as the last recorded position; route amendment remains unverified. |
+| 4. What We Know | Team separates the recorded position from assumptions about the convoy's actual movements. |
+| 5. The Commander's Decision | Limited travel authority and separate assessment approval retained. |
+| 6. Ready to Move | Preparation leads to 07:30 departure. |
+| 7. The Road to Kordai | Six-hour journey ends at 13:30. |
+| 8. Forward Base | Patrol is en route to meet the Sentinels at Dabira Junction; no premature arrival. |
+| 9. The Last Known Point | Team reaches Dabira Junction at 16:20 and receives the separate undated audio file. |
+| 10. A Voice in the Static | The undated fragment is analysed; the team returns to base to monitor the convoy channel. |
+| 11. The Call That Should Not Exist | Live transmission is received at 18:22 while team is returning; final signal occurs at 19:18. |
 
-### F. Character and story continuity
-- All six principal Sentinels are present and established as an experienced team.
-- Their disagreements concern judgement, evidence and method. There is no deliberate betrayal within the six.
-- The wider conspiracy remains external to the team and is not explained prematurely.
-- Nigerian cultural and linguistic identities remain part of the characters' backgrounds, while Aderia and its institutions remain fictional.
-- The witness at the junction is uncertain. His recollection is not treated as proof that the convoy passed through.
+## 5. Convoy outcome reserved for the season arc
 
-## 3. Scene-by-scene audit
+The working season outcome is that all eleven convoy personnel are ultimately located alive by the end of Episode Eight. Some require medical attention. Two remain unaccounted for until the finale. Part of the cargo is recovered; some supplies have already been diverted. The sealed records case is recovered or reconstructed through corroborating copies.
 
-| Scene | Title | Continuity result |
-|---|---|---|
-| 1 | Before the Briefing | Establishes team familiarity, the missed check-in and the small communications-log discrepancy. |
-| 2 | The Incoming Call | Introduces the Day One distress transmission and Day Two missed check-in. |
-| 3 | Two Different Accounts | Reveals the second voice and the pre-departure route amendment without identifying its source. |
-| 4 | What We Know | Separates confirmed facts from assumptions and unknowns. |
-| 5 | The Commander's Decision | Establishes the limited written authority to travel to Kordai. |
-| 6 | Ready to Move | Shows coordinated preparation and distinct team responsibilities. |
-| 7 | The Road to Kordai | Aligns the journey with the several-hour travel estimate and early-afternoon arrival. |
-| 8 | Forward Base | Establishes the patrol's presence at the last confirmed position and separate approval for the site assessment. |
-| 9 | The Last Known Point | The team meets the patrol, takes an uncertain witness account and receives the separate undated warning fragment. |
-| 10 | A Voice in the Static | Preserves the warning as unverified and sends the team back to base after a further transmission is reported. |
-| 11 | The Call That Should Not Exist | Plays the later convoy-channel transmission and ends on the unclassified signal. |
+Episode One must not reveal these outcomes.
 
-## 4. Working chronology
+## 6. Remaining decisions before later episode lock
 
-- **Day One afternoon:** Unity Relief Convoy V-D/17 departs Kordai Logistics Depot.
-- **Day One later afternoon:** Its last routine check-in is recorded along the Veyara-Darsen corridor, approximately two hours by road from Kordai.
-- **Day One evening:** The convoy sends an incomplete emergency transmission questioning the amended route. An unidentified second voice says the instruction has already been approved. Contact is lost.
-- **Day Two morning:** The convoy misses its next scheduled check-in. Regional command alerts the SSOG.
-- **Day Two morning to early afternoon:** The six Sentinels travel from Nambara to Kordai under limited authorisation.
-- **Day Two early afternoon:** They arrive at Kordai Forward Operations Base and receive separate approval for a limited assessment of the last confirmed position.
-- **Day Two late afternoon:** They meet the local patrol at the junction, speak to an uncertain witness and receive the separate undated warning fragment.
-- **Day Two evening:** A further transmission is received on the convoy's assigned channel while the Sentinels are returning to Kordai. After they return, a brief unclassified signal is received.
+1. Identify the local intermediary and establish their motive and level of knowledge.
+2. Develop the exact physical sequence of the diversion without turning it into a technical action sequence.
+3. Decide which two convoy personnel remain unaccounted for until the finale.
+4. Establish where survivors and cargo are found.
+5. Build corroborating evidence for each actor's role.
+6. Confirm Bashir Lawal's exact SDF rank and office before his first appearance.
+7. Establish Aderia's calendar only if a calendar date is needed on screen.
 
-Exact clock times remain open.
+## 7. Production safeguards
 
-## 5. Decisions still open before production lock
-
-1. Set exact dates and clock times for the convoy's departure, check-ins, transmissions and the Sentinels' movements.
-2. Choose a named junction or map coordinate consistent with the Aderia geography.
-3. Confirm the convoy's full personnel and vehicle manifest.
-4. Confirm the exact wording and administrative path of the route amendment.
-5. Establish the source, timestamp, transfer history and technical properties of each recording in the case file.
-6. Confirm the fictional SDF command procedure for the limited assessment.
-7. Estimate scene durations and the target episode runtime.
-8. Compare Scene One with the original chat draft if exact dialogue fidelity is required. The current Scene One is a reconstruction from approved scene direction and dialogue beats, not a recovered verbatim copy.
-
-## 6. Production and canon safeguards
-
-- Do not treat an incomplete recording, an uncertain witness statement or an unverified transmission as established proof.
-- Preserve original audio files and transfer histories in the story.
+- The six Sentinels remain loyal to one another.
+- Dabira Junction is the last recorded position, not a confirmed disappearance site.
+- The witness's recollection remains uncertain.
+- The four radio events remain separate.
+- No recording or call sign alone proves who transmitted it.
 - Do not reveal the full conspiracy in Episode One.
-- Keep the six Sentinels loyal to one another.
-- Preserve established Nigerian cultural identities without stereotypes.
-- Use fictional Aderian locations, institutions, insignia and political structures.
-- Details marked WORKING or OPEN in the case file remain proposals until approved.
+- Preserve Nigerian cultural identities while keeping Aderia and its institutions fictional.
+- The current Aderia map is schematic, not a surveyed navigational map.
 
-## 7. Review outcome
+## 8. Review outcome
 
-**Continuity result:** The known timeline, travel, patrol sequence, deployment authority and radio chronology are aligned in Screenplay V1.3.  
+**Continuity result:** The screenplay, case file, geography reference and tracker now share the same working convoy manifest, Dabira Junction location, exact relative clock chronology and radio sequence.  
 **Production status:** Working screenplay, not yet locked for production.  
-**Next action:** Resolve the open decisions above, then prepare the Episode One storyboard and production breakdown.
+**Next action:** Review the V1.4 screenplay, then prepare the Episode One storyboard and production breakdown.
 
 ---
 
-**End of Episode One Continuity Review V1.2**
+**End of Episode One Continuity Review V1.3**
