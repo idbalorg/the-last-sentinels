@@ -99,11 +99,11 @@ The convoy must feel like a real working movement, not a group of characters ass
 **Working name:** Hauwa Bukar  
 **Role:** Civilian records officer attached to the relief programme.
 
-Nera discovered inconsistencies while reconciling delivery records. She did not initially understand the full political or commercial network behind them. She copied records through an authorised process and arranged for a duplicate set to travel with the convoy to a regional oversight office.
+Hauwa discovered inconsistencies while reconciling delivery records. She did not initially understand the full political or commercial network behind them. She copied records through an authorised process and arranged for a duplicate set to travel with the convoy to a regional oversight office.
 
 She is not an intelligence agent or action hero. Her value is that she knows how the records were created and what the discrepancies mean.
 
-**Character principle:** Nera is careful, observant and frightened by the consequences of what she has found. She should still have agency and make decisions of her own.
+**Character principle:** Hauwa is careful, observant and frightened by the consequences of what she has found. She should still have agency and make decisions of her own.
 
 Her name is provisional.
 
@@ -185,7 +185,7 @@ The organisation is fictional. Its name is provisional.
 **Working character:** Bashir Lawal  
 **Role:** Senior logistics authorisation officer within the relevant SDF support structure.
 
-Soren has access to movement documentation and administrative approvals. He uses that access to help create the route amendment and obscure the convoy's actual movement record.
+Bashir has access to movement documentation and administrative approvals. He uses that access to help create the route amendment and obscure the convoy's actual movement record.
 
 He is not the head of the entire conspiracy. He is a compromised official who believes he can control the consequences and protect his position.
 
@@ -196,7 +196,7 @@ His exact rank, office and authority must be checked against the Military and In
 **Working character:** Ministerial adviser Olusegun Adebayo  
 **Role:** Adviser connected to the public programme overseeing the relief contract.
 
-Daren has helped protect the contractor because the arrangement benefits people who support his political network. He knows that financial irregularities exist and understands that the records could cause serious damage.
+Olusegun has helped protect the contractor because the arrangement benefits people who support his political network. He knows that financial irregularities exist and understands that the records could cause serious damage.
 
 He does not personally direct every event on the road. His involvement is through pressure, protection and the expectation that the problem will be contained.
 
@@ -226,7 +226,7 @@ The central motive is concealment and protection of an ongoing financial arrange
 
 The relief programme has become a source of money and influence for a network of people. Supplies have been diverted, invoices inflated and deliveries falsely certified.
 
-Nera's duplicate records threaten to expose the arrangement. The convoy becomes a target because the records are travelling with it, while the legitimate cargo also has value to those willing to divert it.
+Hauwa's duplicate records threaten to expose the arrangement. The convoy becomes a target because the records are travelling with it, while the legitimate cargo also has value to those willing to divert it.
 
 The conspiracy is not driven by an elaborate plan to destabilise all of Aderia. It is driven by greed, political protection, institutional compromise and the belief that people in remote communities will not be heard.
 
@@ -267,7 +267,7 @@ The audience should discover the truth in stages. The writers should know the fu
 Keep different types of evidence distinct:
 - **Physical evidence:** cargo labels, vehicle records, damaged equipment and recovered items.
 - **Documentary evidence:** movement instructions, invoices, delivery notes and oversight correspondence.
-- **Human evidence:** testimony from survivors, Nera, Bala and other witnesses.
+- **Human evidence:** testimony from survivors, Hauwa, Bala and other witnesses.
 - **Technical evidence:** surviving communication records and system logs.
 
 The strongest conclusion should come from several independent sources agreeing, not from one convenient document.
@@ -294,7 +294,7 @@ No one character should solve the case alone. Their work should combine.
 | End of Episode 3 | The cargo matters to real communities | The relief programme has been exploited for financial gain |
 | End of Episode 4 | A source knows the route changed and fears speaking | The route amendment was facilitated through compromised access |
 | End of Episode 5 | The approval trail is questionable | Bashir Lawal helped create the false administrative trail |
-| End of Episode 6 | Concerns were raised before departure | Nera's records triggered the effort to intercept the convoy |
+| End of Episode 6 | Concerns were raised before departure | Hauwa's records triggered the effort to intercept the convoy |
 | End of Episode 7 | Commercial and institutional interests are connected | The contractor, administrative facilitator and political protection each played different roles |
 | End of Episode 8 | The convoy's immediate fate and the core diversion are established | The wider network remains active and its full reach is still unknown |
 
