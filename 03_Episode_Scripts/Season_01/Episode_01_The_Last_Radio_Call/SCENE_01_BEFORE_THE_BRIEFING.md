@@ -1,8 +1,10 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
+### Individual Scene Draft – Version 1.2
 
 ## Scene 1: Before the Briefing
 **Location:** SSOG Operational Facility, near Nambara  
+**Day:** Two  
 **Time:** Early morning
 
 ### INT. SSOG OPERATIONAL FACILITY – COMMON AREA – MORNING
