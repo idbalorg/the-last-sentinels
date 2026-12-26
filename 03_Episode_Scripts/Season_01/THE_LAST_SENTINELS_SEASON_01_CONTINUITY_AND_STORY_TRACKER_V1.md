@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -331,6 +331,6 @@ Do not mark an item CONFIRMED or LOCKED simply because it appears in a draft. It
 
 ---
 
-**End of Season One Continuity and Story Tracking Document V1.0**
+**End of Season One Continuity and Story Tracking Document V1.1**
 
 **Canon note:** Items marked OPEN or WORKING are not established facts. The approved Story Bible, Character Bible, Aderia World and Geography Bible, and Military and Institutional Structure Bible remain the controlling references for existing canon.
