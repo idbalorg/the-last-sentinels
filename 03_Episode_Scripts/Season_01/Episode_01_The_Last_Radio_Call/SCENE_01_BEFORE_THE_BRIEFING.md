@@ -1,81 +1,124 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.2
+### Individual Scene Draft – Version 1.3
 
 ## Scene 1: Before the Briefing
-**Location:** SSOG Operational Facility, near Nambara  
+**Location:** Sentinel Special Operations Group (SSOG) Operational Facility, near Nambara  
 **Day:** Two  
 **Time:** Early morning
 
-### INT. SSOG OPERATIONAL FACILITY – COMMON AREA – MORNING
+### INT. SSOG OPERATIONAL FACILITY – COMMON AREA – EARLY MORNING
 
-The facility is beginning to stir. The six members of the Sentinel Special Operations Group are already in the common area, preparing for the day.
+The facility is awake before the sun has fully risen.
 
-TUNDE notices TAMUNO checking a portable radio.
+A kettle clicks off in the corner. Boots move along the corridor. Somewhere beyond the common area, a vehicle engine turns over.
 
-**TUNDE:** You talk to that radio more than you talk to the rest of us.
+The six members of the Sentinel Special Operations Group are preparing for the day. This is familiar routine. No one needs to explain their part to the others.
 
-**TAMUNO:** The radio listens better.
+CHUKWUDI sits at a table, reviewing the day's duty schedule. He notices that IBRAHIM's name has been added to an early command briefing.
 
-CHUKWUDI looks up from the day's paperwork.
+**CHUKWUDI:** Sir, they have moved your briefing forward.
 
-**CHUKWUDI:** Can both of you save the comedy until after the checks?
+IBRAHIM, checking a folder beside him, looks up.
 
-MUSA gives them a quiet look.
+**IBRAHIM:** Who requested it?
 
-**MUSA:** Finish what you're doing. We have work to do.
+**CHUKWUDI:** Operations. The message came in a few minutes ago. No details attached.
 
-ZAINAB checks the communications test readings on a nearby screen. She notices an inconsistency.
+Across the room, TAMUNO tests a portable radio. He turns the volume down as TUNDE walks past carrying two cups.
 
-**ZAINAB:** Tamuno, this reading doesn't match the last test.
+**TUNDE:** One day, that thing will answer you.
 
-Tamuno comes over and checks the display.
+**TAMUNO:** It would still give me a more useful conversation than you do.
 
-**TAMUNO:** You're right. Let me run it again.
+Tunde hands one cup to MUSA.
 
-He checks the equipment and adjusts the connection.
+**TUNDE:** Don't encourage him. He's been like this since yesterday.
 
-IBRAHIM enters. The team's conversation settles.
+Musa accepts the cup without looking up from the equipment he is checking.
 
-**IBRAHIM:** Everything ready?
+**MUSA:** Then stop giving him an audience.
 
-**TAMUNO:** I'm checking one irregular reading, sir.
+Tunde smiles and moves on.
 
-**IBRAHIM:** Make sure the communications equipment is properly checked. I don't want surprises in the field.
+At a nearby workstation, ZAINAB reviews a communications test log. She compares two entries, then looks towards Tamuno.
+
+**ZAINAB:** Tamuno, did you change the test channel last night?
+
+**TAMUNO:** No. Same channel, same settings.
+
+She turns the screen towards him.
+
+**ZAINAB:** The log shows a different channel on the second entry.
+
+Tamuno checks it. His expression becomes more focused.
+
+**TAMUNO:** That's not from my test. I'll check the equipment record.
+
+**ZAINAB:** Don't assume it's an equipment fault until you've checked the source.
+
+**TAMUNO:** I wasn't going to.
+
+Ibrahim closes his folder.
+
+**IBRAHIM:** Record the discrepancy. We can look at it after the briefing.
+
+A DUTY OFFICER appears at the doorway.
+
+**DUTY OFFICER:** Captain Danjuma. Operations room. Now, sir.
+
+Ibrahim stands.
+
+**IBRAHIM:** What's happened?
+
+**DUTY OFFICER:** A relief convoy missed its scheduled check-in this morning. There was also an emergency transmission last night. Regional command wants your team briefed.
+
+The room becomes quiet.
+
+**CHUKWUDI:** Do we know where the convoy was last seen?
+
+**DUTY OFFICER:** Not yet, sir. The details are being assembled.
+
+Tunde puts his cup down.
+
+**TUNDE:** Do we know how many people are on board?
+
+**DUTY OFFICER:** The passenger and driver list is being requested.
+
+Ibrahim looks around the room. The team's routine has ended.
+
+**IBRAHIM:** Bring your field equipment. Take the communications discrepancy with you, Tamuno. We will establish what matters when we have the full briefing.
 
 **TAMUNO:** Understood.
 
-Ibrahim looks around at the team.
+Musa secures the last item in his kit. Zainab closes the log. Chukwudi takes the duty schedule with him.
 
-**IBRAHIM:** Once the checks are complete, get ready. We may have a busy day.
+The six move out together.
 
-A DUTY OFFICER enters.
+### INT. SSOG OPERATIONAL FACILITY – CORRIDOR – CONTINUOUS
 
-**DUTY OFFICER:** Captain Danjuma, you're needed in the operations room. We've received an emergency transmission.
+They walk towards the operations room.
 
-Ibrahim's expression changes.
+**TUNDE:** A relief convoy. Let's hope they're just delayed.
 
-**IBRAHIM:** What kind of transmission?
+**ZAINAB:** We should prepare for more than one possibility.
 
-**DUTY OFFICER:** Details are coming through, sir.
+Ibrahim keeps walking.
 
-Ibrahim turns to the team.
+**IBRAHIM:** We don't decide what happened before we have the facts.
 
-**IBRAHIM:** Let's go.
-
-The six move together towards the operations room.
-
-The camera holds on the communications equipment. A faint burst of static comes through the radio.
+The team enters the operations room.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 1
 
 ### Production notes
-- Establish all six Sentinels together as an experienced team.
-- Keep the facility practical and believable.
-- Use approved character master references and the fictional SDF uniform design.
-- The humour should be light and familiar, showing trust without making the team seem careless.
-- End with a faint radio static cue that leads into the emergency transmission in Scene 2.
+- Establish the six Sentinels as an experienced team whose routine and working relationships are already familiar.
+- Keep the humour brief and natural. It should show trust, not make the team appear careless.
+- Give each principal character a distinct action: Chukwudi notices the schedule change; Tamuno checks the radio; Zainab identifies the log discrepancy; Tunde asks about the people aboard; Musa completes his equipment check; Ibrahim takes command.
+- The communications-log discrepancy is a small detail to carry forward. Do not imply sabotage or explain it yet.
+- The emergency transmission occurred on Day One evening. The convoy missed its next scheduled check-in on Day Two morning.
+- Use approved character master references and the fictional SDF uniform design. Keep the facility practical and believable.
 
-> Editorial note: This file reconstructs the approved Scene 1 draft from the established scene direction and dialogue beats. Review against the original chat draft if exact line-for-line recovery is required.
+> Editorial note: The earlier Scene 1 was reconstructed from the approved scene direction and dialogue beats available in the conversation. This revision develops that reconstruction; it is not a recovered verbatim copy of the original chat draft.
