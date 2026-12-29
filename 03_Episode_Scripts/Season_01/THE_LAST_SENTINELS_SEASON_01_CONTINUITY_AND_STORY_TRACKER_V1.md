@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.2  
+**Version:** 1.3  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -326,7 +326,30 @@ Complete before an episode is approved for production.
 
 **Resolved Episode One decisions:** Convoy designation, destination, four-vehicle/eleven-person manifest, Dabira Junction, two-day clock chronology and four separate radio events are recorded in the Missing Convoy Master Case File V1.4. Do not reopen these without a documented continuity change.
 
-## 15. Maintenance procedure
+## 15. Episode One screenplay and storyboard revision status
+
+The current master screenplay is **Episode One Complete Screenplay V1.8**. The current storyboard is **Episode One Storyboard V1.2**. These are working production references, not a locked shooting script.
+
+### Screenplay revision record
+- Scenes 2–5 were tightened to reduce repeated briefings while preserving the route-amendment mystery, communications-log anomaly and limited-authority conflict.
+- Scenes 8–11 were tightened to reduce repeated exposition and distinguish the patrol status update, the Dabira warning file, the live 18:22 transmission and the 19:18 signal.
+- The Kordai report explicitly keeps the three communications sources separate: the 18:42 route-verification file, the undated warning file and the live 18:22 vehicle recordings.
+- The 18:22 message, the unexplained forwarding delay and the final 19:18 signal remain unresolved.
+
+### Preliminary dialogue timing
+- Current spoken dialogue count: approximately **2,902 words**.
+- At 125–135 spoken words per minute, dialogue alone takes approximately **21.5–23.2 minutes**.
+- This is not the final episode runtime. Visual holds, transitions, ambient sound, action and pauses add time. Confirm the finished duration with a timed read-through or rough edit.
+- Episode One may run approximately 22–25 minutes if the pacing supports it. Do not accelerate dialogue unnaturally to force the target.
+
+### Storyboard alignment decisions
+- Scene 8, Shot 8.3 is a Kordai base status update relayed by Adebisi or generic base staff. It is not Nura Adamu appearing at Kordai. Nura gives the full patrol briefing at Dabira in Scene 9.
+- Scene 8, Shot 8.5 reflects the screenplay's delayed-record question, Tamuno's file-origin question and Ibrahim's request for records.
+- Scene 9 separates the 16:38 Kordai receipt time from the approximately 16:50 forwarding time to the team.
+- Scene 10's departure beat reuses Scene 11, Shot 11.1 return-journey coverage. Do not generate a duplicate journey shot.
+- Scene 11, Shot 11.6 keeps the three communications sources distinct. No file is merged, enhanced or overwritten during the report.
+
+## 16. Maintenance procedure
 
 After each episode draft:
 1. Add every new fact to the relevant section.
@@ -342,6 +365,6 @@ Do not mark an item CONFIRMED or LOCKED simply because it appears in a draft. It
 
 ---
 
-**End of Season One Continuity and Story Tracking Document V1.2**
+**End of Season One Continuity and Story Tracking Document V1.3**
 
 **Canon note:** Items marked OPEN or WORKING are not established facts. The approved Story Bible, Character Bible, Aderia World and Geography Bible, and Military and Institutional Structure Bible remain the controlling references for existing canon.
