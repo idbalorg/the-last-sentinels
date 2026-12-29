@@ -243,7 +243,7 @@ Use the existing 11_AI_Prompts folder. Store final approved prompts and essentia
 ## 8. Implementation sequence
 
 1. Resolve Priority A story continuity decisions.
-2. Define the fictional SDF communications procedure relevant to the overnight delay.
+2. Keep the overnight-delay explanation limited to established facts: Kordai received the emergency copy only after the missed check-in. Do not invent a detailed SDF procedure unless later story development genuinely requires one.
 3. Revise the Episode One screenplay to match the approved Scene 11 vehicle transmission.
 4. Reconcile patrol leader identity, location and Scene 8/9 treatment.
 5. Update the Season One outline, case file and continuity tracker so Episode Five develops the route-approval evidence.
@@ -280,7 +280,7 @@ Use the existing 11_AI_Prompts folder. Store final approved prompts and essentia
 ## 10. Decisions deliberately left open
 
 Do not decide these by assumption:
-1. The exact fictional SDF communications procedure governing the emergency transmission and overnight escalation.
+1. Whether later story development requires a clearly defined fictional SDF communications procedure. Do not invent one solely to explain the current overnight gap.
 2. The source of the message referred to by the 18:22 caller. No outgoing message from Kordai or the Sentinels is currently established; retain the caller's line as an unresolved hook, not as proof that such a message was sent.
 3. The precise relationship between the Scene 1 log discrepancy and later communications evidence.
 4. The exact mechanism of route-approval manipulation and which episode proves responsibility.
