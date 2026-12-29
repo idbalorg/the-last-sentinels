@@ -75,7 +75,7 @@ Ibrahim stands.
 
 **IBRAHIM:** What's happened?
 
-**DUTY OFFICER:** A relief convoy missed its scheduled check-in at 06:00 this morning. There was also an emergency transmission at 18:42 yesterday evening. Regional command wants your team briefed.
+**DUTY OFFICER:** A relief convoy missed its scheduled check-in at 06:00 this morning. There was also an incomplete route-verification transmission at 18:42 yesterday evening. Regional command wants your team briefed.
 
 The room becomes quiet.
 
@@ -122,7 +122,7 @@ The team enters the operations room.
 - Keep the humour brief and natural. It should show trust, not make the team appear careless.
 - Give each principal character a distinct action: Chukwudi notices the schedule change; Tamuno checks the radio; Zainab identifies the log discrepancy; Tunde asks about the people aboard; Musa completes his equipment check; Ibrahim takes command.
 - The communications-log discrepancy is a small detail to carry forward. Do not imply sabotage or explain it yet.
-- The emergency transmission occurred on Day One evening. The convoy missed its next scheduled check-in on Day Two morning.
+- The incomplete route-verification transmission was received by the regional station on Day One evening. The convoy missed its next scheduled check-in on Day Two morning.
 - Use approved character master references and the fictional SDF uniform design. Keep the facility practical and believable.
 
 > Editorial note: The earlier Scene 1 was reconstructed from the approved scene direction and dialogue beats available in the conversation. This revision develops that reconstruction; it is not a recovered verbatim copy of the original chat draft.
@@ -140,11 +140,11 @@ The six Sentinels enter. A large digital display shows northern Aderia. An SDF D
 
 **IBRAHIM:** What have we got?
 
-**DUTY OFFICER:** An emergency transmission from Unity Relief Convoy V-D/17 came in at 18:42 yesterday evening. The convoy had departed Kordai at 13:20 and was travelling towards Meruba. It missed its next scheduled check-in at 06:00 this morning.
+**DUTY OFFICER:** An incomplete route-verification transmission from Unity Relief Convoy V-D/17 was received by the regional station at 18:42 yesterday evening. The convoy had departed Kordai at 13:20 and was travelling towards Meruba. It missed its next scheduled check-in at 06:00 this morning.
 
 **CHUKWUDI:** How long have they been overdue?
 
-**DUTY OFFICER:** The control station raised the alert at 06:20 after the 06:00 check-in was missed. No contact has been confirmed since the emergency transmission.
+**DUTY OFFICER:** The control station raised the alert at 06:20 after the 06:00 check-in was missed. No contact has been confirmed since that transmission.
 
 **IBRAHIM:** How many vehicles?
 
@@ -475,7 +475,7 @@ The Duty Officer returns.
 
 **REGIONAL COMMANDER (V.O.):** The records are being reviewed. There are procedures to follow.
 
-**IBRAHIM:** Understood, sir. But the convoy is overdue, and we have an incomplete distress transmission.
+**IBRAHIM:** Understood, sir. But the convoy is overdue, and we have an incomplete transmission questioning its route instructions.
 
 **REGIONAL COMMANDER (V.O.):** Your unit is not authorised to deploy independently on the strength of an unverified recording. Remain at the facility and wait for further instructions.
 
@@ -802,7 +802,7 @@ He points to another marker.
 
 **ADEBISI:** The regional control station. It came from the convoy's last routine check-in.
 
-**ZAINAB:** And the emergency transmission?
+**ZAINAB:** And the transmission from last night?
 
 **ADEBISI:** The regional station received it at 18:42. Kordai received its copy only after the convoy missed the next check-in.
 
