@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.5
+### Complete Screenplay Draft – Version 1.6
 
-**Status:** Revised working draft V1.5. Corrections incorporate the consolidated review: overnight delay is now an explicit question; the 18:22 caller's reference to a message is retained as a deliberate unresolved clue; the live transmission is received in Vehicle 01; patrol leader Nura is introduced at Dabira; vehicle seating follows approved production references. Runtime and full visual continuity review remain pending.
+**Status:** Revised working draft V1.6. Scenes 2–5 have been tightened to reduce repeated briefings while preserving the route-amendment mystery, communications-log anomaly, limited-authority conflict and approved story decisions. Runtime and full visual continuity review remain pending.
 
 ---
 
@@ -136,110 +136,71 @@ The team enters the operations room.
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The six Sentinels enter. A large digital display shows northern Aderia. An SDF DUTY OFFICER stands beside the main console.
+The six Sentinels enter. A large display shows northern Aderia. An SDF DUTY OFFICER waits beside the console.
 
-**IBRAHIM:** What have we got?
+**IBRAHIM:** Give us the confirmed facts.
 
-**DUTY OFFICER:** An incomplete route-verification transmission from Unity Relief Convoy V-D/17 was received by the regional station at 18:42 yesterday evening. The convoy had departed Kordai at 13:20 and was travelling towards Meruba. It missed its next scheduled check-in at 06:00 this morning.
+**DUTY OFFICER:** Unity Relief Convoy V-D/17 left Kordai yesterday at 13:20, bound for Meruba. Four vehicles. The regional station received an incomplete route-verification transmission at 18:42. The convoy missed its scheduled 06:00 check-in. The alert reached Regional Command at 06:20.
 
-**CHUKWUDI:** How long have they been overdue?
+**CHUKWUDI:** Any contact since the transmission?
 
-**DUTY OFFICER:** The control station raised the alert at 06:20 after the 06:00 check-in was missed. No contact has been confirmed since that transmission.
+**DUTY OFFICER:** None confirmed.
 
-**IBRAHIM:** How many vehicles?
+**ZAINAB:** Where was the convoy last confirmed?
 
-**DUTY OFFICER:** The movement record lists four vehicles: three carrying relief supplies and one escort vehicle. The passenger and driver list is still being verified.
+The officer marks Dabira Junction on the map.
 
-Zainab studies the map.
+**DUTY OFFICER:** On the Veyara-Darsen corridor. That is the last position in the movement record, not a confirmed stopping point.
 
-**ZAINAB:** Who authorised the movement?
-
-**DUTY OFFICER:** The regional logistics command. The convoy was cleared for the usual route.
-
-**ZAINAB:** And their last confirmed position?
-
-The officer points to the map.
-
-**DUTY OFFICER:** Here. Along the Veyara-Darsen corridor.
-
-**IBRAHIM:** Play the transmission.
+**IBRAHIM:** Play the recording.
 
 Static fills the room.
 
-**CONVOY RADIO OPERATOR (V.O.):** Kordai Control, this is Unity Relief Convoy V-D/17. Our movement sheet shows an amended route instruction. We need confirmation before we proceed—
+**CONVOY RADIO OPERATOR (V.O.):** Kordai Control, Unity Relief Convoy V-D/17. Our movement sheet shows an amended route instruction. We need confirmation before we proceed—
 
-The signal breaks. A faint voice returns.
+The signal breaks.
 
 **CONVOY RADIO OPERATOR (V.O.):** The amended route does not match the plan we were briefed on. Please confirm—
 
-Static. Silence.
+Silence.
 
-**TUNDE:** Did they sound injured? Was anyone asking for help?
+**TUNDE:** Do we know if anyone is hurt?
 
-**DUTY OFFICER:** The recording doesn't tell us, sir.
+**DUTY OFFICER:** No casualty report or medical request has been received.
 
-**DUTY OFFICER:** That's the complete transmission received by the regional station.
+Tamuno steps closer to the console.
 
-**CHUKWUDI:** Did they acknowledge the change in instructions before leaving?
+**TAMUNO:** I want the raw recording. Not an enhanced export.
 
-**DUTY OFFICER:** We haven't confirmed that.
+**DUTY OFFICER:** This is the file sent to us.
 
-**ZAINAB:** Who sent the instruction?
+**TAMUNO:** Then let me check its properties and listen to the original data.
 
-**DUTY OFFICER:** That is still being checked.
-
-Tamuno steps closer.
-
-**TAMUNO:** Can I hear it again?
-
-The officer replays it.
-
-**TAMUNO:** Don't play the enhanced version. I want the original recording.
-
-**DUTY OFFICER:** This is the recording we received.
-
-**TAMUNO:** I mean the raw audio. No filtering, no noise reduction. Let me hear what actually came through.
-
-The officer looks to Ibrahim. Ibrahim nods.
-
-**IBRAHIM:** Give him access.
-
-Tamuno connects his workstation.
+Ibrahim nods. Tamuno connects his workstation and studies the waveform.
 
 **MUSA:** Could be a damaged radio.
 
-**ZAINAB:** Could be. But the message about changing the route is important.
+**ZAINAB:** It could. But the route instruction is the part we need to understand.
 
-**CHUKWUDI:** Especially if the change didn't come through the proper channel.
+**IBRAHIM:** Tamuno, check the recording. Chukwudi, get the movement record. We need to know what the convoy was told, not what someone later says it was told.
 
-**IBRAHIM:** We don't know that yet. Keep the possibilities open. First, establish exactly what was said and when.
+Tamuno isolates a section of audio. His expression changes.
 
-He turns to Tamuno.
+**TAMUNO:** There's another voice underneath the interference.
 
-**IBRAHIM:** Can you recover anything useful from that recording?
+**IBRAHIM:** Can you make it out?
 
-**TAMUNO:** I'll see what I can get.
-
-Tamuno studies the waveform.
-
-**TAMUNO:** There's something else here.
-
-Everyone turns.
-
-**IBRAHIM:** What?
-
-**TAMUNO:** Let me check it first.
+**TAMUNO:** Not yet. Give me a moment.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 2
 
 ### Production notes
-- Keep the operations room functional, not overly futuristic.
-- Show the fictional Aderian map.
-- The radio transmission should sound distressed, interrupted and difficult to understand.
-- Do not show the convoy yet. Let the audience imagine what happened.
-- End on Tamuno's discovery.
+- Keep the operations room practical and functional.
+- The route-verification transmission is concerning but does not establish an attack or a request for rescue.
+- Show Tamuno working from the original audio. Do not depict magical or instant audio recovery.
+- End on the discovery of the second voice.
 
 ---
 
@@ -250,109 +211,63 @@ Everyone turns.
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The raw audio waveform fills Tamuno's screen. He replays a section, adjusting the playback speed.
-
-**CONVOY RADIO OPERATOR (V.O.):** ...we received the amended movement sheet before departure. Confirming the route with Kordai Control...
-
-The recording cuts. A second voice comes through, faint and distorted.
+Tamuno replays the isolated section. A second voice emerges, faint but distinct.
 
 **UNKNOWN VOICE (V.O.):** Instruction already approved. Proceed as directed.
 
 The recording ends.
 
-Tamuno listens again, this time without looking at the screen. He writes down the words before replaying the clip.
+**TAMUNO:** That's the second speaker. I can't identify the voice or trace where it came from.
 
-**TAMUNO:** There's a second speaker.
+**ZAINAB:** The convoy was asking for confirmation. Someone answered as if the amendment had already been cleared.
 
-**IBRAHIM:** What did you find?
+Chukwudi opens the movement record.
 
-**TAMUNO:** The version we heard earlier was incomplete. There's another section buried under the interference.
+**CHUKWUDI:** The summary lists an amended route entered before departure. It attributes the entry to regional logistics authorisation.
 
-He plays it again.
+**IBRAHIM:** Is the approval attached?
 
-**CHUKWUDI:** Who is that?
+**CHUKWUDI:** No. The destination field is blank, and the supporting approval is missing.
 
-**TAMUNO:** I can't identify the voice from this recording.
+**MUSA:** So the record says approved, but doesn't show where they were being sent or who approved it.
 
-**ZAINAB:** But the convoy operator was trying to confirm the instruction.
+**CHUKWUDI:** That's what we can establish from this copy.
 
-**CHUKWUDI:** And someone told them it had already been approved.
+**TUNDE:** They questioned the route, got told to proceed, and now nobody can find them.
 
-**IBRAHIM:** Can you establish where that instruction came from?
+**ZAINAB:** We still don't know whether they followed the amendment.
 
-**TAMUNO:** Not from this audio alone. I need the original transmission file, the station logs and the movement record. A voice on a recording isn't enough to identify its source.
+**IBRAHIM:** Keep that distinction clear. What else?
 
-Chukwudi opens the movement summary.
+**TAMUNO:** I need the original transmission file and station logs before I can say more about the second voice.
 
-**CHUKWUDI:** The convoy was cleared for the Veyara-Darsen corridor. Departure from Kordai was recorded. Four vehicles. The summary refers to an amended route, but the supporting approval is missing.
+**ZAINAB:** I found something else in last night's communications test log. An entry on a different channel, timestamped during the same evening. It isn't part of Tamuno's test.
 
-**ZAINAB:** Check the authorisation section.
+**TAMUNO:** I didn't make that entry. But we can't connect it to the convoy recording from the timestamp alone.
 
-Chukwudi scrolls.
+**ZAINAB:** Agreed. I want its source and channel assignment checked.
 
-**CHUKWUDI:** There's an entry here. The route amendment was entered before departure, but the supporting approval is missing.
-
-**IBRAHIM:** By whom?
-
-**CHUKWUDI:** The record attributes the amendment to regional logistics authorisation. But the destination field is blank, and the supporting approval isn't attached.
-
-**MUSA:** A change of route without a destination?
-
-**CHUKWUDI:** That's what the record says.
-
-**TUNDE:** So they left Kordai, questioned a route change, and now nobody can reach them.
-
-**ZAINAB:** We don't know that they followed the instruction.
-
-**TUNDE:** Fair enough. But somebody knew they were supposed to change direction.
-
-**IBRAHIM:** Put the transmission and the movement record side by side.
-
-They compare the two screens.
-
-**ZAINAB:** The operator is asking Kordai Control to confirm the amended route before proceeding.
-
-**CHUKWUDI:** But the movement summary treats the amendment as approved, even though the supporting authorisation is missing.
-
-**TAMUNO:** And the voice on the recording says the same thing.
-
-**MUSA:** Then we need to know who gave the instruction.
-
-**IBRAHIM:** Agreed. But we also need to know why the convoy hasn't checked in.
+**IBRAHIM:** Keep the two records separate until we can establish a link. Preserve both.
 
 He turns to the Duty Officer.
 
-**IBRAHIM:** Has anyone made contact with the escort vehicle?
+**IBRAHIM:** Has anyone confirmed contact with the escort vehicle?
 
-**DUTY OFFICER:** No confirmed contact, sir.
+**DUTY OFFICER:** No, sir.
 
-**IBRAHIM:** Any distress call from the other vehicles?
+**IBRAHIM:** Then our immediate task is to locate the convoy and establish the condition of everyone aboard. Chukwudi, request the complete movement trail. Zainab, request the station logs. Tamuno, preserve the original audio and document every copy.
 
-**DUTY OFFICER:** Nothing.
-
-**IBRAHIM:** How far is the last confirmed position from Kordai?
-
-**DUTY OFFICER:** Dabira Junction, approximately two hours by road from Kordai under normal conditions.
-
-**CHUKWUDI:** We should request the full movement authorisation trail before we leave.
-
-**ZAINAB:** And the communication logs from both stations.
-
-**TAMUNO:** I'll need the original files, not copies of the summaries.
-
-**IBRAHIM:** Make the requests. We move with what we can verify.
-
-**IBRAHIM:** Until we establish otherwise, we treat this as a missing convoy with possible danger to civilians.
+**CHUKWUDI:** Understood.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 3
 
 ### Production notes
-- Keep technical screens readable but not overloaded.
-- The recovered voice should remain unidentified.
-- Let tension come from pauses and expressions, not exaggerated reactions.
-- Focus on the mismatch between the audio and the official record.
+- Keep the second voice unidentified.
+- Make the missing destination and approval visible as separate omissions.
+- The communications-test entry is suspicious but not yet connected to the convoy.
+- Do not turn the scene into a technical lecture. Let the missing information carry the tension.
 
 ---
 
@@ -363,94 +278,61 @@ He turns to the Duty Officer.
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The main display shows a map of northern Aderia. A marker identifies Dabira Junction on the Veyara-Darsen corridor as the convoy's last confirmed position.
+The main display shows the route from Kordai to Meruba, with Dabira Junction marked as the convoy's last confirmed position.
 
-Ibrahim stands before the display. The others gather around the operations table.
+Ibrahim stands beside the display. The team gathers around the table.
 
-**IBRAHIM:** Let's start again. No assumptions. Only what we can confirm.
+**IBRAHIM:** What can we act on now?
 
-**IBRAHIM:** Chukwudi. Movement record.
+**CHUKWUDI:** Four vehicles left Kordai for Meruba. The movement record contains an amended route, but its destination field is blank and the supporting approval is missing.
 
-**CHUKWUDI:** Unity Relief Convoy V-D/17 departed Kordai under an approved movement plan. Four vehicles. The destination was Meruba. The original route was the main Veyara-Darsen highway.
+**ZAINAB:** The convoy questioned that amendment over the radio. We have no confirmed response from Kordai in the recording.
 
-**IBRAHIM:** Any confirmed change to that route?
+**TAMUNO:** A second voice told them the instruction was already approved. I can't authenticate it.
 
-**CHUKWUDI:** The record refers to a route amendment entered before departure. But the destination field is blank, and the supporting authorisation isn't attached.
+**MUSA:** And Dabira?
 
-**IBRAHIM:** Zainab. Communications.
+**CHUKWUDI:** It's the last position in the movement record. It doesn't prove they stopped there.
 
-**ZAINAB:** The convoy made an incomplete transmission questioning an amended route instruction. The operator asked Kordai Control to confirm it. We have no confirmed response to that request.
+**TUNDE:** We still don't know how many people need medical help. I want the passenger list before we leave.
 
-**IBRAHIM:** Last known contact?
+**IBRAHIM:** Make sure we have it. Prepare for injuries, but don't assume casualties.
 
-**ZAINAB:** The incomplete transmission. No confirmed communication after that.
+Zainab brings up the communications log.
 
-**TAMUNO:** I've isolated the clearest section. There's a second voice telling the convoy that the instruction has already been approved.
+**ZAINAB:** The unusual test-log entry is timestamped on the same evening as the convoy transmission. It uses a different channel from Tamuno's recorded test.
 
-**ZAINAB:** I also found an unusual entry in last night's communications test log. It doesn't match Tamuno's test record.
+**TAMUNO:** That is all we know. The timestamp may matter, but it doesn't tell us who made the entry.
 
-**TAMUNO:** That entry isn't from my test. But the timestamp alone doesn't connect it to this transmission.
+**IBRAHIM:** Then it remains a separate lead. We don't join evidence because the timing looks convenient.
 
-**ZAINAB:** Agreed. I want the channel assignment and source record checked before we draw any conclusion.
+Musa studies the route.
 
-**IBRAHIM:** Keep it separate from the convoy recording until we can verify it.
+**MUSA:** There are smaller settlements between Kordai and Dabira. Someone may have seen the convoy. We should ask carefully and not treat a vague sighting as confirmation.
 
-**MUSA:** Can we establish whether that voice came from Kordai?
+**IBRAHIM:** Agreed. We need the patrol's report, the original movement documents and the communication records.
 
-**TAMUNO:** Not yet. The recording doesn't give me enough to trace the source.
+The Duty Officer approaches.
 
-**IBRAHIM:** Keep working on it. Don't force a conclusion from incomplete audio.
+**DUTY OFFICER:** Regional Command has acknowledged the requests. The complete records are still being retrieved.
 
-**IBRAHIM:** Tunde. What do we need to prepare for?
+**CHUKWUDI:** How long?
 
-**TUNDE:** We have no confirmed casualties or medical request. We don't know the condition of the drivers, escort personnel or relief workers. I'll prepare for injuries, dehydration and anyone who may need urgent care. We should also get the passenger list before we leave.
+**DUTY OFFICER:** I haven't been given a time.
 
-**IBRAHIM:** Agreed.
+Ibrahim looks at the team.
 
-Musa steps towards the map.
-
-**MUSA:** The last confirmed position is outside the main settlements. There are smaller communities along that stretch, but long gaps between them. If the convoy stopped, someone may have seen it. That doesn't mean they will know what happened.
-
-**ZAINAB:** Could someone from those communities have seen the convoy?
-
-**MUSA:** Possibly. But we shouldn't assume they did.
-
-Chukwudi studies the map.
-
-**CHUKWUDI:** If the convoy followed the original route, there are only a few likely stopping points between Kordai and the last confirmed position.
-
-**IBRAHIM:** And if they followed the new instruction?
-
-**CHUKWUDI:** We don't have enough information to identify their route.
-
-Ibrahim looks around the table.
-
-**IBRAHIM:** A relief convoy departed Kordai under a movement plan that included an amended route. The convoy questioned that amendment over the radio. We have an incomplete transmission and no confirmed contact since. We do not know who prepared the amendment, whether the convoy followed it or what happened to the people inside those vehicles.
-
-The Duty Officer approaches with a printed communication summary.
-
-**DUTY OFFICER:** Sir, regional command has acknowledged our request for the full movement records. They say they'll forward them when available.
-
-**CHUKWUDI:** When available?
-
-**DUTY OFFICER:** That's the response, sir.
-
-**IBRAHIM:** Send a follow-up. Mark it urgent.
-
-The Duty Officer leaves.
-
-**IBRAHIM:** We have enough to prepare. We do not have enough to explain what happened. Keep those two things separate.
+**IBRAHIM:** We know enough to prepare. We do not know enough to explain what happened. Keep those separate.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 4
 
 ### Production notes
-- Use the operations table to show the team working together.
-- Give each character a distinct contribution without making the scene feel like a roll call.
-- Keep Ibrahim calm and methodical.
-- Let missing information create tension.
-- Do not introduce a confirmed enemy, attack or conspiracy yet.
+- This is a short decision-focused scene, not a second full briefing.
+- Give each character one useful contribution.
+- Preserve the distinction between the last recorded position and the actual location of the convoy.
+- Do not repeat the full radio dialogue or re-explain the missing approval.
 
 ---
 
@@ -461,107 +343,69 @@ The Duty Officer leaves.
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The team remains around the operations table. The convoy's last known position is highlighted on the main display.
-
 The Duty Officer returns.
 
-**DUTY OFFICER:** Sir, regional command is on the line.
+**DUTY OFFICER:** Regional Command is on the line, sir.
 
 **IBRAHIM:** Put them through.
 
-**REGIONAL COMMANDER (V.O.):** Captain Danjuma, I've received your request.
+**REGIONAL COMMANDER (V.O.):** Captain Danjuma. Your request has been received. Your unit is not authorised to deploy independently on the strength of an unverified recording. Remain at the facility.
 
-**IBRAHIM:** Yes, sir. We need the complete movement record and confirmation of who prepared and approved the route amendment.
+**IBRAHIM:** Understood, sir. But a civilian relief convoy is overdue. We have an incomplete transmission questioning its route and no confirmed contact since.
 
-**REGIONAL COMMANDER (V.O.):** The records are being reviewed. There are procedures to follow.
-
-**IBRAHIM:** Understood, sir. But the convoy is overdue, and we have an incomplete transmission questioning its route instructions.
-
-**REGIONAL COMMANDER (V.O.):** Your unit is not authorised to deploy independently on the strength of an unverified recording. Remain at the facility and wait for further instructions.
-
-Ibrahim pauses.
-
-**IBRAHIM:** Sir, with respect, we have a missing civilian convoy and no confirmed contact. Waiting without making any assessment could cost us valuable time.
-
-**REGIONAL COMMANDER (V.O.):** I'm aware of the situation, Captain. You have your instructions.
+**REGIONAL COMMANDER (V.O.):** The records are being reviewed. You have your instructions.
 
 The line goes silent.
 
-**TUNDE:** So, we're waiting?
+**TUNDE:** So we wait?
 
-**IBRAHIM:** We will follow the order. We can still prepare, preserve the evidence and request a limited assessment through the proper channel.
+**IBRAHIM:** We prepare. We preserve the evidence and request limited authority through the proper channel.
 
-He gives the team tasks.
+He turns to the Duty Officer.
 
-**IBRAHIM:** Chukwudi, prepare the available information into a situation report. Separate confirmed facts from outstanding questions.
+**IBRAHIM:** Request permission to travel to Kordai, coordinate with the forward base and prepare for an initial assessment. No field action beyond that without separate approval.
 
-**CHUKWUDI:** Understood.
+The Duty Officer sends the request.
 
-**IBRAHIM:** Zainab, continue tracing the communications history. I want to know what we can establish about the route amendment.
+**CHUKWUDI:** If approval comes, I'll record the exact limits and outstanding documents.
 
-**ZAINAB:** I'll work with the available station records.
+**IBRAHIM:** Good. Nobody goes beyond what is authorised.
 
-**IBRAHIM:** Tamuno, preserve the original transmission and document everything you recover. Don't alter the source file.
+A notification appears on the command terminal.
 
-**TAMUNO:** Already on it.
+**DUTY OFFICER:** Regional Command has amended its instruction. Your team may travel to Kordai and coordinate with the forward base. You are not authorised to proceed beyond Kordai without separate approval.
 
-**IBRAHIM:** Tunde, check our medical readiness. We don't know what condition the convoy members may be in.
+Ibrahim reads the message.
 
-**TUNDE:** I'll make sure we're prepared.
+**IBRAHIM:** Acknowledge it. Chukwudi, record the wording.
 
-**IBRAHIM:** Musa, review the available terrain information and identify anything we should be aware of around the last confirmed position.
+**CHUKWUDI:** Done.
 
-**MUSA:** I'll take a look.
+A second notification arrives.
 
-**CHUKWUDI:** Sir, what happens if the authorisation doesn't come?
+**DUTY OFFICER:** The regional logistics movement record has also come through. The supporting approval is still missing.
 
-**IBRAHIM:** Then I'll request it again. Through the proper channel.
+Ibrahim studies the document.
 
-**CHUKWUDI:** And if we lose more time?
+**IBRAHIM:** Add that to the outstanding evidence. Preserve the copy exactly as received.
 
-**IBRAHIM:** We document every request and every response. I want a clear record of what we knew and when we knew it.
+He addresses the team.
 
-The Duty Officer returns with a new message on the command terminal.
+**IBRAHIM:** We have permission to reach Kordai, not to pursue every possibility. We follow the written authority and report before taking any further action.
 
-**DUTY OFFICER:** Sir, regional command has amended its instruction. Your team is authorised to travel to Kordai, coordinate with the forward base and prepare for a limited initial assessment. Do not proceed beyond Kordai without separate approval.
+**MUSA:** Understood.
 
-Ibrahim reads the message carefully.
-
-**IBRAHIM:** Acknowledge receipt. Chukwudi, record the authorisation and its limits.
-
-**CHUKWUDI:** Understood, sir.
-
-**IBRAHIM:** We have permission to reach Kordai, not permission to do whatever we think is necessary. We stay within the written limits. Nobody turns an assumption into a fact.
-
-The Duty Officer returns to the display.
-
-**DUTY OFFICER:** Sir, we've received something.
-
-A notification reads: **NEW MESSAGE: REGIONAL LOGISTICS RECORD RECEIVED.**
-
-The document shows a movement authorisation entry, but the supporting attachment is missing.
-
-**IBRAHIM:** Who sent this?
-
-**DUTY OFFICER:** Regional logistics, sir.
-
-**IBRAHIM:** And the missing attachment?
-
-**DUTY OFFICER:** Not included.
-
-**IBRAHIM:** Add it to the outstanding items.
-
-He studies the document.
+**IBRAHIM:** Prepare to move.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 5
 
 ### Production notes
-- The regional commander should sound controlled and authoritative, not openly hostile.
-- Ibrahim must show restraint. He is not a reckless commander.
-- The team's preparation should feel professional and coordinated.
-- The missing attachment is a clue. Do not explain it yet.
+- The regional commander is controlled and procedural, not openly hostile.
+- Show Ibrahim's restraint and accountability.
+- The limited authority must matter later at Dabira when the team identifies the secondary road.
+- Do not repeat individual task assignments already clear from the team's preparation.
 
 ---
 
