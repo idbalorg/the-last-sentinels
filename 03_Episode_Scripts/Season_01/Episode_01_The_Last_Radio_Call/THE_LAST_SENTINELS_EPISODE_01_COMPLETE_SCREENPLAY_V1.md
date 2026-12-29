@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.8
+### Complete Screenplay Draft – Version 1.9
 
-**Status:** Revised working draft V1.8. Scenes 2–5 and 8–11 have been tightened to reduce repeated exposition while preserving the route-amendment mystery, communications clues, limited-authority conflict and approved story decisions. Evidence handling is explicitly distinguished at the Kordai report. Runtime and full visual continuity review remain pending.
+**Status:** Revised working draft V1.9. Scenes 2–5 and 8–11 retain the V1.8 revisions. Scenes 4 and 6 have received a focused pacing edit to remove repeated dialogue while preserving each scene's story function, character contributions and continuity. Timed read-through and full visual continuity review remain pending.
 
 ---
 
@@ -316,10 +316,6 @@ The Duty Officer approaches.
 
 **DUTY OFFICER:** Regional Command has acknowledged the requests. The complete records are still being retrieved.
 
-**CHUKWUDI:** How long?
-
-**DUTY OFFICER:** I haven't been given a time.
-
 Ibrahim looks at the team.
 
 **IBRAHIM:** We know enough to prepare. We do not know enough to explain what happened. Keep those separate.
@@ -426,9 +422,9 @@ Ibrahim enters.
 
 **MUSA:** Equipment is being checked. Nothing outstanding so far.
 
-**TUNDE:** Medical supplies are ready. I've added extra water, basic trauma supplies and enough to stabilise someone until we can get them proper care.
+**TUNDE:** Medical kit is ready, with extra water and trauma supplies.
 
-**IBRAHIM:** Good.
+Ibrahim nods.
 
 Tamuno holds up his communications unit.
 
@@ -442,21 +438,9 @@ A brief laugh.
 
 Zainab approaches Ibrahim with the map.
 
-**ZAINAB:** I've marked the last confirmed position and nearby settlements. I'll keep possible witness locations separate from verified sightings.
+**ZAINAB:** I've marked the last confirmed position and nearby settlements. Possible witness locations are separate from verified sightings.
 
-**IBRAHIM:** Good. Keep those locations separate from confirmed sightings. We don't know whether anyone has seen the convoy.
-
-**ZAINAB:** Understood.
-
-**CHUKWUDI:** I've reviewed the available movement information. The original route is clear enough, but the amended movement sheet does not clearly identify the approved destination or provide its supporting authorisation.
-
-**IBRAHIM:** Keep the original route as our reference. We'll update our assessment when we have verified information.
-
-**TAMUNO:** Communications are ready. I've saved the original route-verification recording and the recovered section separately.
-
-**IBRAHIM:** Good work. Keep a copy of both.
-
-**TUNDE:** We're ready.
+Ibrahim nods.
 
 **MUSA:** All accounted for.
 
