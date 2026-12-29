@@ -1,0 +1,58 @@
+# THE LAST SENTINELS
+## ElevenLabs Character Voice Casting Record
+**Version:** 1.0  
+**Status:** Active working record  
+**Last updated:** 29 December 2026
+
+This document is the single source of truth for ElevenLabs character voice casting. Only the four voice designs listed as approved below are currently retained. All earlier voice assignments, profile links, voice names and candidate selections for other characters are superseded and must not be reused.
+
+## Approved character voices
+
+### Chukwudi Okafor
+- **ElevenLabs voice ID:** `dc7m1W7nUwsQVc0mUx8I`
+- **Status:** Approved
+- **Voice design prompt:**
+
+> A Nigerian male voice in his early thirties, with natural Nigerian English pronunciation and a subtle South-Eastern Nigerian influence. Medium pitch, light vocal weight, clear resonance and a slightly brighter tone. He should sound noticeably younger and lighter than a deep-voiced military commander. Educated, intelligent, composed and practical. Crisp articulation, natural Nigerian speech rhythm and moderately paced delivery. Quietly confident, observant and direct when discussing operations, but warmer and more conversational with colleagues. Avoid deep bass, gravelly resonance, intimidating authority, exaggerated accents, theatrical delivery or news-presenter style. Keep the voice authentic and distinctly Nigerian.
+
+### Ibrahim Danjuma
+- **ElevenLabs voice ID:** `yP3RlBtqaQVte5ll6BD4`
+- **Status:** Approved
+- **Voice design prompt:**
+
+> A mature Nigerian male voice in his late thirties, with natural, authentic Nigerian English pronunciation and a broadly Nigerian accent. Medium-low to deep pitch, rich and steady resonance. Calm, disciplined, confident and quietly authoritative. Speaks with measured pacing and precise articulation. Sounds like an experienced military officer who commands respect without shouting or sounding aggressive. Natural conversational delivery, never theatrical, exaggerated or like a radio announcer.
+
+### Zainab Bello
+- **ElevenLabs voice ID:** `RKURfuL1ZTzCFuytQfFw`
+- **Status:** Approved
+- **Voice design prompt:**
+
+> A Nigerian female voice in her early thirties, with authentic Nigerian English pronunciation and a natural North-Eastern Nigerian influence. Medium pitch, clear tone and balanced resonance. Mature, composed, intelligent and confident. She speaks with precise articulation, measured pacing and a natural conversational rhythm. Her delivery is analytical and observant when discussing intelligence or operations, but warm and compassionate when addressing people. She has quiet strength and professional authority without sounding aggressive or overly formal. Avoid a high-pitched, childish, timid or overly sweet voice. Avoid exaggerated accents, theatrical acting and news-presenter delivery. Keep the voice natural, distinctly Nigerian and emotionally controlled.
+
+### Tunde Akin
+- **ElevenLabs voice ID:** `30xpJ8laPFoCQYBHMyt1`
+- **Status:** Approved
+- **Voice design prompt:**
+
+> A Nigerian male voice in his early thirties, with authentic Nigerian English pronunciation and a natural Yoruba Nigerian influence. Medium pitch, warm resonance and a relaxed, expressive tone. Friendly, approachable and emotionally perceptive. Speaks naturally with a conversational Nigerian rhythm and clear articulation. Has an effortless sense of humour, occasional playful energy and a reassuring quality. Can shift convincingly from light-hearted banter to calm seriousness when discussing medical matters or emergencies. Avoid deep commanding authority, overly polished narration, exaggerated comedy, theatrical delivery or caricatured accents. The voice should feel genuine, human and distinctly Nigerian.
+
+## Voice designs still to be created
+
+No previous voice IDs, profile links or candidate choices are carried forward for these characters. Design and approve each voice afresh.
+
+| Character | Role | Status |
+|---|---|---|
+| Musa Gambo | Senior Combat Specialist | Awaiting voice design |
+| Tamuno Briggs | Communications and Technical Support | Awaiting voice design |
+| SDF Duty Officer | Supporting character | Awaiting voice design |
+| Captain Adebisi | Kordai base commander | Awaiting voice design |
+
+## Casting control rules
+
+1. The four approved voice IDs and prompts above are retained exactly as supplied.
+2. Do not reuse any earlier voice IDs, profile links, voice names or candidate selections for Musa, Tamuno, the SDF Duty Officer or Captain Adebisi.
+3. Create and assess one remaining character voice at a time.
+4. Record each new voice only after the user confirms the selection. Include its exact ElevenLabs voice ID and final design prompt.
+5. Keep Captain Adebisi and the SDF Duty Officer as separate characters with separate voices.
+6. Use natural Nigerian English. Keep regional influence subtle and consistent with each character's established background.
+7. For Text to Dialogue read-throughs, use the approved character-to-voice mapping. Keep screenplay dialogue clean; do not insert acting notes into spoken text unless the selected ElevenLabs model explicitly supports a separate direction field.
