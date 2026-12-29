@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -108,7 +108,7 @@ The Missing Convoy Master Case File V1.3 is the controlling reference for Episod
 | Cargo and purpose | Relief, medical, water, power and communications supplies | WORKING CANON |
 | Hidden material | Duplicate procurement and delivery records in sealed case | WORKING CANON |
 | Personnel manifest | Four vehicles, eleven people; names and roles in case file | WORKING CANON |
-| Distress transmission | Day One, 18:42–18:46 | WORKING CANON |
+| Incomplete route-verification transmission | Day One, 18:42–18:46 | WORKING CANON |
 | Missed scheduled check-in | Day Two, 06:00 | WORKING CANON |
 | Separate warning fragment | Received by Kordai Base at 16:38 Day Two; original recording time unknown | WORKING CANON |
 | Later live transmission | Received at 18:22 Day Two on convoy's assigned channel; sender unauthenticated | WORKING CANON |
@@ -124,9 +124,9 @@ Add a row for every meaningful clue. Split separate pieces of evidence into sepa
 
 | ID | Clue / evidence | First appears | Discovered by | Who knows? | What it suggests | Verification / payoff |
 |---|---|---|---|---|---|---|
-| C-01 | Distress transmission gives an incomplete account | Ep. 1 | To assign | SSOG / audience | Final events are unclear | Original recording and context; OPEN |
+| C-01 | Incomplete route-verification transmission questions the amended route and contains an unidentified second voice | Ep. 1, Scenes 2–3 | SSOG / audience | The convoy challenged an amended instruction; the second voice claims it was approved | Original recording, station logs and movement records; OPEN |
 | C-02 | Official movement summary conflicts with transmission details | Ep. 1 | Chukwudi / Zainab | SSOG / audience | Records may be incomplete | Compare source records and timestamps; OPEN |
-| C-09 | Kordai receives its copy of the 18:42 transmission only after the 06:00 missed check-in | Ep. 1, Scene 8 | Zainab challenges Adebisi | SSOG / audience | The handling or forwarding timeline is unexplained | Establish where the original was held, who forwarded the copy and why; do not assume deliberate suppression yet; OPEN |
+| C-09 | Kordai receives its copy of the 18:42 route-verification transmission only after the 06:00 missed check-in | Ep. 1, Scene 8 | Zainab challenges Adebisi | SSOG / audience | The handling or forwarding timeline is unexplained | Establish where the original was held, who forwarded the copy and why; do not assume deliberate suppression yet; OPEN |
 | C-10 | Unusual communications test-log entry timestamped on the same night as the convoy transmission | Ep. 1, Scenes 1 and 4 | Zainab | Zainab, Tamuno, Ibrahim / audience | A separate communications event may be relevant | Verify channel assignment, source record and system access; timing alone does not prove a connection; OPEN |
 | C-11 | 18:22 caller says, “We received your message,” although no outgoing message from Kordai or SSOG is established | Ep. 1, Scene 11 | Ibrahim / team | SSOG / audience | Caller may be responding to an unknown or misattributed communication | Identify the message, sender, channel and reason for attribution; retain as unresolved hook; OPEN |
 | C-03 | Field evidence does not fit a routine breakdown | Ep. 2 | To assign | SSOG / audience | Other events may have occurred | Corroborate physical evidence and witnesses; OPEN |
