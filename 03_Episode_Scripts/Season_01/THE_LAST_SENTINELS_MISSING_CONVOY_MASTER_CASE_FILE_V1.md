@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Master Case File: The Missing Convoy
-**Document version:** 1.3  
+**Document version:** 1.4  
 **Status:** Episode One working canon, pending user approval  
 **Season:** The Missing Convoy  
 **Setting:** Republic of Aderia  
@@ -171,7 +171,7 @@ The episode uses a two-day sequence. The calendar date is intentionally not disp
 ### Timeline rules
 - The last routine check-in and the later route-verification transmission are separate events.
 - The convoy's missed scheduled check-in occurs at 06:00 on Day Two.
-- Dabira Junction is the last confirmed position in the official movement record, not proof that the convoy stopped there or that the later emergency transmission originated there.
+- Dabira Junction is the last confirmed position in the official movement record, not proof that the convoy stopped there or that the later route-verification transmission originated there.
 - The undated warning fragment and the later live transmission are separate pieces of evidence.
 - The Sentinels' journey from Nambara to Kordai is approximately six hours; Kordai to Dabira Junction is approximately two hours each way.
 - These are locked working production times. Adjustments require updating the screenplay, continuity review and tracker together.
