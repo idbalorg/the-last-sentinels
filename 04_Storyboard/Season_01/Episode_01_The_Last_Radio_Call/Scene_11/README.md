@@ -12,12 +12,12 @@ End Episode One with a new piece of evidence that raises the stakes without conf
 ## Locked continuity
 - The team leaves Dabira after the limited assessment and returns to Kordai.
 - At 18:22, a live transmission is received on the convoy's assigned channel while the Sentinels are returning.
-- The message includes: “Do not trust the movement record.”
+- The message includes: “We received your message” and “Do not trust the movement record.” The first phrase is a deliberate unresolved clue because no outgoing message from Kordai or the Sentinels is established in Episode One.
 - The assigned channel confirms the channel used, not the sender's identity or location.
-- The 18:22 event is a live reception, not the separate undated audio file heard at Dabira.
+- The 18:22 event is a live reception, not the separate undated audio file heard at Dabira. Vehicle 01 receives the transmission; Vehicle 02 monitors the same assigned channel and records it as well. The screenplay must show the inter-vehicle confirmation.
 - At 19:18, Kordai receives a brief unidentified signal with no intelligible words.
-- Preserve the original emergency recording, the separate undated warning file, the live 18:22 transmission and the 19:18 brief signal as four distinct events.
-- Ibrahim orders all original communication files preserved. The team does not make an impulsive detour or pursue a signal.
+- Preserve the original 18:42 route-verification recording, the separate undated warning file, the live 18:22 transmission and the 19:18 brief signal as four distinct events.
+- Ibrahim challenges the caller's claim that a message was sent, then orders all original communication files preserved. The team does not make an impulsive detour or pursue a signal.
 - All six Sentinels remain loyal to one another.
 - All SDF personnel wear the same official muted olive-green digital camouflage uniform, blank patches, no real-world insignia.
 - Use approved character, location and vehicle references. Do not generate readable screens, maps or documents; add labels in editing.
@@ -34,15 +34,15 @@ End Episode One with a new piece of evidence that raises the stakes without conf
 | Shot | Title | Main action | Status |
 |---|---|---|---|
 | 11.1 | Return Journey | Vehicle 01 interior: Chukwudi drives, Ibrahim sits front passenger, Musa sits rear passenger. | APPROVED WITH NOTE — Musa appears seated sideways; correction failed. |
-| 11.2 | Live Transmission at 18:22 | Radio activates during the return journey. A live voice warns: “Do not trust the movement record.” | APPROVED |
-| 11.3 | Immediate Reaction | Chukwudi, Ibrahim and Musa react to the live transmission inside Vehicle 01. | APPROVED WITH NOTE — Chukwudi's facial likeness is imperfect; targeted correction failed. |
-| 11.4 | Preserve the Evidence | Ibrahim instructs the team to preserve the transmission and related records. | APPROVED WITH NOTE — Chukwudi's facial likeness is imperfect and Musa's rear-seat position differs from the previous shot; targeted correction failed. |
+| 11.2 | Live Transmission at 18:22 | Vehicle 01 receives a live voice using the convoy call sign. The caller says, “We received your message” and warns: “Do not trust the movement record.” | APPROVED |
+| 11.3 | Immediate Reaction | Chukwudi, Ibrahim and Musa react inside Vehicle 01. Ibrahim challenges the claim that Kordai sent a message. | APPROVED WITH NOTE — Chukwudi's facial likeness is imperfect; targeted correction failed. |
+| 11.4 | Preserve the Evidence | Ibrahim instructs the team to preserve the live transmission and related records. Vehicle 02 also records the transmission. | APPROVED WITH NOTE — Chukwudi's facial likeness is imperfect and Musa's rear-seat position differs from the previous shot; targeted correction failed. |
 | 11.5 | Return to Kordai | The two established SDF vehicles arrive at the forward base in the evening. | APPROVED |
-| 11.6 | The Report | Ibrahim reports the live transmission and separate warning file to Captain Adebisi. | APPROVED |
+| 11.6 | The Report | At Kordai, Ibrahim reports the live transmission and separate warning file to Captain Adebisi. The team notes that no outgoing message from Kordai is recorded. | APPROVED |
 | 11.7 | Final Brief Signal at 19:18 | A short unidentified signal arrives, with no intelligible words. Episode ends on uncertainty. | APPROVED |
 
 ## Production notes
-- The live transmission should have a distinct sound and visual treatment from the earlier recorded audio file.
+- The live transmission should have a distinct sound and visual treatment from the earlier recorded audio file. The line “We received your message” must remain an unresolved clue, not proof that a message was actually sent.
 - Do not show or imply a known speaker, a confirmed convoy location, or a verified sender.
 - Keep reactions restrained and believable.
 - Reuse the approved Kordai Forward Operations Base, vehicle and character references.
