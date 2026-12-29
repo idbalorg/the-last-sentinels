@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** Active working record  
 **Last updated:** 29 December 2026
 
@@ -36,12 +36,10 @@ This document is the single source of truth for ElevenLabs character voice casti
 
 > A Nigerian male voice in his early thirties, with authentic Nigerian English pronunciation and a natural Yoruba Nigerian influence. Medium pitch, warm resonance and a relaxed, expressive tone. Friendly, approachable and emotionally perceptive. Speaks naturally with a conversational Nigerian rhythm and clear articulation. Has an effortless sense of humour, occasional playful energy and a reassuring quality. Can shift convincingly from light-hearted banter to calm seriousness when discussing medical matters or emergencies. Avoid deep commanding authority, overly polished narration, exaggerated comedy, theatrical delivery or caricatured accents. The voice should feel genuine, human and distinctly Nigerian.
 
-## New voice designs in progress
-
 ### Musa Gambo
 - **Role:** Senior Combat Specialist
 - **ElevenLabs voice ID:** `QzgNa8Mw4kA1WeoR8I87`
-- **Status:** Generated; awaiting listening review and user approval
+- **Status:** Approved by user after listening review
 - **Voice design prompt:**
 
 > A mature Nigerian male voice in his early forties, with natural Nigerian English pronunciation and a subtle Central Nigerian influence. Medium-low pitch, full and steady resonance, with a slightly weathered but clear vocal texture. Calm, restrained and experienced. He speaks deliberately, with measured pacing and minimal wasted words. His voice should convey the quiet confidence of a veteran soldier who has seen difficult situations and rarely needs to raise his voice. Warm beneath a reserved exterior, with dry, understated humour when appropriate. Avoid sounding like a young man, an aggressive commander, a radio announcer or an exaggerated character. Keep the delivery natural, grounded and distinctly Nigerian.
@@ -58,7 +56,7 @@ No previous voice IDs, profile links or candidate choices are carried forward fo
 
 ## Casting control rules
 
-1. The four approved voice IDs and prompts above are retained exactly as supplied.
+1. The approved voice IDs and prompts above are retained as the current canon.
 2. Do not reuse any earlier voice IDs, profile links, voice names or candidate selections for characters whose voices are being recreated.
 3. Create and assess one remaining character voice at a time.
 4. Record each new voice only after the user provides its ID; mark it approved only after the user confirms the listening review.
