@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Episode One: The Last Radio Call
-### Storyboard V1.1 | Production Reference
+### Storyboard V1.2 | Production Reference
 
 **Status:** Revised working production reference  
 **Supersedes for production planning:** Storyboard V1.0  
@@ -14,7 +14,7 @@
 
 ## 1. Purpose of this revision
 
-Storyboard V1.1 keeps the approved eleven-scene structure and the Episode One chronology. It improves the visual storytelling and makes the production plan more practical for AI-assisted production.
+Storyboard V1.2 keeps the approved eleven-scene structure and aligns the shot plan with the revised Episode One screenplay V1.8. It clarifies who delivers the patrol update, separates file receipt from forwarding, and removes unnecessary duplicate coverage.
 
 The revision focuses on six points:
 
@@ -31,7 +31,7 @@ This is a storyboard and production guide. It is not a locked shooting script. D
 
 ### 2.1 Core story
 
-The Unity Relief Convoy V-D/17 has failed to arrive at its destination, Meruba Regional Distribution Centre. Its last routine check-in was recorded at Dabira Junction on the Veyara-Darsen corridor. An incomplete emergency transmission later raised questions about an amended route. The Sentinel team is asked to establish what is known, preserve evidence and report through the proper command structure.
+The Unity Relief Convoy V-D/17 has failed to arrive at its destination, Meruba Regional Distribution Centre. Its last routine check-in was recorded at Dabira Junction on the Veyara-Darsen corridor. An incomplete route-verification transmission later raised questions about an amended route. The Sentinel team is asked to establish what is known, preserve evidence and report through the proper command structure.
 
 The last confirmed position is not proof that the convoy disappeared at Dabira Junction. The team must not assume that the convoy stopped there.
 
@@ -67,7 +67,7 @@ Use Day One and Day Two. Aderia's calendar date has not been established.
 |---|---|
 | Unity Relief Convoy V-D/17 departs Kordai Logistics Depot | Day One, 13:20 |
 | Last routine check-in from Dabira Junction | Day One, 15:35 |
-| Incomplete emergency transmission | Day One, 18:42–18:46 |
+| Incomplete route-verification transmission | Day One, 18:42–18:46 |
 | Scheduled check-in missed | Day Two, 06:00 |
 | Regional Command alerts SSOG | Day Two, 06:20 |
 | SSOG briefing begins | Day Two, 06:45 |
@@ -378,18 +378,20 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 - Introduce the local base commander, Captain Adebisi, in a practical briefing space.
 - Use a Nigerian name. Keep the character's appearance and role consistent in later episodes if retained.
 
-**Shot 8.3 — Local patrol report**
-- The patrol leader explains that the patrol is already at Dabira Junction, has completed its initial check and is waiting to brief the Sentinels.
-- Do not show the patrol travelling to the junction at this point.
+**Shot 8.3 — Patrol status relayed at Kordai**
+- Adebisi or a generic base staff officer relays the patrol's brief status: the patrol is already at Dabira Junction, has completed an initial check and will brief the Sentinels there.
+- Do not identify the person in this Kordai shot as Staff Sergeant Nura Adamu.
+- Nura's full patrol briefing takes place at Dabira in Scene Nine.
 
 **Shot 8.4 — Separate approval**
 - Ibrahim requests the limited assessment of the last confirmed position.
 - Show the separate approval being received. It restricts the team to the assigned corridor and requires a report before further action.
 
 **Shot 8.5 — Briefing close**
-- Chukwudi confirms the route and movement plan.
-- Zainab asks for the original records and copies to be retained.
-- End on the team preparing to move.
+- Zainab challenges the unexplained delay in forwarding the 18:42 route-verification recording.
+- Tamuno asks whether Kordai's file is the original or an exported copy.
+- Ibrahim requests the complete movement record and all available communication files.
+- End on the separate limited-assessment approval and the team preparing to move.
 
 **Transition:** Cut to the vehicles travelling from Kordai towards Dabira Junction.
 
@@ -417,9 +419,9 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 - Keep the junction geography consistent.
 
 **Shot 9.5 — Warning file arrives**
-- At 16:38, Kordai Base forwards a separate, undated audio file.
-- Show a message/device insert. Add the timestamp and file label in editing.
-- The team receives and prepares to listen to it at approximately 16:50.
+- Kordai Base receives a separate, undated audio file at 16:38.
+- The file is forwarded to the team at Dabira at approximately 16:50.
+- Show a message/device insert. Add the receipt time and file label in editing; do not imply 16:38 is the recording time.
 
 **Performance notes**
 - Do not imply that the convoy definitely stopped at Dabira Junction.
@@ -450,9 +452,9 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 - Ibrahim decides they will preserve the file and report the finding through Kordai.
 - The team does not pursue an unauthorised route or expand the assessment.
 
-**Shot 10.5 — Return journey**
-- The vehicles leave Dabira Junction and head back towards Kordai.
-- Use a short exterior clip or a still with a restrained edit move.
+**Transition to Scene Eleven — Departure from Dabira**
+- The vehicles begin leaving the junction at 17:05.
+- Reuse the opening movement/return-journey coverage from Shot 11.1. Do not generate a duplicate journey shot solely for Scene Ten.
 
 **Transition:** Use the sound of the vehicle radio to lead into the live transmission in Scene Eleven.
 
@@ -476,17 +478,18 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 - The assigned channel or call sign alone does not prove who transmitted.
 
 **Shot 11.4 — Preserve the evidence**
-- Ibrahim instructs the team to record the time, preserve the transmission and report it on arrival.
-- Chukwudi confirms the instruction.
-- Avoid an impulsive decision to turn back or pursue a signal.
+- Ibrahim instructs the team to preserve the live transmission and maintain the route to Kordai.
+- Tamuno confirms that Vehicle Two has captured it.
+- No one responds to the caller or turns back to pursue the signal.
 
 **Shot 11.5 — Return to Kordai**
 - Exterior of the vehicles arriving at the forward base in the evening.
 - Use L04 and the established vehicle references.
 
 **Shot 11.6 — Report**
-- The team reports the live transmission and the separate warning file.
-- Keep the three pieces of evidence distinct: original emergency recording, undated warning file and live 18:22 transmission.
+- The team reports the live 18:22 transmission and confirms that both vehicle captures are preserved.
+- Tamuno confirms that the 18:42 route-verification file, the undated Dabira warning and the live 18:22 recordings remain separate.
+- Keep all three evidence sources distinct. Do not combine, enhance or overwrite the original files during this scene.
 
 **Shot 11.7 — Final brief signal at 19:18**
 - At Kordai Base, a short unidentified signal is received.
