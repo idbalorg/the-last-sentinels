@@ -3,7 +3,7 @@
 | Chunk / Take | Model | Duration | Review status | Notes |
 |---|---|---:|---|---|
 | Chunk 1, initial take (V01) | ElevenLabs V4 Text to Dialogue | 00:22 | Uploaded to GitHub; reviewed with note | MP3 verified in Chunk_01 folder (388,920 bytes). Six voices sounded right overall. Tunde's first delivery was not satisfactory; a short tagged test using `[playful, teasing, warm]` worked. This uploaded V01 remains the initial take; a full tagged revision has not yet been confirmed. |
-| Chunk 2, first take | ElevenLabs V4 Text to Dialogue | Pending | Not confirmed generated | Dialogue and speaker assignments prepared; awaiting generation and review. |
+| Chunk 2, first take (V01) | ElevenLabs V4 Text to Dialogue | Pending | Uploaded to GitHub; awaiting listening review | MP3 verified in Chunk_02 folder (392,682 bytes). Duration and performance review not yet supplied. |
 | Complete Scene 1 | Pending | Pending | Not started | Assemble after chunk reviews. |
 
 ## Recording and review rules
