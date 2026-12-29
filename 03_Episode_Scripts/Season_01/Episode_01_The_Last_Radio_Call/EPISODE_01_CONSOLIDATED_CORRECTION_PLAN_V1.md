@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
-## Episode One Consolidated Correction Plan V1.1
+## Episode One Consolidated Correction Plan V1.2
 
 **Status:** REVISED WORKING PLAN — IMPLEMENTATION IN PROGRESS  
-**Prepared:** 29 December 2026 | Revised after independent Claude review  
+**Prepared:** 29 December 2026 | Revised after independent Claude review and runtime decision  
 **Scope:** Episode One story, screenplay, storyboard, visual continuity and production documentation.
 
 ## 1. Purpose and rules
@@ -186,11 +186,13 @@ These are approved with notes. Preserve approved aspects and do not repeat faile
 ## 6. Priority E — Runtime, dialogue and pacing
 
 ### E1. Runtime target
-**Status: CONFIRMED NEED FOR REVIEW**
+**Status: DECIDED**
 
-The current storyboard estimate is approximately 21.5–27 minutes, while the earlier intended target was 15–20 minutes.
+Episode One has an approved target of approximately **22–25 minutes**. Its opening-episode responsibilities include establishing the six-person team, the missing humanitarian convoy, the Aderian setting and the central communications mystery. The additional runtime is justified only where scenes earn their place through story progression, suspense, characterisation or necessary orientation.
 
-Recalculate runtime using actual dialogue, pauses, transitions and planned shot durations. Remove repetition first and preserve essential suspense and character beats. Confirm whether 15–20 minutes remains a firm target before trimming. Do not damage clarity to hit an arbitrary number.
+Episodes Two onward should follow a stricter target of **15–20 minutes** unless a future episode has a specific, approved reason to differ. Do not stretch later episodes to fill the target. Remove repetition, unnecessary transitions and scenes that do not advance plot or character.
+
+For all episodes, calculate runtime from actual dialogue, pauses, transitions and planned shot durations. Pacing and audience engagement take priority over hitting an exact number. Do not rush essential moments merely to meet a limit.
 
 ### E2. Remove duplicated dialogue
 **Status: CONFIRMED**
@@ -248,7 +250,7 @@ Use the existing 11_AI_Prompts folder. Store final approved prompts and essentia
 6. Correct character/geography reference records.
 7. Conduct full-resolution storyboard and image continuity checks.
 8. Make only essential visual corrections; preserve approved shots otherwise.
-9. Remove duplicated dialogue and revise pacing/runtime.
+9. Remove duplicated dialogue and conduct a pacing/runtime pass using the approved policy: Episode One approximately 22–25 minutes; Episodes Two onward generally 15–20 minutes.
 10. Update canonical document labels, links, Gemini source guide and prompt archive.
 11. Conduct a final Episode One continuity review before declaring the episode locked.
 
@@ -270,7 +272,7 @@ Use the existing 11_AI_Prompts folder. Store final approved prompts and essentia
 - [ ] Operations-room and location continuity are checked.
 - [ ] Generated text/diagrams do not undermine visual rules.
 - [ ] Duplicate dialogue is removed.
-- [ ] Runtime is recalculated and target confirmed.
+- [ ] Runtime is recalculated against the approved policy: Episode One approximately 22–25 minutes; Episodes Two onward generally 15–20 minutes, with pacing taking priority over arbitrary duration.
 - [ ] Canonical screenplay, storyboard and tracker are clearly identified.
 - [ ] Gemini source guide and production asset links are current.
 - [ ] Approved images are preserved unless an essential correction is documented.
@@ -282,8 +284,8 @@ Do not decide these by assumption:
 2. The source of the message referred to by the 18:22 caller. No outgoing message from Kordai or the Sentinels is currently established; retain the caller's line as an unresolved hook, not as proof that such a message was sent.
 3. The precise relationship between the Scene 1 log discrepancy and later communications evidence.
 4. The exact mechanism of route-approval manipulation and which episode proves responsibility.
-5. Whether the 15–20-minute runtime target remains firm.
+5. Whether a later episode has a specific, approved reason to fall outside the 15–20-minute target. Episode One's 22–25-minute target is approved.
 6. Whether any full-resolution image mismatch justifies targeted correction.
 7. Whether the all-eleven-survive outcome remains unchanged after wider Season One consequences are developed. Current working direction remains that all eleven are found alive.
 
-**End of revised working plan V1.1.** This document records the agreed correction direction. Screenplay, tracker and scene README updates must be completed and checked before Episode One is locked.
+**End of revised working plan V1.2.** This document records the agreed correction direction. Screenplay, tracker and scene README updates must be completed and checked before Episode One is locked.
