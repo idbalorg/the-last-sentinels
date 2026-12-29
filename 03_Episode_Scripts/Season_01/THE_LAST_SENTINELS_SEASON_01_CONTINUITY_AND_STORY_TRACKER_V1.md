@@ -52,15 +52,15 @@ Episode One uses the locked working chronology in the Missing Convoy Master Case
 |---|---|---|
 | Day One, 13:20 | Unity Relief Convoy V-D/17 departs Kordai Logistics Depot | WORKING CANON |
 | Day One, 15:35 | Last routine check-in from Dabira Junction | WORKING CANON |
-| Day One, 18:42–18:46 | Incomplete emergency transmission questions amended route; contact ends | WORKING CANON |
+| Day One, 18:42–18:46 | Regional station receives incomplete route-verification transmission questioning amended route; contact ends | WORKING CANON |
 | Day Two, 06:00 | Convoy misses scheduled check-in | WORKING CANON |
-| Day Two, 06:20 | Regional command alerts SSOG | WORKING CANON |
+| Day Two, 06:20 | Regional command alerts SSOG; Kordai's copy of the previous evening's transmission is forwarded only after the missed check-in | WORKING CANON |
 | Day Two, 06:45 | SSOG briefing begins | WORKING CANON |
 | Day Two, 07:30–13:30 | Sentinels travel from Nambara to Kordai | WORKING CANON |
 | Day Two, 13:30–14:15 | Kordai briefing and separate approval for limited site assessment | WORKING CANON |
 | Day Two, 14:20–16:20 | Travel to Dabira Junction | WORKING CANON |
 | Day Two, 16:20–17:05 | Site assessment and review of separate undated warning fragment | WORKING CANON |
-| Day Two, 17:05–19:05 | Return to Kordai; live transmission received at 18:22 while team is en route | WORKING CANON |
+| Day Two, 17:05–19:05 | Return to Kordai; Vehicle 01 receives the live 18:22 transmission and Vehicle 02 monitors/records it on the same assigned channel | WORKING CANON |
 | Day Two, 19:18 | Final brief unclassified signal | WORKING CANON |
 
 **Timeline rules**
@@ -125,7 +125,10 @@ Add a row for every meaningful clue. Split separate pieces of evidence into sepa
 | ID | Clue / evidence | First appears | Discovered by | Who knows? | What it suggests | Verification / payoff |
 |---|---|---|---|---|---|---|
 | C-01 | Distress transmission gives an incomplete account | Ep. 1 | To assign | SSOG / audience | Final events are unclear | Original recording and context; OPEN |
-| C-02 | Official movement summary conflicts with transmission details | Ep. 1 | To assign | SSOG / audience | Records may be incomplete | Compare source records and timestamps; OPEN |
+| C-02 | Official movement summary conflicts with transmission details | Ep. 1 | Chukwudi / Zainab | SSOG / audience | Records may be incomplete | Compare source records and timestamps; OPEN |
+| C-09 | Kordai receives its copy of the 18:42 transmission only after the 06:00 missed check-in | Ep. 1, Scene 8 | Zainab challenges Adebisi | SSOG / audience | The handling or forwarding timeline is unexplained | Establish where the original was held, who forwarded the copy and why; do not assume deliberate suppression yet; OPEN |
+| C-10 | Unusual communications test-log entry timestamped on the same night as the convoy transmission | Ep. 1, Scenes 1 and 4 | Zainab | Zainab, Tamuno, Ibrahim / audience | A separate communications event may be relevant | Verify channel assignment, source record and system access; timing alone does not prove a connection; OPEN |
+| C-11 | 18:22 caller says, “We received your message,” although no outgoing message from Kordai or SSOG is established | Ep. 1, Scene 11 | Ibrahim / team | SSOG / audience | Caller may be responding to an unknown or misattributed communication | Identify the message, sender, channel and reason for attribution; retain as unresolved hook; OPEN |
 | C-03 | Field evidence does not fit a routine breakdown | Ep. 2 | To assign | SSOG / audience | Other events may have occurred | Corroborate physical evidence and witnesses; OPEN |
 | C-04 | Civilian information contradicts the official account | Ep. 4 | To assign | Relevant team / audience | Official account may be unreliable | Independently verify source; OPEN |
 | C-05 | Support arrangement or record appears altered or omitted | Ep. 5 | To assign | SSOG / audience | A decision away from the field contributed | Identify record, authorisation and office; OPEN |
@@ -226,6 +229,14 @@ Distinguish deliberate action, negligence, coercion, self-interest and ordinary 
 ## 12. Visual and production continuity
 
 Use the approved Character Bible references as the authority for each principal character's face, age, build, hairstyle and defining appearance.
+
+### Vehicle allocation and movement continuity
+
+The approved return-journey allocation also governs the Nambara-to-Kordai journey unless a scene explicitly establishes a later change:
+- **Vehicle 01 (lead):** Chukwudi drives; Ibrahim sits in the front passenger seat; Musa sits in the rear.
+- **Vehicle 02 (following):** Tamuno drives; Tunde sits in the front passenger seat; Zainab sits in the rear.
+- Both vehicles monitor the convoy's assigned channel during the return from Dabira. Vehicle 01 receives the 18:22 transmission; Vehicle 02 also monitors and records it. The screenplay must show the inter-vehicle confirmation rather than assume both vehicles heard it.
+- Known approved-with-note issues in Shots 11.1, 11.3 and 11.4 remain accepted. Do not repeat failed corrections.
 
 ### SDF uniform rules
 - Use the approved muted olive-green digital camouflage direction.
@@ -331,6 +342,6 @@ Do not mark an item CONFIRMED or LOCKED simply because it appears in a draft. It
 
 ---
 
-**End of Season One Continuity and Story Tracking Document V1.1**
+**End of Season One Continuity and Story Tracking Document V1.2**
 
 **Canon note:** Items marked OPEN or WORKING are not established facts. The approved Story Bible, Character Bible, Aderia World and Geography Bible, and Military and Institutional Structure Bible remain the controlling references for existing canon.
