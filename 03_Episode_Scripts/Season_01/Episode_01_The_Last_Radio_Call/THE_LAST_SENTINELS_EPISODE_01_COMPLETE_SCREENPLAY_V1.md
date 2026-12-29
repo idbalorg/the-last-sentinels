@@ -140,7 +140,7 @@ The six Sentinels enter. A large display shows northern Aderia. An SDF DUTY OFFI
 
 **IBRAHIM:** Give us the confirmed facts.
 
-**DUTY OFFICER:** Unity Relief Convoy V-D/17 left Kordai yesterday at 13:20, bound for Meruba. Four vehicles. The regional station received an incomplete route-verification transmission at 18:42. The convoy missed its scheduled 06:00 check-in. The alert reached Regional Command at 06:20.
+**DUTY OFFICER:** Unity Relief Convoy V-D/17 left Kordai yesterday at 13:20, bound for Meruba. Four vehicles. The regional station received an incomplete route-verification transmission at 18:42. The convoy missed its scheduled 06:00 check-in. Regional Command alerted the SSOG at 06:20.
 
 **CHUKWUDI:** Any contact since the transmission?
 
@@ -452,7 +452,7 @@ Zainab approaches Ibrahim with the map.
 
 **IBRAHIM:** Keep the original route as our reference. We'll update our assessment when we have verified information.
 
-**TAMUNO:** Communications are ready. I've saved the original distress recording and the recovered section separately.
+**TAMUNO:** Communications are ready. I've saved the original route-verification recording and the recovered section separately.
 
 **IBRAHIM:** Good work. Keep a copy of both.
 
