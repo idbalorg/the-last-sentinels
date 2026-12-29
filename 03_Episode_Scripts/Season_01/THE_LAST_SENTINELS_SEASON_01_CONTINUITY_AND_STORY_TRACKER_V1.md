@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.3  
+**Version:** 1.4  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -328,18 +328,20 @@ Complete before an episode is approved for production.
 
 ## 15. Episode One screenplay and storyboard revision status
 
-The current master screenplay is **Episode One Complete Screenplay V1.8**. The current storyboard is **Episode One Storyboard V1.2**. These are working production references, not a locked shooting script.
+The current master screenplay is **Episode One Complete Screenplay V1.9**. The current storyboard is **Episode One Storyboard V1.2**. These are working production references, not a locked shooting script.
 
 ### Screenplay revision record
 - Scenes 2–5 were tightened to reduce repeated briefings while preserving the route-amendment mystery, communications-log anomaly and limited-authority conflict.
 - Scenes 8–11 were tightened to reduce repeated exposition and distinguish the patrol status update, the Dabira warning file, the live 18:22 transmission and the 19:18 signal.
+- V1.9 makes a focused pacing edit to Scenes 4 and 6. Scene 4 removes a short, non-essential exchange about the timing of outstanding records. Scene 6 removes repeated movement-record and communications-status dialogue already established earlier, while retaining equipment preparation, character interaction, the team's readiness and Ibrahim's final instruction.
 - The Kordai report explicitly keeps the three communications sources separate: the 18:42 route-verification file, the undated warning file and the live 18:22 vehicle recordings.
 - The 18:22 message, the unexplained forwarding delay and the final 19:18 signal remain unresolved.
 
 ### Preliminary dialogue timing
-- Current spoken dialogue count: approximately **2,902 words**.
-- At 125–135 spoken words per minute, dialogue alone takes approximately **21.5–23.2 minutes**.
+- Current speaker-labelled dialogue count: approximately **2,634 words**.
+- At 125–135 spoken words per minute, dialogue alone takes approximately **19.5–21.1 minutes**.
 - This is not the final episode runtime. Visual holds, transitions, ambient sound, action and pauses add time. Confirm the finished duration with a timed read-through or rough edit.
+- The V1.9 reduction is concentrated in Scene 6; Scene 4 receives only a small trim. Recheck Scene 6 in a read-through to ensure the preparation sequence still feels natural and not abrupt.
 - Episode One may run approximately 22–25 minutes if the pacing supports it. Do not accelerate dialogue unnaturally to force the target.
 
 ### Storyboard alignment decisions
