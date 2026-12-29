@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.7
+### Complete Screenplay Draft – Version 1.8
 
-**Status:** Revised working draft V1.7. Scenes 2–5 and 8–11 have been tightened to reduce repeated exposition while preserving the route-amendment mystery, communications clues, limited-authority conflict and approved story decisions. Runtime and full visual continuity review remain pending.
+**Status:** Revised working draft V1.8. Scenes 2–5 and 8–11 have been tightened to reduce repeated exposition while preserving the route-amendment mystery, communications clues, limited-authority conflict and approved story decisions. Evidence handling is explicitly distinguished at the Kordai report. Runtime and full visual continuity review remain pending.
 
 ---
 
@@ -939,7 +939,7 @@ Captain Adebisi stands beside the communications console.
 
 **ADEBISI:** The regional station logged the same transmission at 18:22. We preserved the incoming recording and reception details.
 
-**TAMUNO:** We captured it in both vehicles. I want to compare our recordings with the base copy before anyone enhances or exports them.
+**TAMUNO:** We captured it in both vehicles. I've kept the 18:42 route-verification file and the Dabira warning separate from these live-call recordings. I want to compare our captures with the base copy before anyone enhances or exports them.
 
 **ADEBISI:** The original reception file is secured.
 
