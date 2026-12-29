@@ -52,6 +52,14 @@ This document is the single source of truth for ElevenLabs character voice casti
 
 > A Nigerian male voice in his late twenties, with authentic Nigerian English pronunciation and a subtle Niger Delta influence. Medium to medium-high pitch, clear forward resonance and lively vocal energy. Quick-thinking, expressive and confident, with a natural conversational rhythm. He should sound technically intelligent, outspoken and passionate, sometimes speaking quickly when explaining something he finds important. His delivery should have youthful energy without sounding childish or unserious. Capable of dry humour and sharp responses, but able to become focused and precise during operational situations. Avoid deep commanding authority, overly warm or comedic delivery, exaggerated accents, theatrical acting or radio-presenter style. Keep the voice natural, distinctly Nigerian and believable as a young communications specialist in a military special operations team.
 
+### SDF Duty Officer
+- **Role:** Supporting character
+- **ElevenLabs voice ID:** `SPDkB12CbsIe3MVvJVPU`
+- **Status:** Generated; awaiting user listening review
+- **Voice design prompt:**
+
+> A Nigerian male voice in his early forties, with natural Nigerian English pronunciation and a clear, Hausa Nigerian accent. Medium pitch, balanced resonance and steady vocal delivery. Professional, disciplined and composed, with crisp articulation and controlled pacing. He should sound like an experienced military duty officer who communicates important information clearly and respectfully, without unnecessary emotion. His tone is formal but natural, conveying competence and reliability. Avoid sounding overly authoritative, aggressive, theatrical, robotic or like a news presenter. Keep the voice realistic, understated and distinctly Nigerian.
+
 ## Voice designs still to be created
 
 No previous voice IDs, profile links or candidate choices are carried forward for these characters. Design and approve each voice afresh.
@@ -59,7 +67,7 @@ No previous voice IDs, profile links or candidate choices are carried forward fo
 | Character | Role | Status |
 |---|---|---|
 | Tamuno Briggs | Communications and Technical Support | Approved |
-| SDF Duty Officer | Supporting character | Awaiting voice design |
+| SDF Duty Officer | Supporting character | Generated; awaiting listening review |
 | Captain Adebisi | Kordai base commander | Awaiting voice design |
 
 ## Casting control rules
