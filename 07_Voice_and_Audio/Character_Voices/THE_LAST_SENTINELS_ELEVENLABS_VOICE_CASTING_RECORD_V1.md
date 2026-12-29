@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 1.6  
+**Version:** 1.7  
 **Status:** Active working record  
 **Last updated:** 29 December 2026
 
@@ -63,7 +63,7 @@ This document is the single source of truth for ElevenLabs character voice casti
 ### Captain Adebisi
 - **Role:** Kordai Forward Operations Base commander
 - **ElevenLabs voice ID:** `rM18b6qcrnwCUkOad7FU`
-- **Status:** Generated; awaiting user listening review
+- **Status:** Approved by user after listening review
 - **Voice design prompt:**
 
 > A Nigerian male voice in his mid-forties, with authentic Nigerian English pronunciation and a natural South-Western Nigerian influence. Medium-low pitch, firm resonance and a slightly weightier tone. Experienced, confident and practical, with the calm authority of a military base commander. Speaks clearly and deliberately, but with a more conversational and locally grounded rhythm than a senior special operations commander. Professional and direct, capable of showing concern or urgency without raising his voice unnecessarily. Avoid deep theatrical bass, aggressive delivery, exaggerated Yoruba accent, robotic speech or news-presenter style. Keep the voice realistic, distinctly Nigerian and believable.
@@ -76,7 +76,7 @@ No previous voice IDs, profile links or candidate choices are carried forward fo
 |---|---|---|
 | Tamuno Briggs | Communications and Technical Support | Approved |
 | SDF Duty Officer | Supporting character | Approved |
-| Captain Adebisi | Kordai base commander | Generated; awaiting listening review |
+| Captain Adebisi | Kordai base commander | Approved |
 
 ## Casting control rules
 
