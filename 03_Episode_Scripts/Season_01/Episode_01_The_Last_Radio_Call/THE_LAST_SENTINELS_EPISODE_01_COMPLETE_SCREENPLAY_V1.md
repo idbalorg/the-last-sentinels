@@ -387,6 +387,14 @@ Ibrahim stands before the display. The others gather around the operations table
 
 **TAMUNO:** I've isolated the clearest section. There's a second voice telling the convoy that the instruction has already been approved.
 
+**ZAINAB:** I also found an unusual entry in last night's communications test log. It doesn't match Tamuno's test record.
+
+**TAMUNO:** That entry isn't from my test. But the timestamp alone doesn't connect it to this transmission.
+
+**ZAINAB:** Agreed. I want the channel assignment and source record checked before we draw any conclusion.
+
+**IBRAHIM:** Keep it separate from the convoy recording until we can verify it.
+
 **MUSA:** Can we establish whether that voice came from Kordai?
 
 **TAMUNO:** Not yet. The recording doesn't give me enough to trace the source.
@@ -664,8 +672,6 @@ The radio crackles.
 
 **TAMUNO (V.O.):** Good. I just wanted to confirm that the equipment is still behaving itself.
 
-**TUNDE:** It can behave now. I would prefer not to negotiate with it when we need help.
-
 Musa looks out through the window.
 
 **MUSA:** I haven't been through Kordai in a while. The approach looks busier than I remember.
@@ -683,6 +689,8 @@ Musa looks out through the window.
 ### INT. VEHICLE 02 – MOVING – LATE MORNING
 
 Tamuno drives. Tunde sits in the front passenger seat, while Zainab sits in the rear.
+
+Tunde checks his phone. A missed call from Aisha appears. He pauses, then puts the phone away as Tamuno speaks.
 
 **TUNDE:** Any progress with that recording?
 
@@ -877,7 +885,9 @@ The vehicles pull over.
 
 The six Sentinels step out. The local patrol vehicle is parked beside the junction. Two patrol personnel approach to brief Ibrahim while the third remains with the vehicle. A narrow secondary road branches away from the main highway.
 
-**PATROL SERGEANT:** We checked the junction and spoke to a few people nearby. Nothing confirms the convoy came through here.
+Staff Sergeant Nura Adamu, the local patrol leader, approaches with two patrol personnel. The third remains beside their vehicle.
+
+**NURA:** We checked the junction and spoke to a few people nearby. Nothing confirms the convoy came through here.
 
 **IBRAHIM:** Any vehicle tracks or obstruction?
 
