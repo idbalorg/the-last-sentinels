@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
-## Episode One Consolidated Correction Plan V1.0
+## Episode One Consolidated Correction Plan V1.1
 
-**Status:** WORKING PLAN — NOT IMPLEMENTED  
-**Prepared:** 29 December 2026  
+**Status:** REVISED WORKING PLAN — IMPLEMENTATION IN PROGRESS  
+**Prepared:** 29 December 2026 | Revised after independent Claude review  
 **Scope:** Episode One story, screenplay, storyboard, visual continuity and production documentation.
 
 ## 1. Purpose and rules
@@ -32,17 +32,17 @@ Status labels:
 
 The Unity Relief Convoy's emergency transmission occurs on Day One at approximately 18:42–18:46. Its next scheduled check-in is missed at 06:00 on Day Two. The Sentinels are alerted at 06:20. The screenplay does not adequately explain what the control station did with the emergency transmission or why it did not trigger earlier escalation.
 
-**Correction:** Establish the expected overnight check-in procedure, confirm that the emergency transmission was received and logged, establish what contact/escalation attempt followed, and introduce a documented status or decision that prevented earlier escalation. Make the delay an investigative question. Do not identify the responsible person in Episode One.
+**Correction:** Do not invent a detailed overnight SDF procedure merely to fill the gap. Captain Adebisi already states that Kordai received the emergency copy only after the convoy missed its next check-in. Let Zainab challenge the delay directly: **"Someone had this all night?"** The response should establish only what is known: Kordai received its copy after the missed check-in. The reason for the delay remains an investigative question. Do not identify a responsible person or imply a confirmed cover-up in Episode One.
 
-Do not invent an SDF operating procedure without defining it consistently in the fictional military structure.
+The 18:42 recording itself establishes a route-verification concern, not a confirmed request for rescue. Avoid describing it as an explicit distress call unless the dialogue or audio is revised to support that description.
 
-### A2. Remove or establish “We received your message”
-**Status: CONFIRMED**  
-**Affected:** Scene 11, 18:22 transmission.
+### A2. Retain and turn “We received your message” into a deliberate hook
+**Status: CREATIVE DECISION — APPROVED FOR REVISION**  
+**Affected:** Scene 11, 18:22 transmission; clue ledger; later episode payoff.
 
-The unknown speaker says, “We received your message,” but no earlier outgoing message from Kordai Base or the Sentinels is established.
+Keep the unknown speaker's line, **"We received your message."** The Sentinels have not sent a message to the convoy in the established chronology. Make Ibrahim or the receiving team explicitly challenge it with a line such as **"We never sent one."** Do not add an outgoing message simply to explain the caller's statement.
 
-**Preferred correction:** Remove the phrase. Only retain it if a prior outgoing transmission is deliberately added to the timeline and established in the story.
+This creates a deliberate mystery: who sent a message, through which channel, and why does the caller believe it came from Kordai? Record it as an unresolved clue and plan a credible payoff in a later episode. Do not imply that the caller's claim is true.
 
 ### A3. Reconcile the 18:22 transmission
 **Status: CONFIRMED**  
@@ -66,7 +66,7 @@ The current working/approved patrol leader is Staff Sergeant Nura Adamu. Older r
 
 **Correction:** Captain Adebisi gives the Sentinels the preliminary patrol report at Kordai. Nura and the patrol remain physically at Dabira. Nura briefs Ibrahim in person when the team arrives.
 
-Inspect Scene 8 Shot 8.3 at full resolution. If it depicts Nura physically at Kordai, decide whether it can be retained as a remote report/communications image. If not, document a targeted visual correction only if essential.
+Scene 8 Shot C reportedly depicts a moustached, clean-shaven man physically standing in the Kordai briefing room, which does not match Nura's approved appearance or location. Do not relabel this as Nura or invent a remote-report explanation. Review whether the frame is redundant because Adebisi already gives the preliminary report. If so, remove Shot C from the scene's required coverage and let Shots D and E carry the briefing. Keep Nura's first clear on-screen introduction at Dabira, where he briefs Ibrahim in person. Preserve the image only if it can be used without implying that it is Nura or contradicting the scene.
 
 ### A5. Carry the Scene 1 communications-log discrepancy forward
 **Status: CONFIRMED**  
@@ -74,7 +74,7 @@ Inspect Scene 8 Shot 8.3 at full resolution. If it depicts Nura physically at Ko
 
 Zainab identifies an unusual communications-log entry in Scene 1, but the issue is not meaningfully revisited.
 
-**Correction:** Preserve it as an early clue. Add a concise follow-up when the team reviews communications evidence later. Connect it to a concrete question about channel assignment, record timing, system access or the provenance of a communication file. Keep it inconclusive in Episode One. Record its first appearance, later references and planned payoff in the clue tracker.
+**Correction:** Preserve it as an early clue. Establish that the unusual entry was recorded during the same night as the 18:42 convoy transmission. When the team reviews the communications evidence, Zainab should connect the timing and ask whether the entry relates to the convoy's assigned channel or a message record. Tamuno must make clear that timing alone does not establish a connection. Keep the three strands distinct: the overnight-delayed copy, the unexpected log entry and the 18:22 caller's claim. They may be connected, but Episode One must not confirm a common source. Record each strand and its planned payoff in the clue tracker.
 
 ### A6. Protect the Episode Five reveal
 **Status: PARTIALLY VALID**  
@@ -113,20 +113,12 @@ Avoid giving everyone variations of “don't assume” and “we need facts.” 
 ### B4. Make the authorisation decision carry a cost
 **Status: CREATIVE DECISION — STRONGLY RECOMMENDED**
 
-The limits of the initial authority and separate field-assessment approval should be explicit. Ibrahim is accountable for staying within the assigned corridor and reporting before further action. Show how the restriction affects what the team can investigate. Do not invent an unnecessary confrontation or portray Captain Adebisi as suspicious without evidence.
+The limits of the initial authority and separate field-assessment approval should be explicit. At Dabira, the team notices the secondary road branching away from the main corridor. They consider it a possible lead but do not follow it because their approval is limited to the assigned corridor and requires them to report before further action. Ibrahim's decision should feel frustrating but responsible. Do not invent an unnecessary confrontation or portray Captain Adebisi as suspicious without evidence.
 
 ### B5. Plant human stakes without overcrowding Episode One
 **Status: CREATIVE DECISION — STRONGLY RECOMMENDED**
 
-Use small, specific details rather than trying to tell every family story:
-- Tunde's concern for the civilian convoy personnel.
-- Ibrahim's burden when accepting responsibility under limited authority.
-- Chukwudi's concern about the cost of waiting.
-- Zainab's compassion alongside analytical discipline.
-- Musa's experience expressed through concise observations.
-- Tamuno's frustration when technical evidence is incomplete.
-
-Reserve deeper family-life exploration for the planned Home Front episode.
+Use one or two specific, character-revealing details rather than trying to tell every family story. Preferred option: Tunde notices a missed call from Aisha and puts his phone away because the team is still working. Use it only if it fits the scene naturally and does not interrupt the investigation. Other characters' mission-related pressures should emerge through decisions and behaviour, not a checklist of feelings. Reserve deeper family-life exploration for the planned Home Front episode.
 
 ### B6. Preserve meaningful consequences for survivors
 **Status: CREATIVE DECISION**
@@ -172,7 +164,7 @@ These issues require comparison against approved images at full resolution. Do n
 
 | Item | Status | Required action |
 |---|---|---|
-| Vehicle seating/pairing differs between screenplay and frames | VERIFY | Compare each vehicle shot with approved Scene 11 seating allocation and chronology. |
+| Vehicle seating/pairing differs between screenplay and frames | CONFIRMED DOCUMENT ISSUE | Correct the screenplay and tracker to match the approved return-journey allocation: Vehicle 01, Chukwudi driving, Ibrahim front passenger, Musa rear; Vehicle 02, Tamuno driving, Tunde front passenger, Zainab rear. Check lead/follow order separately. Do not regenerate approved frames merely to preserve the older script arrangement. |
 | Lead vehicle changes between road shots | VERIFY | Compare vehicle identity, convoy order and camera direction across Scenes 6–7. |
 | SSOG departure gate resembles Kordai gate | VERIFY | Compare location references and establishing shots; use editing/shot selection if possible. |
 | Kordai background changes from town to bush | VERIFY | Compare Scene 7F and Scene 8A; check camera direction and geography. |
@@ -180,7 +172,7 @@ These issues require comparison against approved images at full resolution. Do n
 | Operations-room equipment moves around | VERIFY | Compare approved Operations Room master reference with Scenes 2–5. |
 | Generated diagrams appear despite no-readable-screen rule | VERIFY | Inspect actual images. Decide whether they are harmless background details or require crop/overlay. |
 | Tamuno is not visually central to Scene 3 discovery | VERIFY | Check full-resolution sequence and intended focus. |
-| Patrol leader appears at Kordai in Scene 8 | VERIFY | Check Shot 8.3 against the patrol-location decision in A4. |
+| Scene 8 Shot C may imply the patrol leader is at Kordai | VERIFY / LIKELY REDUNDANT | Do not identify the moustached, clean-shaven man as Nura. Review whether Shot C can be removed from required coverage; Adebisi's briefing and Shots D/E already carry the scene. Nura is introduced at Dabira. |
 
 ### Existing Scene 11 shots with known notes
 
@@ -205,10 +197,10 @@ Recalculate runtime using actual dialogue, pauses, transitions and planned shot 
 
 Remove the exact duplicated patrol-report line in Scene 8 and repeated evidence-preservation instruction in Scene 10. Check the complete screenplay for other duplicate lines.
 
-### E3. Clarify the Scene 11 “update”
+### E3. Clarify the Scene 11 monitoring request and vehicle reception
 **Status: CONFIRMED NEED FOR CLARITY**
 
-Scene 10 already establishes that Kordai Base wants the team to return and monitor further traffic on the convoy's assigned channel. Scene 11 should refer clearly to that monitoring request, not suggest an unexplained new update.
+Scene 10 establishes that Kordai Base wants the team to return and monitor further traffic on the convoy's assigned channel. Scene 11 must make clear that the 18:22 transmission is received live in Vehicle 01 while the team is returning. Vehicle 02 must receive it through an established relay or its own monitoring of the channel; do not assume both vehicles hear the same radio without showing how. At Kordai, the team reviews the preserved recording and reception details.
 
 ## 7. Priority F — Project documentation
 
@@ -263,9 +255,9 @@ Use the existing 11_AI_Prompts folder. Store final approved prompts and essentia
 ## 9. Final Episode One lock checklist
 
 - [ ] Overnight delay has a coherent explanation and investigative purpose.
-- [ ] The 18:22 transmission contains no unexplained reference to an outgoing message.
+- [ ] The 18:22 "We received your message" line is treated as a deliberate unresolved clue with a planned later payoff.
 - [ ] Screenplay and storyboard agree on where the 18:22 transmission is first received.
-- [ ] Patrol leader's identity and physical location are consistent.
+- [ ] Nura Adamu is introduced at Dabira; Scene 8 Shot C does not misidentify him or imply he is at Kordai.
 - [ ] Scene 1 communications-log clue receives meaningful follow-up.
 - [ ] Episode One reveals the anomaly but does not prematurely resolve the conspiracy.
 - [ ] Convoy is consistently described as civilian-led humanitarian relief with SDF escort.
@@ -274,7 +266,7 @@ Use the existing 11_AI_Prompts folder. Store final approved prompts and essentia
 - [ ] Ibrahim's limited authority creates a meaningful command constraint.
 - [ ] Cultural identity and Aderian geography are described consistently.
 - [ ] Character and group reference authority is explicit.
-- [ ] Vehicle order, seating and location continuity are checked.
+- [ ] Vehicle order and seating match approved shots: Vehicle 01, Chukwudi/Ibrahim/Musa; Vehicle 02, Tamuno/Tunde/Zainab.
 - [ ] Operations-room and location continuity are checked.
 - [ ] Generated text/diagrams do not undermine visual rules.
 - [ ] Duplicate dialogue is removed.
@@ -287,11 +279,11 @@ Use the existing 11_AI_Prompts folder. Store final approved prompts and essentia
 
 Do not decide these by assumption:
 1. The exact fictional SDF communications procedure governing the emergency transmission and overnight escalation.
-2. Whether any outgoing message was sent to the convoy before 18:22. Preferred current decision: no; remove “We received your message.”
+2. The source of the message referred to by the 18:22 caller. No outgoing message from Kordai or the Sentinels is currently established; retain the caller's line as an unresolved hook, not as proof that such a message was sent.
 3. The precise relationship between the Scene 1 log discrepancy and later communications evidence.
 4. The exact mechanism of route-approval manipulation and which episode proves responsibility.
 5. Whether the 15–20-minute runtime target remains firm.
 6. Whether any full-resolution image mismatch justifies targeted correction.
 7. Whether the all-eleven-survive outcome remains unchanged after wider Season One consequences are developed. Current working direction remains that all eleven are found alive.
 
-**End of working plan.** This document records proposed corrections. It does not itself change the screenplay, storyboard or approved image assets.
+**End of revised working plan V1.1.** This document records the agreed correction direction. Screenplay, tracker and scene README updates must be completed and checked before Episode One is locked.
