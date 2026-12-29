@@ -96,7 +96,7 @@ The Aderia World and Geography Bible is the authority for place names and geogra
 
 ## 5. Missing convoy master case file
 
-The Missing Convoy Master Case File V1.3 is the controlling reference for Episode One case facts.
+The Missing Convoy Master Case File V1.4 is the controlling reference for Episode One case facts.
 
 | Case element | Current position | Status |
 |---|---|---|
@@ -324,7 +324,7 @@ Complete before an episode is approved for production.
 | D-06 | Exact SDF rank and office held by Bashir Lawal | Must match the institutional bible | Before his first on-screen appearance | OPEN |
 | D-07 | Exact calendar date and Aderian calendar notation | Only needed if a calendar date appears on screen | Before production lock if shown | DEFERRED |
 
-**Resolved Episode One decisions:** Convoy designation, destination, four-vehicle/eleven-person manifest, Dabira Junction, two-day clock chronology and four separate radio events are recorded in the Missing Convoy Master Case File V1.3. Do not reopen these without a documented continuity change.
+**Resolved Episode One decisions:** Convoy designation, destination, four-vehicle/eleven-person manifest, Dabira Junction, two-day clock chronology and four separate radio events are recorded in the Missing Convoy Master Case File V1.4. Do not reopen these without a documented continuity change.
 
 ## 15. Maintenance procedure
 
