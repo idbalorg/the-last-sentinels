@@ -46,7 +46,7 @@ When a conflict appears, identify the documents and details involved. Propose a 
 
 ## 3. Master season timeline
 
-Episode One uses the locked working chronology in the Missing Convoy Master Case File V1.3. The calendar date is not displayed because Aderia's calendar system has not been established. Day One and Day Two with 24-hour clock times are the production reference.
+Episode One uses the locked working chronology in the Missing Convoy Master Case File V1.4. The calendar date is not displayed because Aderia's calendar system has not been established. Day One and Day Two with 24-hour clock times are the production reference.
 
 | Day / time | Event | Status |
 |---|---|---|
