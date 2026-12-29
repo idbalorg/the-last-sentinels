@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.6
+### Complete Screenplay Draft – Version 1.7
 
-**Status:** Revised working draft V1.6. Scenes 2–5 have been tightened to reduce repeated briefings while preserving the route-amendment mystery, communications-log anomaly, limited-authority conflict and approved story decisions. Runtime and full visual continuity review remain pending.
+**Status:** Revised working draft V1.7. Scenes 2–5 and 8–11 have been tightened to reduce repeated exposition while preserving the route-amendment mystery, communications clues, limited-authority conflict and approved story decisions. Runtime and full visual continuity review remain pending.
 
 ---
 
