@@ -140,13 +140,13 @@ The episode uses a two-day sequence. The calendar date is intentionally not disp
 ### Day One: convoy movement
 - **13:20:** Unity Relief Convoy V-D/17 departs Kordai Logistics Depot.
 - **15:35:** The convoy makes its last routine check-in from **Dabira Junction**, on the Veyara-Darsen corridor, approximately two hours by road from Kordai under normal conditions.
-- **18:42:** The convoy sends the incomplete emergency transmission questioning the amended route instruction. The recording includes an unidentified second voice saying the instruction has already been approved.
-- **18:46:** The transmission ends. No confirmed two-way contact is established after this point.
+- **18:42:** The regional station receives the convoy's incomplete route-verification transmission questioning the amended route instruction. The recording includes an unidentified second voice saying the instruction has already been approved.
+- **18:46:** The transmission ends. No confirmed two-way contact is established after this point. Kordai Base does not receive its copy until after the convoy misses its next scheduled check-in at 06:00 on Day Two. The reason for this forwarding delay is unresolved.
 - The convoy's next scheduled check-in is set for **06:00 on Day Two**, following its planned overnight movement and rest/holding arrangements.
 
 ### Day Two: SSOG response
 - **06:00:** Unity Relief Convoy V-D/17 misses its scheduled check-in.
-- **06:20:** Regional command alerts the SSOG at its facility near Nambara.
+- **06:20:** Regional command alerts the SSOG at its facility near Nambara. By this stage, Kordai Base has received the previous evening's transmission copy. The reason it was forwarded only after the missed check-in remains an open question.
 - **06:45:** The six Sentinels begin their briefing.
 - **07:30:** The team departs Nambara under written limited authority to travel to Kordai and coordinate with the forward base.
 - **13:30:** The team arrives at Kordai Forward Operations Base. The journey is treated as approximately six hours.
@@ -157,8 +157,8 @@ The episode uses a two-day sequence. The calendar date is intentionally not disp
 - **16:38:** Kordai Base receives a separate audio file from regional communications. The original recording timestamp is absent. The file is forwarded to the Sentinels at the junction at approximately **16:50**.
 - **16:50–17:05:** The team reviews the fragment containing the words “don't use the main road”. Its original recording time and source remain unknown.
 - **17:05:** The Sentinels leave Dabira Junction and return to Kordai.
-- **18:22:** A further transmission is received live on the convoy's assigned channel while the Sentinels are returning. It uses the convoy call sign and warns against trusting the movement record. The sender's identity and location are not authenticated.
-- **19:05:** The Sentinels return to Kordai Forward Operations Base and hear the preserved recording.
+- **18:22:** A further transmission is received live on the convoy's assigned channel while the Sentinels are returning. Vehicle 01 receives it; Vehicle 02 is monitoring and records it as well. The caller uses the convoy call sign, says, “We received your message,” and warns against trusting the movement record. The sender's identity and location are not authenticated. No outgoing message from Kordai or the Sentinels is established in Episode One.
+- **19:05:** The Sentinels return to Kordai Forward Operations Base and compare their vehicle recordings with the preserved base reception file.
 - **19:18:** A final brief incoming signal is received at the base. It contains no intelligible message and is logged as unclassified.
 
 ### Radio evidence rules
@@ -403,6 +403,6 @@ These items should be developed in the relevant episode outlines, not improvised
 
 ---
 
-**End of Season One Master Case File V1.3**
+**End of Season One Master Case File V1.4**
 
 **Canon note:** The Episode One manifest, location, relative chronology and radio receipt sequence are now the controlling working decisions. Names and details marked as unresolved above remain open until developed and approved.
