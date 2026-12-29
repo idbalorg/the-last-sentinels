@@ -94,12 +94,12 @@ These events must sound and look different. Never use one generic static effect 
 
 | Event | Story time | Identity and treatment |
 |---|---|---|
-| 1. Original emergency transmission | Day One, 18:42–18:46 | Replayed recording. Narrow-band, uneven signal, clipped phrases and a hard cut. This is the convoy questioning an amended route; a second unidentified voice says the instruction has already been approved. |
+| 1. Original route-verification transmission | Day One, 18:42–18:46 | Replayed recording. Narrow-band, uneven signal, clipped phrases and a hard cut. This is the convoy questioning an amended route; a second unidentified voice says the instruction has already been approved. |
 | 2. Separate warning fragment | Received at Kordai Base at 16:38 on Day Two; original timestamp and source unknown | A standalone audio file, not a live call. Cleaner than the distress recording but incomplete. The audible phrase is “Don't use the main road.” Show the file being played from a separate device or recording source. Do not imply its original recording time is known. |
 | 3. Live transmission | Day Two, 18:22 | A live reception on the convoy's assigned channel while the Sentinels are returning to Kordai. It says, “Do not trust the movement record.” The call sign or channel does not authenticate the sender. Use a live radio indicator and immediate reactions. |
 | 4. Final brief signal | Day Two, 19:18 | A short, unidentified signal at Kordai Base. No intelligible words. Keep it brief and unresolved. Do not make it sound like a full distress message. |
 
-**Editing rule:** Use distinct sound design, on-screen labels and transitions for each event. Add labels in post-production, not inside AI-generated screens. Keep the original emergency transmission, undated warning file, live transmission and final signal in separate audio assets.
+**Editing rule:** Use distinct sound design, on-screen labels and transitions for each event. Add labels in post-production, not inside AI-generated screens. Keep the original route-verification transmission, undated warning file, live transmission and final signal in separate audio assets.
 
 ## 4. Location and vehicle reference package
 
@@ -213,7 +213,7 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 - Ibrahim remains composed. Chukwudi watches the Duty Officer. Zainab listens closely.
 
 **Shot 2.3 — The missing convoy**
-- Close-up of the Duty Officer relaying the missed check-in and the earlier emergency transmission.
+- Close-up of the Duty Officer relaying the missed check-in and the earlier route-verification transmission.
 - Keep the room quiet beneath the dialogue.
 
 **Shot 2.4 — First question**
@@ -231,7 +231,7 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 
 **Shot 3.1 — Playback**
 - Tight insert of a recording device or communications console.
-- Play the original emergency transmission with its own narrow-band sound treatment.
+- Play the original route-verification transmission with its own narrow-band sound treatment.
 
 **Shot 3.2 — The second voice**
 - Keep the camera on the listeners as the second unidentified voice says the instruction has already been approved.
@@ -426,7 +426,7 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 **Performance notes**
 - Do not imply that the convoy definitely stopped at Dabira Junction.
 - The vendor cannot confirm what they did not see.
-- The warning file is separate from the original emergency transmission.
+- The warning file is separate from the original route-verification transmission.
 
 **Transition:** Cut to the playback device, not to a live radio call.
 
@@ -437,7 +437,7 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 
 **Shot 10.1 — File playback**
 - Tight shot of the device playing the forwarded audio file.
-- Sound treatment is distinct from the original emergency transmission.
+- Sound treatment is distinct from the original route-verification transmission.
 - The phrase “Don't use the main road” is heard.
 
 **Shot 10.2 — Listening reactions**
@@ -493,7 +493,7 @@ The shot setups below are coverage choices. Combine compatible setups into one g
 
 **Shot 11.7 — Final brief signal at 19:18**
 - At Kordai Base, a short unidentified signal is received.
-- No intelligible words. It should not sound like the earlier emergency transmission.
+- No intelligible words. It should not sound like the earlier route-verification transmission.
 - A brief reaction from the communications operator, then Ibrahim.
 - End before anyone can explain the signal.
 
@@ -582,7 +582,7 @@ Before approving each scene, confirm:
 - [ ] Character seating in vehicles remains consistent.
 - [ ] Day One and Day Two chronology is correct.
 - [ ] The last routine check-in remains 15:35 on Day One at Dabira Junction.
-- [ ] The original emergency transmission remains 18:42–18:46 on Day One.
+- [ ] The original route-verification transmission remains 18:42–18:46 on Day One.
 - [ ] The warning fragment remains a separate undated file received at 16:38 on Day Two.
 - [ ] The live transmission remains 18:22 on Day Two.
 - [ ] The final brief signal remains 19:18 on Day Two.
