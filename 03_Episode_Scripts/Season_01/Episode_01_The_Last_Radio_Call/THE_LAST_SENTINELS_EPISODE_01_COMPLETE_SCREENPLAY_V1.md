@@ -626,61 +626,43 @@ They shake hands.
 
 **ADEBISI:** Nothing confirmed. We have contacted the regional control station and the last known receiving point. No one has established contact.
 
-**IBRAHIM:** Has anyone been sent to check the last confirmed position?
+**IBRAHIM:** Has anyone checked the last confirmed position?
 
-**ADEBISI:** A local patrol is already at the last confirmed position. They have completed an initial check and will brief your team there.
-
-**IBRAHIM:** Let's get the details.
+**ADEBISI:** A local patrol is there. They've completed an initial check and will brief you at the junction.
 
 ### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EARLY AFTERNOON
 
 Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen corridor is displayed.
 
-**ADEBISI:** This is the route shown on the original movement plan. The convoy departed Kordai and was expected to continue towards Meruba. The amended sheet points to a different route, but the supporting approval is missing.
+**ADEBISI:** This is the original movement plan to Meruba. The amended sheet points to a different route, but its supporting approval is missing.
 
-He points to another marker.
+He points to Dabira Junction.
 
-**ADEBISI:** This is Dabira Junction, the last confirmed position in the movement record.
+**ADEBISI:** The regional station confirmed this as the convoy's last routine check-in.
 
-**ZAINAB:** Who confirmed this position?
+**ZAINAB:** And the route-verification transmission?
 
-**ADEBISI:** The regional control station. It came from the convoy's last routine check-in.
-
-**ZAINAB:** And the transmission from last night?
-
-**ADEBISI:** The regional station received it at 18:42. Kordai received its copy only after the convoy missed the next check-in.
+**ADEBISI:** Received by the regional station at 18:42. Kordai got its copy only after the missed check-in.
 
 **ZAINAB:** Someone had this all night?
 
-**ADEBISI:** The regional station had the original. I can only tell you when the copy reached this base. I can't yet explain why it was forwarded then.
+**ADEBISI:** The regional station had the original. I don't yet know why the copy reached us so late.
 
-**TAMUNO:** Do you still have the original recording?
+**TAMUNO:** Is the file here the original?
 
-**ADEBISI:** The communications section has the file we received.
+**ADEBISI:** I'll have communications verify that.
 
-**TAMUNO:** I need to know whether it's the original or an exported copy.
+**CHUKWUDI:** Has the patrol sent a report?
 
-**ADEBISI:** I'll have someone check.
+**ADEBISI:** Only a brief radio update. They'll give you the details at Dabira.
 
-**CHUKWUDI:** Have they sent a written report?
+**TUNDE:** Do we have the names of everyone in the convoy?
 
-**ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
+**ADEBISI:** We have the passenger and driver list. I'll send it to you.
 
-**MUSA:** Did they report anything unusual along the road?
+**IBRAHIM:** I also need the complete movement record and all available communication files.
 
-**ADEBISI:** Not in their last update.
-
-**TUNDE:** Any information about the people travelling in the convoy?
-
-**ADEBISI:** We have the passenger and driver list. I can arrange for it to be brought here.
-
-**TUNDE:** Please do. We need to know how many people we're looking for.
-
-**IBRAHIM:** Captain, I need three things. The complete convoy movement record, the original communication files and the patrol's latest position.
-
-**ADEBISI:** I'll arrange it.
-
-**ADEBISI:** I should warn you. There's been some pressure to resolve this quickly. The convoy was carrying relief supplies, and people are already asking questions.
+**ADEBISI:** I'll arrange it. There's pressure to resolve this quickly. People are already asking about the relief supplies.
 
 **IBRAHIM:** Our priority is to locate the convoy and establish the condition of everyone involved.
 
@@ -753,23 +735,15 @@ Tunde approaches a middle-aged MAN arranging bottled water at a roadside stall.
 
 **MAN:** Good afternoon.
 
-**TUNDE:** We're trying to establish whether a relief convoy passed through here recently. Four vehicles.
+**TUNDE:** Did you see a relief convoy pass here yesterday? Four vehicles.
 
-The man thinks.
+**MAN:** I saw some trucks, but I can't say if they were yours.
 
-**MAN:** I saw some trucks yesterday. I cannot say if they were part of your convoy.
-
-**TUNDE:** Do you remember how many there were or which direction they went?
-
-**MAN:** I was serving customers. I saw them pass, but I did not count them or follow where they went.
-
-Zainab joins them.
-
-**ZAINAB:** Did you notice whether they stayed on the highway or turned onto this road?
+**ZAINAB:** Did they stay on the highway or turn onto this road?
 
 **MAN:** I can't be sure. Both roads get traffic.
 
-**ZAINAB:** That's fine. Thank you for your time.
+**ZAINAB:** Thank you.
 
 She returns to Ibrahim.
 
@@ -777,23 +751,19 @@ She returns to Ibrahim.
 
 Tamuno checks the communications equipment.
 
-**TAMUNO:** The last transmission we received doesn't give us a precise location. The signal could have travelled from somewhere beyond this junction.
-
-**CHUKWUDI:** So this is only the last position confirmed by the control station.
-
-**TAMUNO:** Exactly. It doesn't mean the convoy stopped here.
+**TAMUNO:** The transmission gives no precise location. Dabira is only the last position confirmed by the control station. It doesn't prove the convoy stopped here.
 
 Musa studies the road.
 
-**MUSA:** There's nothing here that establishes where they went. That secondary road may be worth checking.
+**MUSA:** That secondary road is worth checking.
 
-Ibrahim looks towards the narrow road, then back at the patrol's position marker.
+Ibrahim studies it.
 
-**IBRAHIM:** Not under this approval. We're authorised to assess the assigned corridor, not pursue an unverified route. We record it and report before taking any further action.
+**IBRAHIM:** Not under this approval. Record it as an unverified lead. We report before taking further action.
 
-**CHUKWUDI:** We may lose the lead if we wait.
+**CHUKWUDI:** We could lose the lead.
 
-**IBRAHIM:** I know. But I won't turn a possibility into authority. Record the road as an unverified lead.
+**IBRAHIM:** I know. But we won't turn a possibility into authority.
 
 Chukwudi makes a note.
 
@@ -819,9 +789,9 @@ Tamuno removes one side of his headphones.
 
 **IBRAHIM:** What is it?
 
-**TAMUNO:** We may have another transmission.
+**TAMUNO:** There's another recording.
 
-The team gathers around him. The recording continues, but the voice is swallowed by static.
+The team gathers around him. The voice is swallowed by static.
 
 **CUT TO BLACK.**
 
@@ -848,57 +818,29 @@ The six Sentinels gather around Tamuno's communications tablet. The new recordin
 
 The signal breaks.
 
-**TAMUNO:** That's the clearest section.
+**TAMUNO:** That's all we can make out.
 
-**IBRAHIM:** Play it again.
+**IBRAHIM:** Can you recover more?
 
-Tamuno plays it through the tablet's speaker.
+**TAMUNO:** Not from this copy. The audio is badly degraded, and the file has no reliable original timestamp. It may have been exported from another system.
 
-**UNKNOWN VOICE (V.O.):** ...don't use the main road...
-
-A burst of interference follows.
-
-**CHUKWUDI:** Could that be someone from the convoy?
-
-**TAMUNO:** It could be. The recording isn't clear enough to identify the speaker.
-
-**ZAINAB:** The message sounds like a warning.
-
-**MUSA:** A warning about what?
-
-Nobody answers.
-
-**IBRAHIM:** Can you recover the rest?
-
-**TAMUNO:** I'm working on it. But the recording is badly degraded.
-
-**IBRAHIM:** What about the timestamp?
-
-Tamuno checks the file information.
-
-**TAMUNO:** That's another problem. The file we received doesn't have a reliable original timestamp. It may have been exported from another system.
-
-**CHUKWUDI:** So we don't know exactly when it was recorded.
+**CHUKWUDI:** So we don't know when it was recorded.
 
 **TAMUNO:** Correct.
 
-**ZAINAB:** If the convoy received instructions to leave the main road, and someone later warned them not to use it, we need to establish whether those messages are connected.
+**ZAINAB:** We need to establish whether this warning is connected to the amended route.
 
-**MUSA:** Or whether we're dealing with two different events.
+**MUSA:** Or whether they're separate events.
 
-Ibrahim nods.
-
-**IBRAHIM:** Both possibilities stay open. We preserve the recording as received and ask the base for the transfer details.
-
-**IBRAHIM:** Preserve that recording. I want the original file and its transfer history.
+**IBRAHIM:** Keep both possibilities open. Preserve the file as received and request its transfer history.
 
 **TAMUNO:** Understood.
 
-**TUNDE:** If someone was trying to warn them, they may have known the convoy was in trouble.
+**TUNDE:** Whoever recorded it may have known the convoy was in danger.
 
-**ZAINAB:** Or they may have known something about the route before the convoy got there.
+**ZAINAB:** Or may simply have known about the route.
 
-**IBRAHIM:** That's a question we need to answer. Not a conclusion.
+**IBRAHIM:** We don't know yet.
 
 A radio crackles.
 
@@ -979,9 +921,7 @@ Tamuno keeps his eyes on the road. Zainab leans forward slightly.
 
 **IBRAHIM:** No. We don't know who is on the other end. Keep recording and maintain the route to Kordai.
 
-**MUSA:** If they're genuine, they know someone is listening.
 
-**IBRAHIM:** And if they're not, we don't give them anything else.
 
 Ibrahim keys the inter-vehicle radio again.
 
@@ -1015,21 +955,13 @@ Captain Adebisi stands beside the communications console.
 
 **TAMUNO:** The channel identifies the frequency they used. It does not authenticate the sender or prove where they were transmitting from.
 
-**MUSA:** So we have a voice using the convoy's call sign, warning us about a movement record, and claiming to have received a message we did not send.
-
-**IBRAHIM:** That's what we have. Keep it exactly there. No assumptions.
-
 Ibrahim turns to Adebisi.
 
 **IBRAHIM:** Preserve the original files, the reception logs and the transfer history. I want a record of what each station received and when.
 
 **ADEBISI:** Understood.
 
-**IBRAHIM:** We came here to find a missing convoy. Now someone is warning us not to trust the movement record. We still don't know who sent that warning or whether it is genuine.
-
-He looks around the room.
-
-**IBRAHIM:** We will establish what happened. Carefully.
+**IBRAHIM:** We still don't know who sent that warning. We will establish what happened, carefully.
 
 ### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – 19:18
 
