@@ -162,14 +162,14 @@ The episode uses a two-day sequence. The calendar date is intentionally not disp
 - **19:18:** A final brief incoming signal is received at the base. It contains no intelligible message and is logged as unclassified.
 
 ### Radio evidence rules
-1. The **18:42 Day One distress transmission** is the first recording. It questions the amended route and contains the unidentified second voice.
+1. The **18:42 Day One incomplete route-verification transmission** is the first recording. It questions the amended route and contains the unidentified second voice.
 2. The **16:38 Day Two file receipt** is a separate, undated warning fragment. The receipt time is known; its original recording time and source are not.
 3. The **18:22 Day Two live reception** is a separate transmission on the convoy's assigned channel. A call sign or channel match does not authenticate the sender.
 4. The **19:18 Day Two signal** is a separate brief event. Do not assume it is a continuation of the 18:22 transmission.
 5. Preserve original files, receipt logs and transfer history. Never treat a forwarded file's receipt time as its recording time.
 
 ### Timeline rules
-- The last routine check-in and the later emergency transmission are separate events.
+- The last routine check-in and the later route-verification transmission are separate events.
 - The convoy's missed scheduled check-in occurs at 06:00 on Day Two.
 - Dabira Junction is the last confirmed position in the official movement record, not proof that the convoy stopped there or that the later emergency transmission originated there.
 - The undated warning fragment and the later live transmission are separate pieces of evidence.
@@ -296,7 +296,7 @@ The audience should discover the truth in stages. The writers should know the fu
 
 | Episode | Evidence or revelation | What the Sentinels can reasonably conclude |
 |---|---|---|
-| 1. The Last Radio Call | The distress transmission and official movement summary do not agree | The last known movements are uncertain |
+| 1. The Last Radio Call | The incomplete route-verification transmission and official movement summary do not agree | The last known movements are uncertain |
 | 2. No One Left Behind | Field evidence shows the convoy did not simply suffer an ordinary breakdown | The disappearance involved an interruption or diversion |
 | 3. Home Front | A record or contact confirms that the convoy's delivery was unusually important to local services | The missing cargo has real consequences |
 | 4. The Informant | Bala helps the team reach a source with knowledge of an unexpected movement change | Someone outside the convoy may have known about its route |
@@ -385,7 +385,7 @@ These are possibilities, not confirmed Season Two canon.
 | M-11 | Convoy manifest | Four vehicles, eleven people, as set out in Section 4 |
 | M-12 | Last confirmed position | Dabira Junction, Veyara-Darsen corridor, approximately two hours by road from Kordai |
 | M-13 | Timeline | Day One 13:20 departure through Day Two 19:18 final signal, as set out in Section 5A |
-| M-14 | Radio evidence | Four distinct events: Day One distress call; undated warning fragment received 16:38 Day Two; live channel transmission received 18:22; unclassified signal at 19:18 |
+| M-14 | Radio evidence | Four distinct events: Day One incomplete route-verification transmission; undated warning fragment received 16:38 Day Two; live channel transmission received 18:22; unclassified signal at 19:18 |
 | M-15 | Convoy fate | All eleven convoy personnel are ultimately located alive by the end of Episode Eight. Some require medical attention. No deaths among the eleven are confirmed in Season One. Two personnel remain unaccounted for until the final episode, preserving the investigation's stakes. |
 | M-16 | Cargo outcome | Part of the cargo is recovered; some supplies have already been diverted through an unauthorised distribution chain. |
 | M-17 | Records outcome | The sealed duplicate records case is recovered or reconstructed through corroborating copies by the finale. No single file proves the entire conspiracy. |
@@ -403,6 +403,6 @@ These items should be developed in the relevant episode outlines, not improvised
 
 ---
 
-**End of Season One Master Case File V1.4**
+**End of Season One Master Case File V1.5**
 
 **Canon note:** The Episode One manifest, location, relative chronology and radio receipt sequence are now the controlling working decisions. Names and details marked as unresolved above remain open until developed and approved.
