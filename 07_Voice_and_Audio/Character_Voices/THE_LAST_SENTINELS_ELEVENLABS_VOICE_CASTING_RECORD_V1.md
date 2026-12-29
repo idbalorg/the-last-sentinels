@@ -1,10 +1,10 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Active working record  
 **Last updated:** 29 December 2026
 
-This document is the single source of truth for ElevenLabs character voice casting. Only the four voice designs listed as approved below are currently retained. All earlier voice assignments, profile links, voice names and candidate selections for other characters are superseded and must not be reused.
+This document is the single source of truth for ElevenLabs character voice casting. Only the voice designs listed here are current. Earlier assignments for characters not yet recast are superseded and must not be reused.
 
 ## Approved character voices
 
@@ -36,13 +36,22 @@ This document is the single source of truth for ElevenLabs character voice casti
 
 > A Nigerian male voice in his early thirties, with authentic Nigerian English pronunciation and a natural Yoruba Nigerian influence. Medium pitch, warm resonance and a relaxed, expressive tone. Friendly, approachable and emotionally perceptive. Speaks naturally with a conversational Nigerian rhythm and clear articulation. Has an effortless sense of humour, occasional playful energy and a reassuring quality. Can shift convincingly from light-hearted banter to calm seriousness when discussing medical matters or emergencies. Avoid deep commanding authority, overly polished narration, exaggerated comedy, theatrical delivery or caricatured accents. The voice should feel genuine, human and distinctly Nigerian.
 
+## New voice designs in progress
+
+### Musa Gambo
+- **Role:** Senior Combat Specialist
+- **ElevenLabs voice ID:** `QzgNa8Mw4kA1WeoR8I87`
+- **Status:** Generated; awaiting listening review and user approval
+- **Voice design prompt:**
+
+> A mature Nigerian male voice in his early forties, with natural Nigerian English pronunciation and a subtle Central Nigerian influence. Medium-low pitch, full and steady resonance, with a slightly weathered but clear vocal texture. Calm, restrained and experienced. He speaks deliberately, with measured pacing and minimal wasted words. His voice should convey the quiet confidence of a veteran soldier who has seen difficult situations and rarely needs to raise his voice. Warm beneath a reserved exterior, with dry, understated humour when appropriate. Avoid sounding like a young man, an aggressive commander, a radio announcer or an exaggerated character. Keep the delivery natural, grounded and distinctly Nigerian.
+
 ## Voice designs still to be created
 
 No previous voice IDs, profile links or candidate choices are carried forward for these characters. Design and approve each voice afresh.
 
 | Character | Role | Status |
 |---|---|---|
-| Musa Gambo | Senior Combat Specialist | Awaiting voice design |
 | Tamuno Briggs | Communications and Technical Support | Awaiting voice design |
 | SDF Duty Officer | Supporting character | Awaiting voice design |
 | Captain Adebisi | Kordai base commander | Awaiting voice design |
@@ -50,9 +59,9 @@ No previous voice IDs, profile links or candidate choices are carried forward fo
 ## Casting control rules
 
 1. The four approved voice IDs and prompts above are retained exactly as supplied.
-2. Do not reuse any earlier voice IDs, profile links, voice names or candidate selections for Musa, Tamuno, the SDF Duty Officer or Captain Adebisi.
+2. Do not reuse any earlier voice IDs, profile links, voice names or candidate selections for characters whose voices are being recreated.
 3. Create and assess one remaining character voice at a time.
-4. Record each new voice only after the user confirms the selection. Include its exact ElevenLabs voice ID and final design prompt.
+4. Record each new voice only after the user provides its ID; mark it approved only after the user confirms the listening review.
 5. Keep Captain Adebisi and the SDF Duty Officer as separate characters with separate voices.
 6. Use natural Nigerian English. Keep regional influence subtle and consistent with each character's established background.
 7. For Text to Dialogue read-throughs, use the approved character-to-voice mapping. Keep screenplay dialogue clean; do not insert acting notes into spoken text unless the selected ElevenLabs model explicitly supports a separate direction field.
