@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 1.2  
+**Version:** 1.3  
 **Status:** Active working record  
 **Last updated:** 29 December 2026
 
@@ -44,13 +44,21 @@ This document is the single source of truth for ElevenLabs character voice casti
 
 > A mature Nigerian male voice in his early forties, with natural Nigerian English pronunciation and a subtle Central Nigerian influence. Medium-low pitch, full and steady resonance, with a slightly weathered but clear vocal texture. Calm, restrained and experienced. He speaks deliberately, with measured pacing and minimal wasted words. His voice should convey the quiet confidence of a veteran soldier who has seen difficult situations and rarely needs to raise his voice. Warm beneath a reserved exterior, with dry, understated humour when appropriate. Avoid sounding like a young man, an aggressive commander, a radio announcer or an exaggerated character. Keep the delivery natural, grounded and distinctly Nigerian.
 
+### Tamuno Briggs
+- **Role:** Communications and Technical Support
+- **ElevenLabs voice ID:** `0eRpiH2DPOV603UHAMpI`
+- **Status:** Generated; awaiting listening review and user approval
+- **Voice design prompt:**
+
+> A Nigerian male voice in his late twenties, with authentic Nigerian English pronunciation and a subtle Niger Delta influence. Medium to medium-high pitch, clear forward resonance and lively vocal energy. Quick-thinking, expressive and confident, with a natural conversational rhythm. He should sound technically intelligent, outspoken and passionate, sometimes speaking quickly when explaining something he finds important. His delivery should have youthful energy without sounding childish or unserious. Capable of dry humour and sharp responses, but able to become focused and precise during operational situations. Avoid deep commanding authority, overly warm or comedic delivery, exaggerated accents, theatrical acting or radio-presenter style. Keep the voice natural, distinctly Nigerian and believable as a young communications specialist in a military special operations team.
+
 ## Voice designs still to be created
 
 No previous voice IDs, profile links or candidate choices are carried forward for these characters. Design and approve each voice afresh.
 
 | Character | Role | Status |
 |---|---|---|
-| Tamuno Briggs | Communications and Technical Support | Awaiting voice design |
+| Tamuno Briggs | Communications and Technical Support | Generated; awaiting review |
 | SDF Duty Officer | Supporting character | Awaiting voice design |
 | Captain Adebisi | Kordai base commander | Awaiting voice design |
 
