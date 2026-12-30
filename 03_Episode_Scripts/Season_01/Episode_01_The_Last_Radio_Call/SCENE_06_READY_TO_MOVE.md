@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 6 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 6: Ready to Move
 **Location:** SSOG Operational Facility, Nambara  
@@ -19,9 +21,9 @@ Ibrahim enters.
 
 **MUSA:** Equipment is being checked. Nothing outstanding so far.
 
-**TUNDE:** Medical supplies are ready. I've added extra water, basic trauma supplies and enough to stabilise someone until we can get them proper care.
+**TUNDE:** Medical kit is ready, with extra water and trauma supplies.
 
-**IBRAHIM:** Good.
+Ibrahim nods.
 
 Tamuno holds up his communications unit.
 
@@ -35,21 +37,9 @@ A brief laugh.
 
 Zainab approaches Ibrahim with the map.
 
-**ZAINAB:** I've marked the last confirmed position and nearby settlements. I'll keep possible witness locations separate from verified sightings.
+**ZAINAB:** I've marked the last confirmed position and nearby settlements. Possible witness locations are separate from verified sightings.
 
-**IBRAHIM:** Good. Keep those locations separate from confirmed sightings. We don't know whether anyone has seen the convoy.
-
-**ZAINAB:** Understood.
-
-**CHUKWUDI:** I've reviewed the available movement information. The original route is clear enough, but the amended movement sheet does not clearly identify the approved destination or provide its supporting authorisation.
-
-**IBRAHIM:** Keep the original route as our reference. We'll update our assessment when we have verified information.
-
-**TAMUNO:** Communications are ready. I've saved the original distress recording and the recovered section separately.
-
-**IBRAHIM:** Good work. Keep a copy of both.
-
-**TUNDE:** We're ready.
+Ibrahim nods.
 
 **MUSA:** All accounted for.
 
