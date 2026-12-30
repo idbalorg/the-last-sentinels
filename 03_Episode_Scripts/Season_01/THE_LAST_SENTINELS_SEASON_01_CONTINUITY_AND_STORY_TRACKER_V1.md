@@ -548,3 +548,9 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - Output filename: `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`.
 - Chunk 02 is prepared and awaiting ElevenLabs generation. It is not yet uploaded or approved.
 
+### 17.18 Scene 5 Chunk 02 upload verification — 30 December 2026
+
+- `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` was found and fetched from the correct Chunk 02 folder on GitHub main.
+- File size: 638,442 bytes. The complete MP3 frame stream parsed: 1,487 MPEG-1 Layer III frames at 44.1 kHz, 128 kbps; duration approximately **38.84 seconds**.
+- Chunk 02 is uploaded and duration-verified. User listening review and approval are pending.
+- Do not assemble the complete Scene 5 read-through until the user confirms Chunk 02 approval.
