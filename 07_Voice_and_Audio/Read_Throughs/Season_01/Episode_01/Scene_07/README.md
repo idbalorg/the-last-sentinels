@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 7 — The Road to Kordai  
 **Location/time:** Nambara–Kordai highway, Veyara Region; Day Two, 07:30–13:30  
-**Status:** Read-through preparation in progress. Chunk 01 prepared; not yet generated or approved.
+**Status:** Chunk 01 generated, uploaded and technically verified; awaiting the user's listening approval.
 
 ## Scene purpose and continuity
 
@@ -19,7 +19,7 @@ Vehicle 01 leads; Vehicle 02 follows. Keep the radio exchange between vehicles c
 
 | Chunk | Coverage | Output filename | Status |
 |---|---|---|---|
-| 01 | Vehicle 01 communications check and road conversation, from Tamuno's “Lead vehicle, communications check” through Ibrahim's “Keep monitoring the route.” | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | Prepared; awaiting generation |
+| 01 | Vehicle 01 communications check and road conversation, from Tamuno's “Lead vehicle, communications check” through Ibrahim's “Keep monitoring the route.” | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | Uploaded; 28.369 sec; awaiting listening approval |
 | 02 | Vehicle 02 conversation, from Tunde's “Any progress with that recording?” through Zainab's “Maybe you should listen to him more often.” | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | Not yet prepared |
 | 03 | Roadside breakdown observation and Kordai arrival exchange, from Musa's “Vehicle ahead” through Ibrahim's “Good. Let's get there.” | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Not yet prepared |
 
