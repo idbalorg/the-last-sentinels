@@ -3,11 +3,11 @@
 **Scene:** Two Different Accounts  
 **Screenplay source:** Complete Screenplay Draft V1.13  
 **Output filename:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`  
-**Status:** Prepared for generation
+**Status:** Uploaded; awaiting listening approval
 
 ## Voice assignments
 
-- **UNKNOWN SECOND VOICE (V.O.):** Use the existing SDF Duty Officer voice, ID `SPDkB12CbsIe3MVvJVPU`. This is a separate fictional speaker, not the Duty Officer character. Keep the delivery controlled, official and matter-of-fact, with a slightly more clipped instruction-giving cadence. Do not imitate or suggest the character is the Duty Officer.
+- **UNKNOWN SECOND VOICE (V.O.):** User selected the existing VO voice instead of the SDF Duty Officer voice for this recording. This is a separate fictional speaker; the story identity remains unknown. The selected VO voice is a production choice only.
 - **TAMUNO BRIGGS:** `0eRpiH2DPOV603UHAMpI`
 - **ZAINAB BELLO:** `RKURfuL1ZTzCFuytQfFw`
 - **CHUKWUDI OKAFOR:** `dc7m1W7nUwsQVc0mUx8I`
@@ -42,6 +42,13 @@ We still don't know whether they followed the amendment.
 
 **IBRAHIM** [firm but calm; separating fact from assumption]:
 Keep that distinction clear. What else?
+
+## Upload and review
+
+- **Uploaded file:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`
+- **Reported duration:** 39 seconds
+- **Generation change:** Performance tags were removed from the submitted text. The user selected the existing VO voice instead of the SDF Duty Officer voice for the unknown second speaker.
+- **Status:** File is present on GitHub. Listening approval is pending.
 
 ## Generation notes
 
