@@ -3,7 +3,7 @@
 **Episode:** E01 — The Last Radio Call  
 **Scene time:** Day Two, 13:30–14:15  
 **Location:** Kordai Forward Operations Base  
-**Current screenplay authority:** Complete Screenplay V1.13  
+**Current screenplay authority:** Complete Screenplay V1.14  
 **Scene status:** All five existing images approved; Shot 8.3 staging and identity review completed.
 
 ## Scene purpose
@@ -36,7 +36,7 @@ Introduce Captain Adebisi and the Kordai forward base, establish what is known a
 ## Production notes
 
 - Captain Adebisi should appear professional and cooperative. Do not portray him as suspicious without evidence.
-- Keep the route map and movement-record evidence consistent with screenplay V1.13.
+- Keep the route map and movement-record evidence consistent with Complete Screenplay V1.14.
 - Do not imply that the patrol leader is at Kordai.
 - The passenger list, complete movement record, original communication files and patrol report remain outstanding records to obtain or verify.
 - Use approved stills with restrained editing moves. Do not regenerate approved images unless review confirms a material contradiction.
