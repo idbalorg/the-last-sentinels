@@ -539,3 +539,12 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - The user confirmed Chunk 01 was listened to and approved.
 - Chunk 01 is complete and approved. Chunk 02 preparation may proceed against Complete Screenplay V1.14.
 
+### 17.17 Scene 5 Chunk 02 preparation — 30 December 2026
+
+- Chunk 01 was uploaded, duration-verified and approved by the user before Chunk 02 preparation.
+- Chunk 02 README and tagged dialogue are prepared from Complete Screenplay V1.14, Scene 5.
+- Coverage begins with Ibrahim's “Good. Nobody goes beyond what is authorised.” and ends with “Prepare to move.” The final cut-to-black and scene-end directions are not spoken.
+- Four approved voice assignments are used: Ibrahim Danjuma, SDF Duty Officer, Chukwudi Okafor and Musa Gambo.
+- Output filename: `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`.
+- Chunk 02 is prepared and awaiting ElevenLabs generation. It is not yet uploaded or approved.
+
