@@ -16,3 +16,8 @@
 - Record actual duration after generation.
 - Record user approval and any continuity or performance notes.
 - These are timed read-throughs, not final voice tracks.
+
+
+## Version alignment audit — 30 December 2026
+
+The four V01 chunks and assembled MOV remain approved historical read-through assets. The original source screenplay version was not conclusively recorded in the log. The older individual Scene 1 draft V1.4 differs from Complete Screenplay V1.14 in some dialogue and detail. The audio has not been independently checked against V1.14, so do not label these takes as confirmed V1.14 reads. Preserve all existing files; any new read should use a new version number.
