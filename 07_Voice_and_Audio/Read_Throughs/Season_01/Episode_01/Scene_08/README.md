@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 8 — Forward Base  
 **Location/time:** SDF Kordai Forward Operations Base, Veyara Region; Day Two, 13:30–14:15  
-**Status:** Chunk 01 approved by the user; Chunk 02 prepared and awaiting generation.
+**Status:** Chunk 01 approved by the user; Chunk 02 generated, uploaded and technically verified, awaiting user listening approval.
 
 ## Scene purpose and continuity
 
@@ -25,7 +25,7 @@ Continuity requirements:
 | Chunk | Coverage | Output filename | Status |
 |---|---|---|---|
 | 01 | Arrival, introduction to Adebisi, initial patrol update and first movement-map briefing, through Adebisi's explanation that the regional station had the original recording overnight. | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | Approved by user |
-| 02 | Original-file check, outstanding records, passenger list, limited-assessment request and approval, ending with Ibrahim's “We'll keep to that scope.” | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | Prepared; awaiting generation |
+| 02 | Original-file check, outstanding records, passenger list, limited-assessment request and approval, ending with Ibrahim's “We'll keep to that scope.” | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | Technically verified; awaiting user listening approval |
 
 ## Voice assignments
 
@@ -57,3 +57,11 @@ Continuity requirements:
 ## Source
 
 Complete Screenplay V1.14, Scene 8. The complete screenplay remains the authority for dialogue and scene direction.
+
+## Chunk 02 technical verification
+
+- File size: 829,031 bytes.
+- Duration: 50.756 seconds (1,943 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).
+- All 829,031 bytes parsed into complete frames; no invalid gaps or trailing partial frame.
+- GitHub blob SHA: `bb5b8b2ba63987245f176055ddee5c4d5744865f`.
+- Technical file verification: passed. User listening approval: pending.
