@@ -2,13 +2,13 @@
 
 **Scene:** Ready to Move  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** One complete chunk prepared; generation and listening review pending.
+**Overall status:** Chunk 01 generated, uploaded and duration-verified; awaiting user listening approval.
 
 ## Planned read-through
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
-| 01 | `E01_S06_READTHROUGH_CHUNK_01_V01.mp3` | Pending | Prepared; awaiting generation |
+| 01 | `E01_S06_READTHROUGH_CHUNK_01_V01.mp3` | 49.084 sec | Uploaded and duration-verified; awaiting user listening approval |
 
 ## Coverage
 
@@ -41,3 +41,11 @@ The single chunk covers the full scene:
 ## Production notes
 
 Performance tags are delivery guidance, not spoken words. Preserve the screenplay dialogue exactly. Stage directions such as “A brief laugh” and “The team acknowledges him” must not be spoken.
+
+
+## Upload verification
+
+- File size: 802,282 bytes.
+- Duration: 49.084 seconds (1,879 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps).
+- GitHub blob SHA: `3710cf5c1321165662498adab2d378b43a803216`.
+- User listening approval: pending.
