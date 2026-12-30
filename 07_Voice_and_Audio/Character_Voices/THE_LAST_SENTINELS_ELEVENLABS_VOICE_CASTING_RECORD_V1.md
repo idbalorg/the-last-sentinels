@@ -100,7 +100,7 @@ These three roles require fresh voice designs. The prompts below are starting po
 
 | Character | Role | Status |
 |---|---|---|
-| Staff Sergeant Nura Adamu | Local patrol leader | Voice design prepared; ID pending |
+| Staff Sergeant Nura Adamu | Local patrol leader | Candidate generated; awaiting listening approval |
 | Roadside man | Civilian witness | Voice design prepared; ID pending |
 | Unknown voice – Dabira warning | Unidentified speaker | Voice design prepared; ID pending |
 
