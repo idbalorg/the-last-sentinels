@@ -509,3 +509,10 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - The user confirmed Scene 4 Chunk 01 was fully checked and approved. Dialogue, repetitions, speaker transitions and voice delivery passed review.
 - The uploaded MP3 remains `E01_S04_READTHROUGH_CHUNK_01_V01.mp3`, duration approximately 40.36 seconds.
 - Scene 4 Chunk 02 is prepared against Complete Screenplay V1.14. It contains the remaining seven dialogue turns and is ready for ElevenLabs generation as `E01_S04_READTHROUGH_CHUNK_02_V01.mp3`.
+
+
+### 17.13 Scene 4 Chunk 02 upload verification — 30 December 2026
+
+- `E01_S04_READTHROUGH_CHUNK_02_V01.mp3` was found in the correct Chunk 02 GitHub folder on the main branch.
+- File size: 753,381 bytes. MP3 frame-header duration: approximately 46.03 seconds (1,762 frames; full file parsed).
+- Chunk 02 is uploaded and duration-verified. Listening review and user approval remain pending; do not close Scene 4 until confirmed.
