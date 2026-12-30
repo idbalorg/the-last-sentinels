@@ -68,15 +68,41 @@ This document is the single source of truth for ElevenLabs character voice casti
 
 > A Nigerian male voice in his mid-forties, with authentic Nigerian English pronunciation and a natural South-Western Nigerian influence. Medium-low pitch, firm resonance and a slightly weightier tone. Experienced, confident and practical, with the calm authority of a military base commander. Speaks clearly and deliberately, but with a more conversational and locally grounded rhythm than a senior special operations commander. Professional and direct, capable of showing concern or urgency without raising his voice unnecessarily. Avoid deep theatrical bass, aggressive delivery, exaggerated Yoruba accent, robotic speech or news-presenter style. Keep the voice realistic, distinctly Nigerian and believable.
 
-## Voice designs still to be created
+## New voice designs for Episode One Scenes 9–10
 
-No previous voice IDs, profile links or candidate choices are carried forward for these characters. Design and approve each voice afresh.
+These three roles require fresh voice designs. The prompts below are starting points for ElevenLabs Voice Design. Generate clean, unprocessed voices first. Do not add radio/static effects in the voice design itself.
+
+### Staff Sergeant Nura Adamu
+- **Role:** Local patrol leader at Dabira Junction
+- **ElevenLabs voice ID:** Pending user generation
+- **Status:** Awaiting listening approval
+- **Voice design prompt:**
+
+> A Nigerian male voice in his late thirties, with natural Nigerian English pronunciation and a subtle North-Western Nigerian influence. Medium pitch, clear but slightly weathered resonance, steady and practical delivery. He is a local SDF patrol leader who knows the area and reports facts without exaggeration. Professional and respectful when briefing a senior officer, but grounded and conversational rather than formal or commanding. Use concise phrasing, natural Nigerian speech rhythm and measured pacing. Distinguish him from the older, more formal SDF Duty Officer: Nura should sound more field-based, slightly lighter and more direct. Avoid deep bass, theatrical authority, exaggerated Hausa accent, news-presenter delivery or caricature.
+
+### Roadside man
+- **Role:** Middle-aged civilian witness at Dabira Junction
+- **ElevenLabs voice ID:** Pending user generation
+- **Status:** Awaiting listening approval
+- **Voice design prompt:**
+
+> A middle-aged Nigerian man with natural Nigerian English pronunciation and a subtle North-Western Nigerian influence. Medium pitch, ordinary conversational resonance, slightly dry and unpolished vocal texture. He is a civilian who runs a small roadside stall. He is polite but cautious, speaking simply and without confidence about what he saw. His delivery should feel spontaneous and everyday, with a natural Nigerian rhythm and no dramatic tension. He is not a trained official and should not sound like a military character. Avoid comic acting, exaggerated accent, poverty stereotypes, theatrical uncertainty or overly polished narration.
+
+### Unknown voice – Dabira warning
+- **Role:** Unidentified speaker in the separate audio fragment received at Kordai Base
+- **ElevenLabs voice ID:** Pending user generation
+- **Status:** Awaiting listening approval
+- **Voice design prompt:**
+
+> An adult Nigerian male voice with natural Nigerian English pronunciation and no strongly identifiable regional accent. Mid-range pitch, lean and slightly dry resonance, with a faint roughness and restrained breath in the delivery. The voice should sound unfamiliar, guarded and difficult to place, speaking quietly but clearly, as if choosing words carefully under pressure. It must be recognisably different from every already approved voice in this production: do not imitate the deep authority of Ibrahim, the warmth of Tunde, the texture of Musa, the brightness of Chukwudi or Tamuno, or the established voices of the Duty Officer and Captain Adebisi. Avoid theatrical menace, whispering, exaggerated distortion, robotic delivery or a recognisable radio-announcer style. Generate the voice clean; apply the damaged-transmission treatment separately in post-production.
+
+**Continuity note:** The screenplay uses the label “UNKNOWN VOICE” for more than one transmission event. Do not assume the speaker in the Dabira warning is the same person as the second speaker in the 18:42 route-verification recording or the purported convoy caller in Scene 11. Keep those identities separate unless the story later establishes a connection.
 
 | Character | Role | Status |
 |---|---|---|
-| Tamuno Briggs | Communications and Technical Support | Approved |
-| SDF Duty Officer | Supporting character | Approved |
-| Captain Adebisi | Kordai base commander | Approved |
+| Staff Sergeant Nura Adamu | Local patrol leader | Voice design prepared; ID pending |
+| Roadside man | Civilian witness | Voice design prepared; ID pending |
+| Unknown voice – Dabira warning | Unidentified speaker | Voice design prepared; ID pending |
 
 ## Casting control rules
 
