@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 9 — The Last Known Point  
 **Location/time:** Dabira Junction, Veyara-Darsen corridor; Day Two, 16:20–16:50  
-**Status:** Chunk 01 generated, uploaded and technically verified; awaiting user listening approval. Staff Sergeant Nura Adamu's voice approved by the user on 30 December 2026.
+**Status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Staff Sergeant Nura Adamu's voice approved by the user on 30 December 2026.
 
 ## Scene purpose and continuity
 
@@ -25,7 +25,7 @@ Continuity controls:
 
 | Chunk | Coverage | Status |
 |---|---|---|
-| 01 | Arrival at Dabira through the patrol briefing and timing discussion, ending with Ibrahim's “That's what we report.” | Generated, uploaded, technically verified; awaiting user listening approval |
+| 01 | Arrival at Dabira through the patrol briefing and timing discussion, ending with Ibrahim's “That's what we report.” | Generated, uploaded, technically verified and user-approved (30 December 2026) |
 | 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Pending roadside man voice generation and approval |
 
 Chunk 02 depends on the roadside man's voice design, which is still awaiting generation and listening approval. Do not assign a voice ID until the user supplies it and approves the voice.
@@ -54,7 +54,7 @@ File: `E01_S09_READTHROUGH_CHUNK_01_V01.mp3`
 - Bitrate: 128 kbps
 - Git blob SHA: `047e9b03355c7d5d3b82906263a4f8ad63eb307f`
 - Technical verification: passed; complete frame stream parsed without skipped bytes or trailing partial frame.
-- User listening approval: pending.
+- User listening approval: approved by the user on 30 December 2026.
 
 ## Production rules
 
@@ -62,7 +62,7 @@ File: `E01_S09_READTHROUGH_CHUNK_01_V01.mp3`
 - Preserve screenplay dialogue exactly. Do not add, remove, paraphrase or repeat lines.
 - Generate clean dialogue first. Apply radio processing only to a duplicate in post-production.
 - Verify each uploaded MP3, its size, actual duration and technical properties.
-- Obtain the user's listening approval before preparing the next chunk.
+- Obtain the user's listening approval before preparing the next chunk. (Chunk 01 approval recorded 30 December 2026.)
 - If unexpected repetitions or extra words appear, compare the audio against the exact submitted text and diagnose the affected passage before considering regeneration. Do not regenerate a whole chunk by default.
 
 ## Source
