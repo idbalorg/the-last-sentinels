@@ -1,0 +1,50 @@
+# Episode 1, Scene 9 — Read-Through Log
+
+**Scene:** The Last Known Point  
+**Screenplay source:** Complete Screenplay V1.14  
+**Overall status:** In preparation. No Scene 9 audio has been generated or approved yet.
+
+## Chunk status
+
+| Chunk | Coverage | Output filename | Duration | Status |
+|---|---|---|---:|---|
+| 01 | Arrival, Nura's patrol briefing and timing discussion through “That's what we report.” | `E01_S09_READTHROUGH_CHUNK_01_V01.mp3` | — | Prepared; awaiting generation |
+| 02 | Civilian witness, evidence assessment, authority decision and warning-file playback | `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` | — | Awaiting roadside man voice generation and approval |
+
+## Voice continuity
+
+- Staff Sergeant Nura Adamu: `kZxC5lZrvw9RLywfoCVj` (user-approved)
+- Ibrahim Danjuma: `yP3RlBtqaQVte5ll6BD4`
+- Chukwudi Okafor: `dc7m1W7nUwsQVc0mUx8I`
+- Zainab Bello: `RKURfuL1ZTzCFuytQfFw`
+- Musa Gambo: `QzgNa8Mw4kA1WeoR8I87`
+- Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
+- Tamuno Briggs: `0eRpiH2DPOV603UHAMpI`
+- Captain Adebisi: `rM18b6qcrnwCUkOad7FU`
+- Unknown warning voice: reuse the existing approved radio VO.
+
+## Continuity controls
+
+- Vehicle 01 leads; Vehicle 02 follows. Preserve the Scene 7 seating plan.
+- Nura is the local patrol leader and briefs the team in person at Dabira.
+- The narrow secondary road at Dabira is not the amended diversion branch.
+- Dabira is the last confirmed position in the movement record, not a confirmed stopping or disappearance site.
+- The civilian witness is uncertain and cannot identify the trucks or their route.
+- The secondary road remains an unverified lead outside the current approval.
+- Kordai's 16:38 time is when the warning file was received, not when it was recorded.
+- The warning fragment is played once at the end of Scene 9. Scene 10 continues immediately from the static.
+
+## Workflow
+
+1. Prepare each chunk from the exact dialogue in Complete Screenplay V1.14.
+2. Use concise performance tags where useful; tags are not spoken.
+3. Generate a clean read-through without radio effects.
+4. Upload the MP3 to its matching Chunk folder.
+5. Verify the uploaded file, size, technical properties and actual duration.
+6. Obtain user listening approval before preparing the next chunk.
+7. Diagnose unexpected repeated or extra lines against the submitted dialogue before considering regeneration.
+8. Add radio processing later to a duplicate, preserving the clean master.
+
+## Source
+
+Complete Screenplay V1.14, Scene 9. The screenplay remains the authority for dialogue and scene direction.
