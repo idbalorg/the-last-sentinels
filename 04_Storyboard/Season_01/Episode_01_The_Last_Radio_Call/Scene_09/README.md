@@ -28,7 +28,7 @@ The planned Kordai-Meruba road journey is approximately 310 km. The amended dive
 - The Sentinels receive it at Dabira at approximately 16:50.
 - Its original recording time and source are unknown.
 - It is a separate audio file, not a live radio transmission.
-- The warning fragment is first played at the end of Scene 9 through Tamuno's tablet speaker, so the whole team hears it.
+- The warning fragment is first played at the end of Scene 9 through the speaker on Tamuno's handheld communications unit, so the whole team hears it.
 - Scene 10 continues immediately from the static, with no cut to black and no second playback.
 - Use Scene 10 transition assets 10.1 and 10.2 as the visual coverage for preparing and playing the file at the end of this scene. Keep their source files in the Scene 10 folder until the asset-organisation pass.
 - Do not conflate this file with the later live transmission received at 18:22 while the team is returning to Kordai.
