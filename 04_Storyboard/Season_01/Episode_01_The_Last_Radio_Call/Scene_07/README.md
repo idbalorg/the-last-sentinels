@@ -61,3 +61,13 @@ A newer Vehicle 01 interior candidate has been uploaded:
 - **Approved Shot 7B reference:** `E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`.
 - **Previous version:** `E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.PNG` is superseded for Shot 7B and retained as version history.
 - **Approval record:** The user confirmed that V03 was checked and approved. This records the user's approval; it does not imply a separate visual inspection by the assistant.
+
+## Shot 7C replacement upload — 30 December 2026
+
+A corrected Vehicle 02 interior has been uploaded and checked by the user:
+
+- **Approved Shot 7C reference:** `E01_S07_C_VEHICLE_02_INTERIOR_V03.PNG`
+- **Path:** `04_Storyboard/Season_01/Episode_01_The_Last_Radio_Call/Scene_07/E01_S07_C_VEHICLE_02_INTERIOR_V03.PNG`
+- **Status:** User checked and uploaded the replacement on 30 December 2026.
+- **Previous version:** `E01_S07_C_VEHICLE_02_CORRECT_SEATING_V02.PNG` is superseded for Shot 7C and retained as version history.
+- **Approval record:** This entry records the user's confirmation that the replacement was checked and uploaded. It does not claim independent visual inspection by the assistant.
