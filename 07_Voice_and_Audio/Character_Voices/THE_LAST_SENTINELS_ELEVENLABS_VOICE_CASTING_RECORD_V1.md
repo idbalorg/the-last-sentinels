@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 2.1  
+**Version:** 2.2  
 **Status:** Active working record  
 **Last updated:** 30 December 2026
 
@@ -90,8 +90,8 @@ These three roles require fresh voice designs. The prompts below are starting po
 
 ### Roadside man
 - **Role:** Middle-aged civilian witness at Dabira Junction
-- **ElevenLabs voice ID:** Pending user generation
-- **Status:** Awaiting listening approval
+- **ElevenLabs voice ID:** `yFdhLvTFDaKiPJV4dWU0`
+- **Status:** Approved by user after listening review
 - **Voice design prompt:**
 
 > A middle-aged Nigerian man with natural Nigerian English pronunciation and a subtle North-Western Nigerian influence. Medium pitch, ordinary conversational resonance, slightly dry and unpolished vocal texture. He is a civilian who runs a small roadside stall. He is polite but cautious, speaking simply and without confidence about what he saw. His delivery should feel spontaneous and everyday, with a natural Nigerian rhythm and no dramatic tension. He is not a trained official and should not sound like a military character. Avoid comic acting, exaggerated accent, poverty stereotypes, theatrical uncertainty or overly polished narration.
@@ -115,7 +115,7 @@ These three roles require fresh voice designs. The prompts below are starting po
 | Character / voice role | Role | Status |
 |---|---|---|
 | Staff Sergeant Nura Adamu | Local patrol leader | Approved by user after listening review |
-| Roadside man | Civilian witness | Voice design prepared; ID pending |
+| Roadside man | Civilian witness | Approved by user after listening review |
 | Unknown voice – Dabira warning | Unidentified speaker in separate warning audio | Reuse existing radio VO; no new voice design |
 | Unknown voice – 18:42 route-verification second speaker | Unidentified second speaker in route-verification transmission | Voice design prepared; ID pending |
 
