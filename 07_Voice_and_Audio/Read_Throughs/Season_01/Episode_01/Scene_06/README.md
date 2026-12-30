@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 6 — Ready to Move  
 **Location/time:** SSOG Operational Facility, Nambara; Day Two, 07:25–07:30  
-**Status:** Preparation complete; one audio chunk ready for generation.
+**Status:** Chunk 01 generated, uploaded and duration-verified; awaiting user listening approval.
 
 ## Scene purpose and continuity
 
@@ -24,7 +24,7 @@ The final exchange between Chukwudi and Ibrahim occurs beside Vehicle 01 before 
 
 | Chunk | Coverage | Output | Status |
 |---|---|---|---|
-| 01 | Entire Scene 6, from Ibrahim's “How are we looking?” through “I think we need to find out.” | `E01_S06_READTHROUGH_CHUNK_01_V01.mp3` | Prepared; awaiting generation |
+| 01 | Entire Scene 6, from Ibrahim's “How are we looking?” through “I think we need to find out.” | `E01_S06_READTHROUGH_CHUNK_01_V01.mp3` | Uploaded; 49.084 sec; awaiting listening approval |
 
 ## Voice assignments
 
@@ -52,3 +52,12 @@ The final exchange between Chukwudi and Ibrahim occurs beside Vehicle 01 before 
 ## Links
 
 - Complete screenplay V1.14: https://github.com/idbalorg/the-last-sentinels/blob/main/03_Episode_Scripts/Season_01/Episode_01_The_Last_Radio_Call/THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md
+
+
+## Upload verification
+
+- GitHub file exists at the documented path.
+- File size: 802,282 bytes.
+- Verified duration: 49.084 seconds (1,879 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps).
+- File SHA: `3710cf5c1321165662498adab2d378b43a803216`.
+- Listening approval remains pending.
