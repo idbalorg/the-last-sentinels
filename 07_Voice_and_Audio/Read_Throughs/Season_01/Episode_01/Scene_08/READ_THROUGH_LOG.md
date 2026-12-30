@@ -1,0 +1,44 @@
+# Episode 1, Scene 8 — Read-Through Log
+
+**Scene:** Forward Base  
+**Screenplay source:** Complete Screenplay V1.14  
+**Overall status:** Preparation in progress; no audio generated or approved yet.
+
+## Chunk status
+
+| Chunk | Coverage | Output filename | Duration | Status |
+|---|---|---|---:|---|
+| 01 | Arrival, Adebisi introduction, patrol update and first movement-map briefing | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | — | Prepared; awaiting generation |
+| 02 | Original-file check, outstanding records, passenger list and limited-assessment approval | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | — | Planned; prepare after Chunk 01 approval |
+
+## Voice continuity
+
+- Ibrahim Danjuma: `yP3RlBtqaQVte5ll6BD4`
+- Zainab Bello: `RKURfuL1ZTzCFuytQfFw`
+- Tamuno Briggs: `0eRpiH2DPOV603UHAMpI`
+- Chukwudi Okafor: `dc7m1W7nUwsQVc0mUx8I`
+- Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
+- Captain Adebisi: `rM18b6qcrnwCUkOad7FU`
+
+## Continuity controls
+
+- Captain Adebisi is present at Kordai and uses his already approved voice.
+- Staff Sergeant Nura Adamu remains at Dabira and has no dialogue in Scene 8.
+- Do not imply that Dabira is a confirmed disappearance site. It is the last routine check-in / last confirmed position in the movement record.
+- Keep the 18:42 original recording at the regional station distinct from the delayed copy received by Kordai after the missed check-in.
+- Separate authority for the limited Dabira assessment is granted during this scene.
+
+## Workflow
+
+1. Prepare each chunk from the exact dialogue in Complete Screenplay V1.14.
+2. Use concise performance tags where useful; tags are not spoken.
+3. Generate a clean read-through without radio effects.
+4. Upload the MP3 to its matching Chunk folder.
+5. Verify the uploaded file, size, technical properties and actual duration.
+6. User listens and approves before the next chunk is prepared.
+7. Diagnose unexpected repeated or extra lines against the submitted dialogue before considering regeneration.
+8. Add radio processing later to a duplicate, preserving the clean master.
+
+## Source
+
+Complete Screenplay V1.14, Scene 8. The screenplay remains the authority for dialogue and scene direction.
