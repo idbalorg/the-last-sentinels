@@ -10,7 +10,7 @@
 |---|---|---|---:|---|
 | 01 | Vehicle 01 radio check and road conversation | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | 28.369 sec | Approved by user, 30 Dec 2026 |
 | 02 | Vehicle 02 conversation | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | 20.114 sec | Approved by user, 30 Dec 2026 |
-| 03 | Roadside observation and Kordai arrival exchange | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | 17.789 sec | Uploaded; technically verified; awaiting listening approval |
+| 03 | Roadside observation and Kordai arrival exchange | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | 17.789 sec | Approved by user, 30 Dec 2026 |
 
 ## Voice continuity
 
@@ -55,4 +55,9 @@ Chunk 02 was listened to and approved by the user on 30 December 2026. All check
 
 ## Chunk 03 preparation
 
-Chunk 03 MP3 uploaded and technically verified: 301,567 bytes, 17.789 sec, 681 MPEG-1 Layer III frames, 44.1 kHz, 128 kbps. Awaiting user listening approval.
+Chunk 03 MP3 uploaded and technically verified: 301,567 bytes, 17.789 sec, 681 MPEG-1 Layer III frames, 44.1 kHz, 128 kbps. User reviewed and approved on 30 December 2026.
+
+
+## Scene 7 completion
+
+All three read-through chunks have been technically verified and approved by the user. Scene 7 read-through is complete as of 30 December 2026.
