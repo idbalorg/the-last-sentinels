@@ -7,7 +7,7 @@
 
 ## Scene purpose
 
-Scene 10 begins immediately after the warning fragment has played at the end of Scene 9. The whole team has heard it through Tamuno's tablet speaker. Chukwudi questions whether someone is directing the convoy away from its original route; Zainab offers the possibility that the warning is intended to mislead them. Ibrahim then asks Tamuno whether he can recover more.
+Scene 10 begins immediately after the warning fragment has played at the end of Scene 9. The whole team has heard it through the speaker on Tamuno's handheld communications unit. Chukwudi questions whether someone is directing the convoy away from its original route; Zainab offers the possibility that the warning is intended to mislead them. Ibrahim then asks Tamuno whether he can recover more.
 
 The voice remains unidentified. The recording's original time and source remain unknown. The warning raises questions but does not establish what happened to the Unity Relief Convoy.
 
@@ -17,7 +17,7 @@ The voice remains unidentified. The recording's original time and source remain 
 - Kordai Base received the file at 16:38.
 - The file's original recording time and source are unknown.
 - It is a recorded audio file, not a live radio transmission.
-- First playback occurs at the end of Scene 9 through the tablet speaker. Scene 10 is a continuous transition and must not replay the fragment.
+- First playback occurs at the end of Scene 9 through the handheld communications unit speaker. Scene 10 is a continuous transition and must not replay the fragment.
 - Do not confuse this file with the later live transmission received at 18:22 while the Sentinels are returning to Kordai.
 - Dabira Junction remains only the convoy's last confirmed position in the movement record. It is not confirmed as the disappearance site.
 - The team remains under limited field-assessment authority and must report before taking further action.
