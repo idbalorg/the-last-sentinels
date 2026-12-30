@@ -2,7 +2,7 @@
 
 **Scene:** The Commander's Decision  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Both chunks uploaded, duration-verified and approved. Complete assembled read-through uploaded and reviewed by the user; final approval pending.
+**Overall status:** Both chunks and the complete assembled Scene 5 read-through are uploaded and user-approved.
 
 ## Chunk status
 
@@ -67,4 +67,4 @@ The user has listened to and approved Chunk 02. Both Scene 5 chunks are now appr
 - File size: 3,285,978 bytes.
 - MOV movie-header duration: **84.684 seconds (1:24.684)**.
 - The user confirmed the assembled file was generated, reviewed and uploaded.
-- Status: uploaded and user-reviewed; explicit final approval remains pending.
+- Status: uploaded, duration-verified and explicitly approved by the user.
