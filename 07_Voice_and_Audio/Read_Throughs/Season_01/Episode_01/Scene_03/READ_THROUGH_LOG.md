@@ -2,14 +2,14 @@
 
 **Scene:** Two Different Accounts  
 **Screenplay source:** Complete Screenplay Draft V1.13  
-**Overall status:** Chunk 01 approved; Chunk 02 prepared
+**Overall status:** Scene 3 read-through complete; both chunks approved
 
 ## Chunk status
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
 | 01 | `E01_S03_READTHROUGH_CHUNK_01_V01.mp3` | 39 sec | Uploaded and approved; no repeated phrases reported |
-| 02 | `E01_S03_READTHROUGH_CHUNK_02_V01.mp3` | Pending | Prepared for generation |
+| 02 | `E01_S03_READTHROUGH_CHUNK_02_V01.mp3` | 42 sec | Uploaded and approved after listening |
 
 ## Voice continuity
 
