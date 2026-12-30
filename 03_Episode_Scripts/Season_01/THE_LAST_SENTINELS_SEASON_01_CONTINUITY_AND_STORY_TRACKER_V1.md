@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.8  
+**Version:** 1.9  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -449,3 +449,11 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - The 18:22 transmission remains one live event. The 18:42 Day One route-verification recording, separate undated warning fragment, 18:22 live transmission and 19:18 brief signal remain distinct.
 - No outgoing message from Kordai or the Sentinels is established. The caller's identity and location remain unauthenticated.
 - No new images or audio are required.
+
+
+### 17.5 Scene 1–2 script and read-through version audit — 30 December 2026
+
+- Individual Scene 1 and Scene 2 copies have been refreshed to reproduce the corresponding scenes in Complete Screenplay V1.14. The complete screenplay remains the dialogue authority.
+- Scene 1: the read-through log records four approved V01 chunks and an assembled 01:28 MOV. Several chunk READMEs had stale preparation-only statuses; those records have been reconciled. The original source screenplay version is not conclusively documented, and the audio has not been independently checked against V1.14. Preserve the takes as approved historical assets, not certified V1.14 reads.
+- Scene 2: the four approved V01 chunks and assembled MOV are documented as sourced from screenplay V1.9. Scene 2 has since been substantially rewritten in V1.14. Preserve the existing files as historical takes; they are not current-script read-throughs.
+- No existing audio or video files were replaced. New V1.14 reads, if required, must use new version numbers and exact current screenplay dialogue.
