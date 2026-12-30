@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 7 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 7: The Road to Kordai
 **Location:** Nambara to Kordai, Veyara Region  
@@ -13,9 +15,9 @@ Two SDF transport vehicles travel along a highway heading north from Nambara.
 
 The landscape gradually changes. The busy outskirts of the capital give way to open countryside, scattered settlements and wide stretches of savannah. Traders arrange goods at roadside shops. Farmers move along the roadside with their produce.
 
-### INT. LEAD SDF VEHICLE – MOVING – LATE MORNING
+### INT. VEHICLE 01 – MOVING – LATE MORNING
 
-Ibrahim sits in the front passenger seat. Chukwudi sits beside him, reviewing the route information. Musa and Tunde sit behind them.
+Chukwudi drives. Ibrahim sits in the front passenger seat. Musa is in the rear. Ibrahim reviews the route information.
 
 The radio crackles.
 
@@ -24,8 +26,6 @@ The radio crackles.
 **IBRAHIM:** Loud and clear.
 
 **TAMUNO (V.O.):** Good. I just wanted to confirm that the equipment is still behaving itself.
-
-**TUNDE:** It can behave now. I would prefer not to negotiate with it when we need help.
 
 Musa looks out through the window.
 
@@ -41,11 +41,13 @@ Musa looks out through the window.
 
 **IBRAHIM:** Keep monitoring the route.
 
-### INT. SECOND SDF VEHICLE – MOVING – LATE MORNING
+### INT. VEHICLE 02 – MOVING – LATE MORNING
 
-Zainab sits beside Tamuno.
+Tamuno drives. Tunde sits in the front passenger seat, while Zainab sits in the rear.
 
-**ZAINAB:** Have you been able to recover anything else from the transmission?
+Tunde checks his phone. A missed call from Aisha appears. He pauses, then puts the phone away as Tamuno speaks.
+
+**TUNDE:** Any progress with that recording?
 
 **TAMUNO:** Not yet. The interference is heavy around the second voice.
 
