@@ -32,3 +32,8 @@
 - **GitHub file:** [E01_S02_COMPLETE_READTHROUGH_V01.MOV](Final_Scene_Read/E01_S02_COMPLETE_READTHROUGH_V01.MOV)
 
 All four source chunks and the assembled Scene 2 read-through are now uploaded. The assembled file is present in the repository.
+
+
+## Version alignment audit — 30 December 2026
+
+The four V01 chunks and assembled MOV remain approved historical read-through assets. Their chunk READMEs identify Episode 1 screenplay V1.9 as the source. The current controlling Complete Screenplay is V1.14, and Scene 2 has since been substantially rewritten. These recordings are therefore not certified as reads of V1.14. Preserve the approved V01 files unchanged. Any current-script read-through must use new versioned takes and the exact Scene 2 dialogue from Complete Screenplay V1.14.
