@@ -3,7 +3,7 @@
 **Scene:** The Incoming Call  
 **Location:** SSOG Operations Room, Nambara  
 **Day/Time:** Day Two, 06:50  
-**Status:** PROMPT READY
+**Status:** AUDIO UPLOADED; AWAITING LISTENING REVIEW
 
 ## Audio file
 
@@ -41,7 +41,7 @@ Ibrahim assigns Tamuno to check the recording and Chukwudi to obtain the movemen
 - Keep both voices clean and natural because they are speaking inside the operations room.
 - The underlying voice is only detected here. Do not add or invent any words for it.
 - Keep Tamuno's discovery subtle. This is a tense clue, not a dramatic announcement.
-- Record duration and user review outcome after generation.
+- User reported generation and GitHub upload complete; duration: 15 seconds. Awaiting listening review before marking approved.
 
 ## Source
 
