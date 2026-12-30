@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.13
+### Complete Screenplay Draft – Version 1.14
 
-**Status:** Revised working draft V1.13. This pass incorporates the Scene 3 continuity and dialogue corrections: the communications-test log is referenced as an item already identified in Scene 1, the escort-vehicle question now covers all four convoy vehicles, repeated movement-record summary lines are removed, and the 18:42 transmission's second speaker is treated as a separate voice from the Dabira warning. Prepared for read-through review; not locked.
+**Status:** Revised working draft V1.14. This pass incorporates the Scene 3 continuity and dialogue corrections from V1.13, plus an explicit confirmation in Scene 11 that the two vehicle recordings are compared with the preserved base reception file at Kordai. Prepared for read-through review; not locked.
 
 ---
 
@@ -915,6 +915,8 @@ Captain Adebisi stands beside the communications console.
 
 **ADEBISI:** The original reception file is secured.
 
+Tamuno brings up the two vehicle recordings alongside the preserved base reception file. The team compares the three original captures before any enhancement or export.
+
 **ZAINAB:** Did the operator send any message to the convoy before the caller said they had received one?
 
 **ADEBISI:** Not from this base. We have no outgoing message recorded.
@@ -995,3 +997,8 @@ The camera moves towards the map. The convoy's last confirmed position remains h
 - Changed the warning playback device from a tablet speaker to Tamuno's communications unit to match the approved transition images. No image regeneration requested.
 - Removed Zainab's repeated question about whether the warning is connected to the amended route and Musa's reply. Their function is now carried by the earlier Chukwudi-Zainab exchange.
 - No changes made to approved audio or storyboard images. This is a read-through candidate, not a locked screenplay.
+
+
+### V1.14 — 30 December 2026
+- Scene 11 now explicitly confirms that the team compares Vehicle 01's recording, Vehicle 02's independent recording and the preserved base reception file at Kordai before any enhancement or export.
+- No dialogue, sender identity, transmission content or other radio-event timing changed. No image or audio regeneration required.
