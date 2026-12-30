@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 6 — Ready to Move  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Prepared; awaiting ElevenLabs generation  
+**Status:** Generated, uploaded and duration-verified; awaiting user listening approval  
 **Output filename:** `E01_S06_READTHROUGH_CHUNK_01_V01.mp3`
 
 ## Coverage
@@ -89,3 +89,12 @@ I think we need to find out.
 ## Source
 
 Complete Screenplay V1.14, Scene 6. The complete screenplay remains the sole authority for dialogue and scene direction.
+
+
+## Upload verification
+
+- Uploaded file verified in GitHub at the documented filename.
+- File size: 802,282 bytes.
+- Duration: 49.084 seconds (1,879 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps).
+- GitHub blob SHA: `3710cf5c1321165662498adab2d378b43a803216`.
+- User listening approval is pending.
