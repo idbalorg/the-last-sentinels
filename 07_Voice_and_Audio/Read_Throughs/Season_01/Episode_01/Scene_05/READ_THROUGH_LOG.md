@@ -2,14 +2,14 @@
 
 **Scene:** The Commander's Decision  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Voice casting resolved; read-through preparation in progress.
+**Overall status:** Chunk 01 uploaded and approved; Chunk 02 preparation is next.
 
 ## Chunk status
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
-| 01 | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | — | Planned; voice assigned, awaiting generation |
-| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | — | Planned; voice assigned, awaiting generation |
+| 01 | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | 0:45.79 | Uploaded, duration-verified and user-approved |
+| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | — | Planned; awaiting preparation |
 
 ## Planned split
 
@@ -28,11 +28,18 @@
 ## Workflow
 
 1. Regional Commander voice assignment recorded and approved.
-2. Prepare and verify Chunk 01 README and tagged dialogue.
-3. Generate, upload, verify and listen-review Chunk 01.
-4. Prepare Chunk 02 only after Chunk 01 is approved.
+2. Chunk 01 dialogue, voice assignments and README prepared and verified.
+3. Chunk 01 generated, uploaded, duration-verified and approved by the user.
+4. Prepare Chunk 02 against Complete Screenplay V1.14.
 5. Generate, upload, verify and listen-review Chunk 02.
 6. Assemble the approved chunks into the complete Scene 5 read-through and upload it to this parent folder.
 7. Update this log and the Season One Continuity Tracker after each confirmed milestone.
 
-Performance tags are production guidance, not spoken words. Preserve the exact screenplay dialogue. Do not mark any chunk approved until the user confirms listening review.
+## Chunk 01 file verification
+
+- GitHub path: `Chunk_01/E01_S05_READTHROUGH_CHUNK_01_V01.mp3`
+- File size: 749,619 bytes.
+- MP3 duration: 45.79 seconds (1,753 MPEG-1 Layer III frames).
+- User confirmed listening review and approval.
+
+Performance tags are production guidance, not spoken words. Preserve the exact screenplay dialogue. Do not mark any further chunk approved until the user confirms listening review.
