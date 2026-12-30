@@ -1,0 +1,56 @@
+# Episode 1, Scene 9 — The Last Known Point
+
+**Screenplay authority:** Complete Screenplay V1.14  
+**Scene:** 9 — The Last Known Point  
+**Location/time:** Dabira Junction, Veyara-Darsen corridor; Day Two, 16:20–16:50  
+**Status:** In preparation. Staff Sergeant Nura Adamu's voice approved by the user on 30 December 2026.
+
+## Scene purpose and continuity
+
+The Sentinels reach Dabira Junction, meet the local patrol, assess the last confirmed position and establish that the available evidence does not prove the convoy stopped there. A civilian witness is uncertain. The team identifies the narrow secondary road as a separate, unverified lead but does not act beyond its limited approval. At the end of the scene, Adebisi forwards a separate audio file and the team hears the warning fragment for the first time.
+
+Continuity controls:
+- Preserve the two-vehicle order and seating from Scene 7: Vehicle 01 leads; Chukwudi drives, Ibrahim is front passenger and Musa is rear. Vehicle 02 follows; Tamuno drives, Tunde is front passenger and Zainab is rear.
+- Nura Adamu leads the local patrol and briefs Ibrahim in person at Dabira. His approved voice ID is `kZxC5lZrvw9RLywfoCVj`.
+- Keep the narrow secondary road at Dabira distinct from the amended diversion branch, roughly one hour farther along the corridor.
+- Dabira is only the last position confirmed by the control station. Do not imply the convoy stopped or disappeared there.
+- The civilian witness must remain uncertain. Do not give him a confident identification of the convoy or its route.
+- The secondary road is recorded as a separate, unverified lead. Ibrahim does not authorise the team to investigate it.
+- The separate warning audio reached Kordai at 16:38. That is receipt time, not original recording time. Adebisi forwards it to the team at approximately 16:50.
+- The warning is first played through Tamuno's communications unit speaker at the end of Scene 9. Scene 10 continues immediately from the static; do not add a second playback.
+- Reuse the existing approved radio VO voice for the unidentified warning speaker. Do not create a new voice design.
+- Do not add narration, sound effects, scene headings or stage directions to clean dialogue read-throughs.
+
+## Read-through plan
+
+| Chunk | Coverage | Status |
+|---|---|---|
+| 01 | Arrival at Dabira through the patrol briefing and timing discussion, ending with Ibrahim's “That's what we report.” | Prepared for generation |
+| 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Pending roadside man voice generation and approval |
+
+Chunk 02 depends on the roadside man's voice design, which is still awaiting generation and listening approval. Do not assign a voice ID until the user supplies it and approves the voice.
+
+## Approved voice assignments
+
+- Chukwudi Okafor: `dc7m1W7nUwsQVc0mUx8I`
+- Ibrahim Danjuma: `yP3RlBtqaQVte5ll6BD4`
+- Zainab Bello: `RKURfuL1ZTzCFuytQfFw`
+- Musa Gambo: `QzgNa8Mw4kA1WeoR8I87`
+- Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
+- Tamuno Briggs: `0eRpiH2DPOV603UHAMpI`
+- Staff Sergeant Nura Adamu: `kZxC5lZrvw9RLywfoCVj` (approved by user)
+- Captain Adebisi: `rM18b6qcrnwCUkOad7FU`
+- Unknown warning voice: reuse existing approved radio VO; no new ID.
+
+## Production rules
+
+- Use concise inline ElevenLabs performance tags where they improve delivery. Tags are instructions, not spoken dialogue.
+- Preserve screenplay dialogue exactly. Do not add, remove, paraphrase or repeat lines.
+- Generate clean dialogue first. Apply radio processing only to a duplicate in post-production.
+- Verify each uploaded MP3, its size, actual duration and technical properties.
+- Obtain the user's listening approval before preparing the next chunk.
+- If unexpected repetitions or extra words appear, compare the audio against the exact submitted text and diagnose the affected passage before considering regeneration. Do not regenerate a whole chunk by default.
+
+## Source
+
+Complete Screenplay V1.14, Scene 9. The complete screenplay remains the authority for dialogue and scene direction.
