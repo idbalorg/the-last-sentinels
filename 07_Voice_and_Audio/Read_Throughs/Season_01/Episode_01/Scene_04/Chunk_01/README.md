@@ -3,7 +3,7 @@
 **Scene:** What We Know  
 **Screenplay source:** Complete Screenplay V1.14  
 **Output filename:** `E01_S04_READTHROUGH_CHUNK_01_V01.mp3`  
-**Status:** MP3 uploaded to GitHub; duration verified; awaiting listening review
+**Status:** Uploaded, listened to and approved by the user
 
 ## Voice assignments
 
@@ -52,4 +52,4 @@ Make sure we have it. Prepare for injuries, but don't assume casualties.
 - **Uploaded file verified:** `E01_S04_READTHROUGH_CHUNK_01_V01.mp3` is present in this folder on GitHub.
 - **File size:** 662,683 bytes.
 - **Duration:** approximately 40.36 seconds (MP3 frame count).
-- **Review status:** Awaiting listening approval. Upload and duration are verified, but the audio has not yet been listened to in this review. Do not prepare Chunk 02 until the user confirms the delivery and dialogue.
+- **Review status:** User confirmed all dialogue, repetitions, voice delivery and speaker transitions were checked and approved.
