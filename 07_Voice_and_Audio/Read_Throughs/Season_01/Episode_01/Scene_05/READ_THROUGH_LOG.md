@@ -57,7 +57,7 @@ Performance tags are production guidance, not spoken words. Preserve the exact s
 
 ## Approval confirmation
 
-The user has listened to and approved Chunk 02. Both Scene 5 chunks are now approved. Their verified durations total approximately 1 minute 24.63 seconds. The complete Scene 5 read-through assembly is the next production step; the assembled file has not yet been created or uploaded.
+The user has listened to and approved Chunk 02. Both Scene 5 chunks are now approved. Their verified durations total approximately 1 minute 24.63 seconds. The complete Scene 5 read-through has since been assembled and uploaded as `E01_S05_COMPLETE_READTHROUGH_V01.MOV`; its duration is verified at 1:24.684. The user has reviewed it, and explicit final approval remains pending.
 
 
 ## Complete assembled read-through
