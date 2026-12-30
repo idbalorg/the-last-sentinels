@@ -523,3 +523,11 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - The user confirmed Scene 4 Chunk 02 was checked and approved. Dialogue accuracy, repetition, speaker transitions and voice delivery passed review.
 - Chunk 02 remains `E01_S04_READTHROUGH_CHUNK_02_V01.mp3`, approximately 46.03 seconds.
 - Both Scene 4 read-through chunks are now uploaded and approved. Combined duration is approximately 1:26.39. Scene 4 read-through is complete.
+
+
+### 17.15 Scene 4 complete assembled read-through approval — 30 December 2026
+
+- Verified `E01_S04_COMPLETE_READTHROUGH_V01.MOV` in the Scene 4 parent folder on GitHub `main` (3,349,344 bytes).
+- User confirmed the assembled complete read-through was reviewed, uploaded and approved.
+- This assembled deliverable is a MOV file. Its duration has not been independently verified in this update.
+- Scene 4 is complete: Chunk 01, Chunk 02 and the assembled read-through are all uploaded and user-approved.
