@@ -20,7 +20,7 @@ The season must work as a complete story while leaving room for a larger conflic
 
 ## 2. Season premise
 
-A military convoy travelling through the remote corridor between Veyara and Darsen disappears after sending a brief distress transmission. The convoy was carrying personnel and sensitive supplies connected to a security operation in the north.
+The Unity Relief Convoy, a civilian-led humanitarian relief convoy with an SDF escort, disappears while travelling through the remote Veyara-Darsen corridor. It comprises four vehicles and eleven personnel and is carrying relief supplies. An incomplete route-verification transmission and a later missed check-in trigger the investigation.
 
 The Sentinel Special Operations Group is assigned to establish what happened, locate survivors and recover the missing cargo if possible. The assignment initially appears to be a dangerous but contained rescue and recovery mission.
 
@@ -540,3 +540,8 @@ These decisions should be made once, recorded and maintained across all eight sc
 **End of Season One Master Episode Outline V1.0**
 
 **Canon note:** This document follows the approved Story Bible, Character Bible and Aderia World and Geography Bible as working references. Where a detail remains undecided, it is marked as an open decision rather than treated as established canon.
+
+
+## Canon clarification — convoy identity (30 December 2026)
+
+The Unity Relief Convoy is civilian-led, carries humanitarian relief supplies and has an SDF escort. It is not a military convoy and is not described as carrying personnel or supplies for a security operation. The current working manifest is four vehicles and eleven personnel. This clarification supersedes any older description elsewhere in this outline that calls it a military convoy.
