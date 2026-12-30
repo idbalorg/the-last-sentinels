@@ -569,3 +569,14 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - File size: 3,285,978 bytes. The MOV movie-header duration was parsed and verified at **84.684 seconds (1:24.684)**.
 - The user confirmed the assembled file was generated, reviewed, uploaded and approved.
 - Status: uploaded, duration-verified and user-approved. Scene 5 read-through production is complete.
+
+
+### 17.21 Scene 6 read-through preparation — 30 December 2026
+
+- Scene 6, “Ready to Move,” is prepared against Complete Screenplay V1.14.
+- The scene is short enough for one complete ElevenLabs chunk, avoiding an unnecessary split.
+- Chunk 01 covers the equipment preparation room and the final exchange beside Vehicle 01.
+- Six approved character voice IDs are assigned: Ibrahim, Chukwudi, Zainab, Tunde, Musa and Tamuno.
+- Tagged dialogue and production checks are recorded in the Chunk 01 README.
+- Output filename: `E01_S06_READTHROUGH_CHUNK_01_V01.mp3`.
+- Status: prepared; generation, upload, duration verification and user listening approval are pending.
