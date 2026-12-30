@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 1.7  
+**Version:** 1.8  
 **Status:** Active working record  
-**Last updated:** 29 December 2026
+**Last updated:** 30 December 2026
 
 This document is the single source of truth for ElevenLabs character voice casting. Only the voice designs listed here are current. Earlier assignments for characters not yet recast are superseded and must not be reused.
 
