@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 7 — The Road to Kordai  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Generated and uploaded; technical verification passed. Awaiting user listening approval.  
+**Status:** Generated, uploaded, technically verified and approved by the user on 30 December 2026.  
 **Output filename:** `E01_S07_READTHROUGH_CHUNK_01_V01.mp3`
 
 ## Coverage
@@ -74,8 +74,13 @@ Keep monitoring the route.
 - Ibrahim remains focused on the assignment.
 - Do not speak action descriptions, vehicle seating notes, scene headings or CUT TO BLACK.
 - Export as MP3 using the exact filename above.
-- Uploaded file verified in GitHub: 470,840 bytes; 28.369 seconds; 1,086 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono.\n- GitHub blob SHA: `9b05a04c88e6b647a46aa23dce057c3ddf5fa259`.\n- User listening approval is still pending. Do not prepare Chunk 02 until approval.
+- Uploaded file verified in GitHub: 470,840 bytes; 28.369 seconds; 1,086 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono.\n- GitHub blob SHA: `9b05a04c88e6b647a46aa23dce057c3ddf5fa259`.\n- User listened and approved the chunk on 30 December 2026. Chunk 01 is closed; proceed to Chunk 02.
 
 ## Source
 
 Complete Screenplay V1.14, Scene 7, Vehicle 01 section. Dialogue reproduced verbatim.
+
+## User listening approval
+
+- User confirmed all listening checks passed and approved Chunk 01 on 30 December 2026.
+- No regeneration required.
