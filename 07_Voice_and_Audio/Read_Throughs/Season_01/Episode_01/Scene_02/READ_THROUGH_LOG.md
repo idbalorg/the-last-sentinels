@@ -11,6 +11,7 @@
 |---|---|---:|---|
 | 01 | `E01_S02_READTHROUGH_CHUNK_01_V01.mp3` | 35 sec | Approved by user |
 | 02 | `E01_S02_READTHROUGH_CHUNK_02_V01.mp3` | 16 sec | Approved by user |
+| 03 | `E01_S02_READTHROUGH_CHUNK_03_V01.mp3` | 22 sec | Approved by user |
 
 ## Continuity and audio notes
 
@@ -18,7 +19,8 @@
 - Keep in-room dialogue clean and natural.
 - The Convoy Radio Operator in Chunk 02 is the first radio-treated voice in this scene. The intended effect is a believable military radio transmission while keeping every word intelligible.
 - Apply final radio filtering, restrained distortion/compression and low-level static as a separate post-production layer in CapCut. Do not apply radio treatment to Ibrahim's in-room line.
+- Chunk 03 contains only in-room dialogue. User confirmed all five speakers sounded good.
 
 ## Next step
 
-Chunk 02 approved. The user confirmed the delivery sounded good and natural. Continue with Chunk 03.
+Chunk 03 approved at 22 seconds. Prepare Chunk 04 with speaker-specific inline performance tags and its GitHub folder documentation before asking the user to generate audio.
