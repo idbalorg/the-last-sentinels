@@ -580,3 +580,12 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - Tagged dialogue and production checks are recorded in the Chunk 01 README.
 - Output filename: `E01_S06_READTHROUGH_CHUNK_01_V01.mp3`.
 - Status: prepared; generation, upload, duration verification and user listening approval are pending.
+
+
+### 17.22 Scene 6 Chunk 01 upload verification — 30 December 2026
+
+- Uploaded `E01_S06_READTHROUGH_CHUNK_01_V01.mp3` to the Scene 6 Chunk 01 folder.
+- Verified GitHub file size: 802,282 bytes.
+- Parsed MP3 frame stream: 1,879 MPEG-1 Layer III frames, 44.1 kHz, 128 kbps; duration 49.084 seconds.
+- File SHA: `3710cf5c1321165662498adab2d378b43a803216`.
+- Status: uploaded and duration-verified; awaiting user's listening approval. Scene 6 is not yet closed.
