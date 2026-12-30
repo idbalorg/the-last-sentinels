@@ -9,7 +9,7 @@
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
 | 01 | Vehicle 01 radio check and road conversation | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | 28.369 sec | Approved by user, 30 Dec 2026 |
-| 02 | Vehicle 02 conversation | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | Pending | Prepared; awaiting generation |
+| 02 | Vehicle 02 conversation | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | 20.114 sec | Uploaded; technically verified; awaiting listening approval |
 | 03 | Roadside observation and Kordai arrival exchange | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Pending | Not yet prepared |
 
 ## Voice continuity
@@ -40,3 +40,11 @@ Chunk 01 was listened to and approved by the user on 30 December 2026. All check
 ## Chunk 02 preparation
 
 Chunk 02 dialogue and generation instructions are prepared in `Chunk_02/README.md`. Await the user's MP3 upload, then verify file integrity and duration before asking for listening approval.
+
+## Chunk 02 technical verification
+
+- GitHub file: `E01_S07_READTHROUGH_CHUNK_02_V01.mp3`.
+- File size: 338,765 bytes.
+- Duration: 20.114 seconds (770 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).
+- GitHub blob SHA: `8acd022ba7afa46fc778008d950174410020baf3`.
+- Technical file verification: passed. User listening approval: pending.
