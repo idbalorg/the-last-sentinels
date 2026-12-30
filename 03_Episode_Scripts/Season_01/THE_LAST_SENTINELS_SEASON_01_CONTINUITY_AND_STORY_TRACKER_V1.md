@@ -340,7 +340,10 @@ The current master screenplay is **Episode One Complete Screenplay V1.13**. The 
 - V1.11 establishes the planned Kordai-Meruba road distance as approximately 310 km and the amended branch as roughly one hour beyond Dabira. It treats the gap between the 15:35 check-in and 18:42 query as an unresolved clue; the internal case file records an ordered hold but Episode One does not reveal it.
 - V1.11 revises the Dabira exchange to ask where the convoy was during that interval. The warning is played through the speaker on Tamuno's handheld communications unit so the whole team hears it, and Scene 9 runs directly into Scene 10 without a repeated playback. (The earlier tablet reference is superseded.)
 - The Kordai report explicitly keeps the three communications sources separate: the 18:42 route-verification file, the undated warning file and the live 18:22 vehicle recordings.
-- V1.13 revises Scene 3: Zainab refers back to the communications-test log she showed Tamuno in Scene 1; the second speaker in the 18:42 transmission is a separate casting role from the Dabira warning; Ibrahim asks about contact with all four vehicles; and redundant movement-record summary dialogue is removed.\n- The 18:22 message, the unexplained forwarding delay and the final 19:18 signal remain unresolved.\n- Deferred continuity question C-12: Scene 3 says the movement-record destination field is blank, while Scene 8 shows Adebisi tracing the amended route and diversion branch. Decide before Episode One lock whether the map is based on a different/more complete copy or whether a clarification is needed. Do not change either scene during the current Scene 3 recording preparation.
+- V1.13 revises Scene 3: Zainab refers back to the communications-test log she showed Tamuno in Scene 1; the second speaker in the 18:42 transmission is a separate casting role from the Dabira warning; Ibrahim asks about contact with all four vehicles; and redundant movement-record summary dialogue is removed.
+- Scene 3's movement-record line was clarified after V1.13: the amended route is plotted, but the destination field is blank and the supporting approval is missing. This resolves C-12 without implying a second document.
+- Scene 11 V1.13 stages the 18:22 live reception in Vehicle 01, an inter-vehicle check with Vehicle 02, independent recording in Vehicle 02, and preservation of both vehicle captures for comparison with the regional station's file at Kordai. The individual Scene 11 draft and storyboard README have been aligned to this sequence.
+- The 18:22 message, the unexplained forwarding delay and the final 19:18 signal remain unresolved.
 
 ### Preliminary dialogue timing
 - V1.9 speaker-labelled dialogue baseline: approximately **2,634 words**. Recount V1.11 before relying on a runtime estimate.
@@ -401,15 +404,15 @@ Do not mark an item CONFIRMED or LOCKED simply because it appears in a draft. It
 - Scene 9 and Scene 10 READMEs now identify the handheld communications unit as the playback device.
 
 ### Open checks before Episode One lock
-1. Replace Scene 7 Shots B, C and D. Direct visual inspection confirmed all three contradict the established seating allocation. Preserve exterior Shots A, E and F.
-2. Review Scene 8 Shot 8.3's actual image to determine whether it depicts Nura at Kordai or can be used as generic/Adebisi-led report coverage. Remove or replace only if the frame contradicts the scene.
-3. Compare all individual scene files and storyboard READMEs with screenplay V1.13; the master screenplay remains the dialogue authority.
-4. Audit approved Scene 1 and Scene 2 audio/dialogue against V1.13. Record material differences and preserve takes unless a mismatch affects story, continuity or comprehension.
-5. Verify the live 18:22 transmission relay/recording logic between Vehicle 01 and Vehicle 02 in Scene 11.
-6. Resolve the Scene 3 blank destination field versus Scene 8 route-map depiction (continuity clue C-12) before Episode One lock.
-7. Recalculate runtime from assembled scenes against the agreed guide: Episode One approximately 22–25 minutes; Episodes Two onward generally 15–20 minutes. Pacing takes priority.
+1. **CLOSED:** Scene 7 Shots B, C and D were replaced, uploaded and approved. Exterior Shots A, E and F were retained.
+2. **CLOSED:** Scene 8 Shot 8.3 was reviewed. It shows Adebisi, Ibrahim and generic base staff; it does not depict Nura at Kordai.
+3. **IN PROGRESS:** Compare remaining individual scene files and storyboard READMEs with Complete Screenplay V1.13. The master screenplay remains the sole dialogue authority. Scene 11 individual draft has now been aligned to V1.13.
+4. **OPEN:** Audit approved Scene 1 and Scene 2 audio/dialogue against V1.13. Record material differences and preserve takes unless a mismatch affects story, continuity or comprehension.
+5. **CLOSED:** Scene 11 V1.13 explicitly stages the 18:22 live reception in Vehicle 01, the inter-vehicle confirmation from Vehicle 02, Vehicle 02's independent recording, and preservation of both files for comparison at Kordai. Scene 11 individual draft and README now reflect this sequence.
+6. **CLOSED:** C-12 is resolved. Scene 3 states that the same amended sheet has a plotted route but a blank destination field and missing approval; Scene 8 traces that plotted route on the map.
+7. **OPEN:** Recalculate runtime from assembled scenes against the agreed guide: Episode One approximately 22–25 minutes; Episodes Two onward generally 15–20 minutes. Pacing takes priority.
 
-Do not mark any of these open checks complete until the relevant source image, script, audio or repository record has been inspected.
+Do not mark the remaining open checks complete until the relevant source audio, script, storyboard or assembled edit has been inspected.
 
 
 ### 17.1 Scene 7 image audit result — 30 December 2026
@@ -427,3 +430,13 @@ Direct inspection confirmed three blocking mismatches:
 - Shot D shows Musa and Zainab together in one vehicle; they are assigned to separate vehicles.
 
 Replace only these three images. Shots A, E and F remain approved and should be preserved. The screenplay seating is correct and must not be changed to accommodate the images.
+
+
+### 17.3 Scene 11 inter-vehicle relay audit — 30 December 2026
+
+- Checked Complete Screenplay V1.13, individual Scene 11 draft V1.4 and Scene 11 storyboard README.
+- Master screenplay V1.13 already contains the complete relay logic: Vehicle 01 receives the live 18:22 transmission; Ibrahim asks Vehicle 02 over the inter-vehicle radio whether it copied the call; Tamuno confirms clear reception and that Vehicle 02's receiver captured it; Vehicle 02 independently preserves its recording.
+- At Kordai, Tamuno confirms both vehicle captures and asks to compare them with the regional station's original reception file. All recordings remain separate.
+- The individual Scene 11 draft was stale and described the transmission as first received at the base. It has been replaced with a V1.13-aligned scene draft (V1.5).
+- Scene 11 README now explicitly records the inter-vehicle confirmation and independent Vehicle 02 recording.
+- Continuity finding: relay and recording logic is consistent in the master screenplay and documentation after alignment. No new image or audio generation is required.
