@@ -465,3 +465,11 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - The former Scene 3–10 individual drafts contained superseded dialogue and/or staging. Scene 11's previous individual copy was aligned to V1.13 and did not include the latest V1.14 comparison direction. The old copies are preserved in Git history; the current files now match the controlling screenplay.
 - Complete Screenplay V1.14 remains the sole dialogue authority. Update the master first, then refresh the affected individual scene copy.
 - This is a document-alignment action only. It does not certify historical audio read-throughs against V1.14 and does not require image regeneration.
+
+
+### 17.7 Episode One V1.14 dialogue timing baseline — 30 December 2026
+
+- A fresh count of speaker-labelled dialogue in Complete Screenplay V1.14 gives approximately **2,609 spoken words** across the eleven scenes. This count excludes stage directions, scene headings and production notes.
+- At 110–120 words per minute, the dialogue alone would run approximately **21:45–23:43**. At a brisk 130 words per minute, it would run about **20:04**. Pauses, action, transitions, radio/static holds and visual beats add time.
+- The 22–25-minute Episode One target remains plausible, but this is a planning estimate, not a final runtime. Confirm with a V1.14 timed read-through and rough CapCut assembly. Do not speed up delivery unnaturally to hit the target.
+- The existing Scene 1 and Scene 2 assembled read-throughs are historical/version-unverified assets and must not be used as definitive V1.14 runtime evidence.
