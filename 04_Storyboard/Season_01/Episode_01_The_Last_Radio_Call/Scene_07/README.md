@@ -32,42 +32,28 @@ This scene should be assembled from a small number of reusable stills, one short
 
 ## Visual audit — 30 December 2026
 
-The existing Scene 7 images were inspected against the screenplay seating allocation. All three interior images B, C and D contradict the established vehicle blocking and require targeted replacement:
+An initial review identified apparent seating/blocking issues in earlier interior candidates B and C. The user subsequently clarified that the wrong files had been used during those checks. The approved V02 images for both shots were already correct. The mistaken checks do not justify replacing V02.
 
-- **B — Ibrahim/Chukwudi movement plan:** both are shown on the rear bench, but Chukwudi must be driving and Ibrahim must be in the front passenger seat.
-- **C — Tamuno/Tunde:** both are shown on the rear bench, but Tamuno must be driving and Tunde must be in the front passenger seat.
-- **D — Musa/Zainab:** both are shown together in one vehicle, but Musa and Zainab travel in separate vehicles.
+## Official Shot 7B and 7C references — 30 December 2026
 
-Keep the approved exterior road, roadside pause and Kordai arrival images. Do not regenerate them for this seating correction. Replace only B, C and D, then review the three replacements as a continuous sequence before approval.
+The user has confirmed that V02 is the official approved version for both shots:
 
+- **Shot 7B — Vehicle 01:** E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.PNG. Official reference. Chukwudi drives, Ibrahim occupies the front passenger seat and Musa occupies the rear.
+- **Shot 7C — Vehicle 02:** E01_S07_C_VEHICLE_02_CORRECT_SEATING_V02.PNG. Official reference. Tamuno drives, Tunde occupies the front passenger seat and Zainab occupies the rear, facing forward.
 
-## Replacement image approval — 30 December 2026
+The newer V03 uploads are retained in the repository as superseded alternatives. They are not the official Shot 7B or Shot 7C references:
 
-All three replacement interior images have now been generated, uploaded and approved:
+- E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG — superseded; do not use as the approved Shot 7B reference.
+- E01_S07_C_VEHICLE_02_INTERIOR_V03.PNG — superseded; do not use as the approved Shot 7C reference.
 
-- **Shot 7B — Vehicle 01:** `E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.jpeg`. Chukwudi drives, Ibrahim occupies the front passenger seat and Musa occupies the rear seat. Vehicle direction and rear seating were checked.
-- **Shot 7C — Vehicle 02:** `E01_S07_C_VEHICLE_02_CORRECT_SEATING_V02.jpeg`. Tamuno drives, Tunde occupies the front passenger seat and Zainab occupies the rear seat. The rear seat faces forward, aligned with the front seats, and the vehicle direction was checked.
-- **Shot 7D — Vehicle 02 reaction insert:** `E01_S07_D_TUNDE_MISSED_CALL_VEHICLE_02_V01.jpeg`. Tunde is shown in the front passenger seat reacting to the missed call. Tamuno remains the driver; Zainab remains in the rear seat as continuity requires.
+Do not delete the V03 files or overwrite the V02 files. Preserve both versions for production history. Use V02 for subsequent storyboards, shot planning, continuity checks and final scene assembly.
 
-The three replacement images are approved. Retain the approved exterior shots 7A, 7E and 7F. Do not regenerate the approved Scene 7 images unless a new, specific continuity issue is identified.
+## Shot 7D — Tunde missed-call insert
 
-## Additional Shot 7B upload — 30 December 2026
+- **Reference:** E01_S07_D_TUNDE_MISSED_CALL_VEHICLE_02_V01.PNG
+- Tunde is shown in the front passenger seat reacting to the missed call. Tamuno remains the driver; Zainab remains in the rear seat as continuity requires.
+- Retain this image unless a new, specific continuity issue is identified.
 
-A newer Vehicle 01 interior candidate has been uploaded:
+## Remaining approved exterior coverage
 
-- **Candidate:** `E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`
-- **Path:** `04_Storyboard/Season_01/Episode_01_The_Last_Radio_Call/Scene_07/E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`
-- **Status:** Approved by the user on 30 December 2026.
-- **Approved Shot 7B reference:** `E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`.
-- **Previous version:** `E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.PNG` is superseded for Shot 7B and retained as version history.
-- **Approval record:** The user confirmed that V03 was checked and approved. This records the user's approval; it does not imply a separate visual inspection by the assistant.
-
-## Shot 7C replacement upload — 30 December 2026
-
-A corrected Vehicle 02 interior has been uploaded and checked by the user:
-
-- **Approved Shot 7C reference:** `E01_S07_C_VEHICLE_02_INTERIOR_V03.PNG`
-- **Path:** `04_Storyboard/Season_01/Episode_01_The_Last_Radio_Call/Scene_07/E01_S07_C_VEHICLE_02_INTERIOR_V03.PNG`
-- **Status:** User checked and uploaded the replacement on 30 December 2026.
-- **Previous version:** `E01_S07_C_VEHICLE_02_CORRECT_SEATING_V02.PNG` is superseded for Shot 7C and retained as version history.
-- **Approval record:** This entry records the user's confirmation that the replacement was checked and uploaded. It does not claim independent visual inspection by the assistant.
+Retain the approved exterior shots 7A, 7E and 7F. Do not regenerate approved Scene 7 images unless a new, specific continuity issue is identified.
