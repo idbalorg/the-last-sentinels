@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 9 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 9: The Last Known Point
 **Location:** Dabira Junction, Veyara-Darsen corridor, approximately two hours by road from Kordai  
@@ -23,21 +25,25 @@ The vehicles pull over.
 
 The six Sentinels step out. The local patrol vehicle is parked beside the junction. Two patrol personnel approach to brief Ibrahim while the third remains with the vehicle. A narrow secondary road branches away from the main highway.
 
-**PATROL SERGEANT:** We checked the junction and spoke to a few people nearby. Nothing confirms the convoy came through here.
+Staff Sergeant Nura Adamu, the local patrol leader, approaches with two patrol personnel. The third remains beside their vehicle.
+
+**NURA:** We checked the junction and spoke to a few people nearby. Nothing confirms the convoy came through here.
 
 **IBRAHIM:** Any vehicle tracks or obstruction?
 
-**PATROL SERGEANT:** Nothing we can reliably connect to the convoy. The road has regular traffic.
+**NURA:** Nothing we can reliably connect to the convoy. The road has regular traffic.
 
 Musa looks towards the narrow secondary road.
 
 **MUSA:** This road leads towards the smaller settlements.
 
-**ZAINAB:** The convoy's original route continues along the main highway.
+**ZAINAB:** That's not the amended route.
 
-**CHUKWUDI:** If they followed the amended route, this could be relevant.
+**CHUKWUDI:** They checked in at 15:35. That branch is an hour on. They should have been there by about half past four.
 
-**IBRAHIM:** Could be. We don't know that they came this way.
+**ZAINAB:** Then why query it at 18:42?
+
+**IBRAHIM:** That's what we report.
 
 Tunde approaches a middle-aged MAN arranging bottled water at a roadside stall.
 
@@ -45,23 +51,15 @@ Tunde approaches a middle-aged MAN arranging bottled water at a roadside stall.
 
 **MAN:** Good afternoon.
 
-**TUNDE:** We're trying to establish whether a relief convoy passed through here recently. Four vehicles.
+**TUNDE:** Did you see a relief convoy pass here yesterday? Four vehicles.
 
-The man thinks.
+**MAN:** I saw some trucks, but I can't say if they were yours.
 
-**MAN:** I saw some trucks yesterday. I cannot say if they were part of your convoy.
-
-**TUNDE:** Do you remember how many there were or which direction they went?
-
-**MAN:** I was serving customers. I saw them pass, but I did not count them or follow where they went.
-
-Zainab joins them.
-
-**ZAINAB:** Did you notice whether they stayed on the highway or turned onto this road?
+**ZAINAB:** Did they stay on the highway or turn onto this road?
 
 **MAN:** I can't be sure. Both roads get traffic.
 
-**ZAINAB:** That's fine. Thank you for your time.
+**ZAINAB:** Thank you.
 
 She returns to Ibrahim.
 
@@ -69,17 +67,19 @@ She returns to Ibrahim.
 
 Tamuno checks the communications equipment.
 
-**TAMUNO:** The last transmission we received doesn't give us a precise location. The signal could have travelled from somewhere beyond this junction.
-
-**CHUKWUDI:** So this is only the last position confirmed by the control station.
-
-**TAMUNO:** Exactly. It doesn't mean the convoy stopped here.
+**TAMUNO:** The transmission gives no precise location. Dabira is only the last position confirmed by the control station. It doesn't prove the convoy stopped here.
 
 Musa studies the road.
 
-**MUSA:** There's nothing here that establishes where they went.
+**MUSA:** That secondary road is still worth checking.
 
-**IBRAHIM:** Let's not turn this place into something it isn't. Record the location and the witness statement. We continue with the available information.
+Ibrahim studies it.
+
+**IBRAHIM:** Not under this approval. Record it as a separate, unverified lead. We report before taking further action.
+
+**CHUKWUDI:** We could lose the lead.
+
+**IBRAHIM:** I know. But we won't turn a possibility into authority.
 
 Chukwudi makes a note.
 
@@ -95,21 +95,11 @@ A radio crackles.
 
 **CAPTAIN ADEBISI (V.O.):** It reached Kordai Base at 16:38. That tells us when it was received, not when it was recorded. We're forwarding it now.
 
-Tamuno checks his tablet. A new audio file appears. He opens it.
+Tamuno checks his communications unit. A new audio file appears. He opens it and plays it through the unit's speaker. Everyone hears the fragment.
 
 **UNKNOWN VOICE (V.O.):** ...don't use the main road...
 
-Tamuno removes one side of his headphones.
-
-**TAMUNO:** Sir?
-
-**IBRAHIM:** What is it?
-
-**TAMUNO:** We may have another transmission.
-
-The team gathers around him. The recording continues, but the voice is swallowed by static.
-
-**CUT TO BLACK.**
+The final words disappear beneath a burst of static. The team remains gathered around Tamuno.
 
 ### END OF SCENE 9
 
@@ -117,4 +107,5 @@ The team gathers around him. The recording continues, but the voice is swallowed
 - The roadside junction should look ordinary and slightly isolated.
 - Do not show dramatic evidence such as abandoned vehicles, blood or destroyed property.
 - The civilian witness must be uncertain.
-- The final radio message should be brief and unsettling.
+- The warning fragment is first played at the end of this scene through Tamuno's communications unit speaker so the whole team hears it. Scene 10 continues immediately, without a cut to black or a second playback.
+- The narrow secondary road at Dabira is not the amended diversion. The amended branch is roughly one hour farther along the corridor under normal conditions.
