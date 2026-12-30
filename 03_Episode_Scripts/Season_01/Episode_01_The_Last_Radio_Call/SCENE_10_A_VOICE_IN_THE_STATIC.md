@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 10 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 10: A Voice in the Static
 **Location:** Dabira Junction, Veyara-Darsen corridor, approximately two hours by road from Kordai  
@@ -9,71 +11,37 @@
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
-The six Sentinels gather around Tamuno's communications tablet. The new recording plays through his headphones.
+The static fades from the communications unit's speaker. The six Sentinels remain gathered around it.
 
-**UNKNOWN VOICE (V.O.):** ...don't use the main road...
+**CHUKWUDI:** The main road is their original route. Is someone telling them to take the diversion?
 
-The signal breaks.
+**ZAINAB:** Or someone wants us to think that.
 
-**TAMUNO:** That's the clearest section.
+**IBRAHIM:** Can you recover more?
 
-**IBRAHIM:** Play it again.
+**TAMUNO:** Not from this copy. The audio is badly degraded, and the file has no reliable original timestamp. It may have been exported from another system.
 
-Tamuno plays it through the tablet's speaker.
-
-**UNKNOWN VOICE (V.O.):** ...don't use the main road...
-
-A burst of interference follows.
-
-**CHUKWUDI:** Could that be someone from the convoy?
-
-**TAMUNO:** It could be. The recording isn't clear enough to identify the speaker.
-
-**ZAINAB:** The message sounds like a warning.
-
-**MUSA:** A warning about what?
-
-Nobody answers.
-
-**IBRAHIM:** Can you recover the rest?
-
-**TAMUNO:** I'm working on it. But the recording is badly degraded.
-
-**IBRAHIM:** What about the timestamp?
-
-Tamuno checks the file information.
-
-**TAMUNO:** That's another problem. The file we received doesn't have a reliable original timestamp. It may have been exported from another system.
-
-**CHUKWUDI:** So we don't know exactly when it was recorded.
+**CHUKWUDI:** So we don't know when it was recorded.
 
 **TAMUNO:** Correct.
 
-**ZAINAB:** If the convoy received instructions to leave the main road, and someone later warned them not to use it, we need to establish whether those messages are connected.
-
-**MUSA:** Or whether we're dealing with two different events.
-
-Ibrahim nods.
-
-**IBRAHIM:** Both possibilities stay open. We preserve the recording as received and ask the base for the transfer details.
-
-**IBRAHIM:** Preserve that recording. I want the original file and its transfer history.
+**IBRAHIM:** Keep both possibilities open. Preserve the file as received and request its transfer history.
 
 **TAMUNO:** Understood.
 
-**TUNDE:** If someone was trying to warn them, they may have known the convoy was in trouble.
+**TUNDE:** Whoever recorded it may have known the convoy was in danger.
 
-**ZAINAB:** Or they may have known something about the route before the convoy got there.
+**ZAINAB:** Or may simply have known about the route.
 
-**IBRAHIM:** That's a question we need to answer. Not a conclusion.
+**IBRAHIM:** We don't know yet.
 
 A radio crackles.
 
-**CAPTAIN ADEBISI (V.O.):** Sentinels, regional communications has asked us to monitor the convoy's assigned channel. Return to the forward base so we can monitor it with the communications team.
+**CAPTAIN ADEBISI (V.O.):** Sentinels, regional communications has asked Kordai Base to monitor the convoy's assigned channel. Keep your vehicle radios on that channel as you return. Report any traffic immediately.
 
-**IBRAHIM:** What kind of update?
+**IBRAHIM:** Understood. We will monitor it.
 
-**CAPTAIN ADEBISI (V.O.):** We may receive further traffic on that channel. I want your team present when we review it.
+**ADEBISI (V.O.):** The communications team will preserve anything received at this end as well.
 
 Ibrahim looks at the team.
 
@@ -87,6 +55,7 @@ The Sentinels move towards their vehicles. Tamuno saves the recording and secure
 
 ### Production notes
 - Keep the recovered voice ambiguous. Do not reveal who is speaking.
+- The warning fragment is first played at the end of Scene 9 through Tamuno's communications unit speaker. Scene 10 continues the same moment; do not replay it or add headphone removal.
 - The audio should sound like a damaged radio transmission.
 - Show Tamuno carefully preserving the recording rather than magically recovering everything.
 - The timestamp problem is an investigative clue, not proof of wrongdoing.
