@@ -213,7 +213,7 @@ Tamuno isolates a section of audio. His expression changes.
 
 Tamuno replays the isolated section. A second voice emerges, faint but distinct.
 
-**UNKNOWN VOICE (V.O.):** Instruction already approved. Proceed as directed.
+**UNKNOWN SECOND VOICE (V.O.):** Instruction already approved. Proceed as directed.
 
 The recording ends.
 
