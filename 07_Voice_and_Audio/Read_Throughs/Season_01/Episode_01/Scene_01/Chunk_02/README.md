@@ -11,7 +11,9 @@ Eight dialogue lines, continuing from Zainab's final line in Chunk 1 and ending 
 
 ## Status
 
-Dialogue, speaker assignments and suggested V4 delivery tags have been prepared. Generation and user review are not yet confirmed.
+- V01 MP3 exists in this folder. The Scene 1 read-through log records Chunk 2 as generated, 23 seconds and approved by the user.
+- This README's earlier preparation-only status was stale and is superseded by the read-through log.
+- The exact source screenplay version is not conclusively recorded. Recheck against Complete Screenplay V1.14 before treating it as a current-script read.
 
 Save the first generated take here using:
 
