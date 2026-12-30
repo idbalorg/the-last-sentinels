@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.7  
+**Version:** 1.8  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -440,3 +440,12 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - The individual Scene 11 draft was stale and described the transmission as first received at the base. It has been replaced with a V1.13-aligned scene draft (V1.5).
 - Scene 11 README now explicitly records the inter-vehicle confirmation and independent Vehicle 02 recording.
 - Continuity finding: relay and recording logic is consistent in the master screenplay and documentation after alignment. No new image or audio generation is required.
+
+
+### 17.4 Scene 11 recording comparison confirmation — 30 December 2026
+
+- Complete Screenplay V1.14 explicitly stages the comparison at Kordai: Vehicle 01's original capture, Vehicle 02's independent original capture and the preserved base reception file are compared before any enhancement or export.
+- This closes the gap between the screenplay's previous intention to compare recordings and the Master Case File V1.5 timeline, which establishes that the comparison takes place at 19:05.
+- The 18:22 transmission remains one live event. The 18:42 Day One route-verification recording, separate undated warning fragment, 18:22 live transmission and 19:18 brief signal remain distinct.
+- No outgoing message from Kordai or the Sentinels is established. The caller's identity and location remain unauthenticated.
+- No new images or audio are required.
