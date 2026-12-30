@@ -1,7 +1,7 @@
 # Scene 09: The Last Known Point
 
 **Episode:** 01, The Last Radio Call  
-**Timeline:** Day Two, approximately 14:20–17:05  
+**Timeline:** Day Two, approximately 14:20–16:50  
 **Location:** Dabira Junction, on the Veyara–Darsen corridor  
 **Scene status:** Five shots approved
 
