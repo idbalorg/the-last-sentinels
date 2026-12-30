@@ -58,3 +58,8 @@ Tunde asks whether anyone is hurt. The Duty Officer confirms that no casualty re
 ## Source
 
 Screenplay: Episode 1, Version 1.9.
+
+
+## Version audit — 30 December 2026
+
+This approved V01 recording is a historical read-through sourced from Episode 1 screenplay V1.9. It is not certified against the current Complete Screenplay V1.14. Preserve this take unchanged; use a new versioned file for any V1.14 read-through.
