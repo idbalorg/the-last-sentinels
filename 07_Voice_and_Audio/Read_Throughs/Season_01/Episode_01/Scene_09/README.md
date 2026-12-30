@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 9 — The Last Known Point  
 **Location/time:** Dabira Junction, Veyara-Darsen corridor; Day Two, 16:20–16:50  
-**Status:** In preparation. Staff Sergeant Nura Adamu's voice approved by the user on 30 December 2026.
+**Status:** Chunk 01 generated, uploaded and technically verified; awaiting user listening approval. Staff Sergeant Nura Adamu's voice approved by the user on 30 December 2026.
 
 ## Scene purpose and continuity
 
@@ -25,7 +25,7 @@ Continuity controls:
 
 | Chunk | Coverage | Status |
 |---|---|---|
-| 01 | Arrival at Dabira through the patrol briefing and timing discussion, ending with Ibrahim's “That's what we report.” | Prepared for generation |
+| 01 | Arrival at Dabira through the patrol briefing and timing discussion, ending with Ibrahim's “That's what we report.” | Generated, uploaded, technically verified; awaiting user listening approval |
 | 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Pending roadside man voice generation and approval |
 
 Chunk 02 depends on the roadside man's voice design, which is still awaiting generation and listening approval. Do not assign a voice ID until the user supplies it and approves the voice.
@@ -41,6 +41,20 @@ Chunk 02 depends on the roadside man's voice design, which is still awaiting gen
 - Staff Sergeant Nura Adamu: `kZxC5lZrvw9RLywfoCVj` (approved by user)
 - Captain Adebisi: `rM18b6qcrnwCUkOad7FU`
 - Unknown warning voice: reuse existing approved radio VO; no new ID.
+
+## Chunk 01 audio verification
+
+File: `E01_S09_READTHROUGH_CHUNK_01_V01.mp3`
+
+- [Open the uploaded MP3](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_09/Chunk_01/E01_S09_READTHROUGH_CHUNK_01_V01.mp3)
+- Size: 547,327 bytes
+- Duration: 33.149 seconds
+- MPEG-1 Layer III: 1,269 frames
+- Sample rate: 44.1 kHz
+- Bitrate: 128 kbps
+- Git blob SHA: `047e9b03355c7d5d3b82906263a4f8ad63eb307f`
+- Technical verification: passed; complete frame stream parsed without skipped bytes or trailing partial frame.
+- User listening approval: pending.
 
 ## Production rules
 
