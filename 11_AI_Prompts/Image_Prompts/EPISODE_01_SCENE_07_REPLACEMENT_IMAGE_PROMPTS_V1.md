@@ -2,7 +2,7 @@
 **Prompt pack:** V1.0  
 **Prepared:** 30 December 2026  
 **Authority:** Complete Episode One Screenplay V1.13 and Scene 07 visual-continuity README.  
-**Target workflow:** Existing ComfyUI / Qwen Image 2.1 edit workflow. These are prompts for the user's workflow, not generated images.
+**Target workflow:** Google Gemini image generation and editing, using approved vehicle and character references. ComfyUI remains part of the project's image workflow and asset organisation; Qwen Image 2.1 was an earlier experiment, not the current image-generation choice.
 
 ## Important source-control note
 The separate scene draft `SCENE_07_THE_ROAD_TO_KORDAI.md` is Version 1.4 and contains outdated blocking that conflicts with Complete Screenplay V1.13. Do not use its older seating description. V1.13 is the dialogue and blocking authority.
@@ -121,3 +121,16 @@ Tunde must not be driving and must not be seated in the rear. Do not show Tunde 
 - [ ] No image combines Musa and Zainab in one vehicle.
 - [ ] Character faces, uniforms and vehicle details match approved references.
 - [ ] No new action, threat or unsupported event is introduced.
+
+
+## Final replacement status — 30 December 2026
+
+The three replacement images have been generated, uploaded and approved:
+
+- Shot 7B: `E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.jpeg`
+- Shot 7C: `E01_S07_C_VEHICLE_02_CORRECT_SEATING_V02.jpeg`
+- Shot 7D: `E01_S07_D_TUNDE_MISSED_CALL_VEHICLE_02_V01.jpeg`
+
+Shot 7B was checked for correct Vehicle 01 orientation and seating. Shot 7C was checked for correct Vehicle 02 orientation, correct character seating, and Zainab's rear seat facing forward in the same direction as the front seats. Shot 7D was checked and approved as Tunde's missed-call reaction insert in the front passenger seat.
+
+All three replacement shots are approved. The original exterior shots 7A, 7E and 7F remain approved and unchanged.
