@@ -2,14 +2,14 @@
 
 **Scene:** What We Know  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 approved; Chunk 02 prepared
+**Overall status:** Chunk 01 approved; Chunk 02 uploaded, awaiting listening review
 
 ## Chunk status
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
 | 01 | `E01_S04_READTHROUGH_CHUNK_01_V01.mp3` | 0:40.36 | Uploaded and approved by user |
-| 02 | `E01_S04_READTHROUGH_CHUNK_02_V01.mp3` | Pending | Prepared; awaiting generation |
+| 02 | `E01_S04_READTHROUGH_CHUNK_02_V01.mp3` | 0:46.03 | Uploaded; awaiting listening review |
 
 ## Voice continuity
 
@@ -44,3 +44,10 @@ The user confirmed that Chunk 01 was fully checked and approved. Dialogue, repet
 ## Chunk 02 preparation — 30 December 2026
 
 Chunk 02 contains the remaining seven dialogue turns of Scene 4, from Zainab's unusual test-log entry through Ibrahim's closing instruction. It is prepared against Complete Screenplay V1.14 and is ready for generation. Output filename: `E01_S04_READTHROUGH_CHUNK_02_V01.mp3`.
+
+
+## Chunk 02 upload verification — 30 December 2026
+
+- `E01_S04_READTHROUGH_CHUNK_02_V01.mp3` is present in the Chunk 02 GitHub folder on the main branch.
+- File size: 753,381 bytes. Duration calculated from MP3 frame headers: approximately 46.03 seconds (1,762 frames; full file parsed).
+- Listening review remains pending user confirmation. Chunk 02 is uploaded, not yet approved.
