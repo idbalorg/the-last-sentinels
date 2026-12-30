@@ -2,7 +2,7 @@
 
 **Scene:** The Commander's Decision  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Preparation in progress; Regional Commander voice casting unresolved.
+**Overall status:** Voice casting resolved; read-through preparation in progress.
 
 ## Chunk status
 
@@ -23,11 +23,11 @@
 - Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
 - Chukwudi Okafor: `dc7m1W7nUwsQVc0mUx8I`
 - Musa Gambo: `QzgNa8Mw4kA1WeoR8I87`
-- Regional Commander (V.O.): voice assignment pending. Keep this role separate from Captain Adebisi and the SDF Duty Officer.
+- Regional Commander (V.O.): `ideEOMYLgcyF9rr94ycz` (approved by user after listening review). Keep this role separate from Captain Adebisi and the SDF Duty Officer.
 
 ## Workflow
 
-1. Resolve and record the Regional Commander voice assignment.
+1. Regional Commander voice assignment recorded and approved.
 2. Prepare and verify Chunk 01 README and tagged dialogue.
 3. Generate, upload, verify and listen-review Chunk 01.
 4. Prepare Chunk 02 only after Chunk 01 is approved.
