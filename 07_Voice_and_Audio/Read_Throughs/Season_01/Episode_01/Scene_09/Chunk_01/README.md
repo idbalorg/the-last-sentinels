@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 9 — The Last Known Point  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Generated and uploaded; technical verification passed; awaiting user listening approval.  
+**Status:** Generated, uploaded, technically verified and approved by the user on 30 December 2026.  
 **Output filename:** `E01_S09_READTHROUGH_CHUNK_01_V01.mp3`
 
 ## Audio file
@@ -94,7 +94,7 @@ That's what we report.
 
 ## Review gate
 
-Technical verification is complete. User listening review and approval are still pending. Do not prepare Chunk 02 until the user confirms this chunk is approved.
+Technical verification and user listening approval are complete. Chunk 01 is closed.
 
 ## Source
 
