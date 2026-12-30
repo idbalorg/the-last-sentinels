@@ -51,8 +51,10 @@ Do not delete the V03 files or overwrite the V02 files. Preserve both versions f
 ## Shot 7D — Tunde missed-call insert
 
 - **Reference:** E01_S07_D_TUNDE_MISSED_CALL_VEHICLE_02_V01.PNG
-- Tunde is shown in the front passenger seat reacting to the missed call. Tamuno remains the driver; Zainab remains in the rear seat as continuity requires.
-- Retain this image unless a new, specific continuity issue is identified.
+- **Repository status:** Upload confirmed in the Scene 07 folder on 30 December 2026.
+- **User review:** The user confirmed that Shot 7D is correct. Retain this as the approved Shot 7D reference.
+- Tunde is shown noticing Aisha's missed call in the front passenger seat. Tamuno remains the driver; Zainab remains in the rear seat as continuity requires.
+- Do not regenerate unless a new, specific continuity issue is identified.
 
 ## Remaining approved exterior coverage
 
