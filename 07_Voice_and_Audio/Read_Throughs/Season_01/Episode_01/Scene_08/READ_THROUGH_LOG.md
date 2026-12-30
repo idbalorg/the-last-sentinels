@@ -2,14 +2,14 @@
 
 **Scene:** Forward Base  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 approved; Chunk 02 generated, uploaded and technically verified, awaiting user listening approval.
+**Overall status:** Both Chunk 01 and Chunk 02 approved by the user on 30 December 2026.
 
 ## Chunk status
 
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
 | 01 | Arrival, Adebisi introduction, patrol update and first movement-map briefing | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | 52.846 sec | Technically verified and approved by user, 30 Dec 2026 |
-| 02 | Original-file check, outstanding records, passenger list and limited-assessment approval | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | 50.756 sec | Technically verified; user approval pending |
+| 02 | Original-file check, outstanding records, passenger list and limited-assessment approval | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | 50.756 sec | Technically verified and approved by user, 30 Dec 2026 |
 
 ## Voice continuity
 
@@ -57,4 +57,4 @@ Complete Screenplay V1.14, Scene 8. The screenplay remains the authority for dia
 - Duration: 50.756 seconds (1,943 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).
 - All 829,031 bytes parsed into complete frames; no invalid gaps or trailing partial frame.
 - GitHub blob SHA: `bb5b8b2ba63987245f176055ddee5c4d5744865f`.
-- Technical file verification: passed. User listening approval: pending.
+- Technical file verification: passed. User listening approval: approved by the user on 30 December 2026.
