@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 6 — Ready to Move  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Generated, uploaded and duration-verified; awaiting user listening approval  
+**Status:** **Approved by the user**  
 **Output filename:** `E01_S06_READTHROUGH_CHUNK_01_V01.mp3`
 
 ## Coverage
@@ -84,17 +84,17 @@ I think we need to find out.
 - Preserve the final Chukwudi-Ibrahim exchange as a quiet question and measured answer.
 - Do not add vehicle or action directions as spoken dialogue.
 - Export as MP3 using the exact filename above.
-- After upload, verify file presence, size and actual duration. The user must listen and approve before the scene is closed.
+- After upload, verify file presence, size and actual duration.
+- User has listened to and approved this chunk.
 
 ## Source
 
 Complete Screenplay V1.14, Scene 6. The complete screenplay remains the sole authority for dialogue and scene direction.
 
-
-## Upload verification
+## Upload and approval verification
 
 - Uploaded file verified in GitHub at the documented filename.
 - File size: 802,282 bytes.
 - Duration: 49.084 seconds (1,879 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps).
 - GitHub blob SHA: `3710cf5c1321165662498adab2d378b43a803216`.
-- User listening approval is pending.
+- User listening approval: **APPROVED**.
