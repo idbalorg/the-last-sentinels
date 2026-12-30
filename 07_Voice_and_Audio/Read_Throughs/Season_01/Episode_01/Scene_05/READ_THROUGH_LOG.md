@@ -8,8 +8,8 @@
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
-| 01 | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | — | Planned; awaiting Regional Commander voice assignment |
-| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | — | Planned; awaiting Regional Commander voice assignment |
+| 01 | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | — | Planned; voice assigned, awaiting generation |
+| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | — | Planned; voice assigned, awaiting generation |
 
 ## Planned split
 
