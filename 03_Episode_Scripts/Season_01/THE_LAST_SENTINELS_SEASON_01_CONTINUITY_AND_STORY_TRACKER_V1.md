@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.4  
+**Version:** 1.5  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -46,7 +46,7 @@ When a conflict appears, identify the documents and details involved. Propose a 
 
 ## 3. Master season timeline
 
-Episode One uses the locked working chronology in the Missing Convoy Master Case File V1.4. The calendar date is not displayed because Aderia's calendar system has not been established. Day One and Day Two with 24-hour clock times are the production reference.
+Episode One uses the locked working chronology in the Missing Convoy Master Case File V1.5. The calendar date is not displayed because Aderia's calendar system has not been established. Day One and Day Two with 24-hour clock times are the production reference.
 
 | Day / time | Event | Status |
 |---|---|---|
@@ -69,6 +69,8 @@ Episode One uses the locked working chronology in the Missing Convoy Master Case
 - Account for travel time between locations.
 - Record when each transmission, report, meeting and discovery occurs.
 - Keep day/night, weather and travel conditions consistent.
+- The planned road journey from Kordai to Meruba is approximately 310 km. The amended diversion branch is roughly one hour beyond Dabira under normal conditions; Dabira's narrow secondary road is not that branch.
+- The 15:35 check-in to 18:42 route query creates an intentional unexplained interval for the Sentinels. The internal case file records an approximately two-hour ordered hold at an unofficial point before the branch; do not reveal that explanation in Episode One.
 - Do not introduce calendar dates in dialogue or on-screen documents until Aderia's calendar is defined.
 - Any change to an Episode One clock time must be reflected in the case file, screenplay and continuity review.
 
@@ -82,7 +84,8 @@ The Aderia World and Geography Bible is the authority for place names and geogra
 | Kordai | Veyara | Northern operational context / forward facility area | WORKING |
 | Meruba | Darsen | Regional distribution centre and destination for Unity Relief Convoy V-D/17 | WORKING |
 | Veyara-Darsen corridor | Between Veyara and Darsen | Main Season One search area | CONFIRMED |
-| Dabira Junction | Veyara-Darsen corridor, approximately two hours by road from Kordai | Last confirmed position in the convoy's movement record; not proof of where it disappeared | WORKING CANON |
+| Dabira Junction | Veyara-Darsen corridor, approximately two hours by road from Kordai | Last confirmed position in the convoy's movement record; its narrow secondary road is not the amended diversion | WORKING CANON |
+| Unnamed amended-route branch | Veyara-Darsen corridor, roughly one hour beyond Dabira under normal conditions | Later diversion point; distinct from Dabira's local secondary road | WORKING CANON |
 | SSOG Operational Facility | Near Nambara | Team's established operational base | WORKING |
 | Kordai Forward Operations Base | Veyara | SDF forward operating location | WORKING |
 | Aven Ridge Training Centre | Tavren | Training facility; use if story requires it | WORKING |
@@ -96,7 +99,7 @@ The Aderia World and Geography Bible is the authority for place names and geogra
 
 ## 5. Missing convoy master case file
 
-The Missing Convoy Master Case File V1.4 is the controlling reference for Episode One case facts.
+The Missing Convoy Master Case File V1.5 is the controlling reference for Episode One case facts.
 
 | Case element | Current position | Status |
 |---|---|---|
@@ -324,24 +327,26 @@ Complete before an episode is approved for production.
 | D-06 | Exact SDF rank and office held by Bashir Lawal | Must match the institutional bible | Before his first on-screen appearance | OPEN |
 | D-07 | Exact calendar date and Aderian calendar notation | Only needed if a calendar date appears on screen | Before production lock if shown | DEFERRED |
 
-**Resolved Episode One decisions:** Convoy designation, destination, four-vehicle/eleven-person manifest, Dabira Junction, two-day clock chronology and four separate radio events are recorded in the Missing Convoy Master Case File V1.4. Do not reopen these without a documented continuity change.
+**Resolved Episode One decisions:** Convoy designation, destination, four-vehicle/eleven-person manifest, Dabira Junction, two-day clock chronology and four separate radio events are recorded in the Missing Convoy Master Case File V1.5. Do not reopen these without a documented continuity change.
 
 ## 15. Episode One screenplay and storyboard revision status
 
-The current master screenplay is **Episode One Complete Screenplay V1.9**. The current storyboard is **Episode One Storyboard V1.2**. These are working production references, not a locked shooting script.
+The current master screenplay is **Episode One Complete Screenplay V1.11**. The current storyboard is **Episode One Storyboard V1.2**. These are working production references, not a locked shooting script.
 
 ### Screenplay revision record
 - Scenes 2–5 were tightened to reduce repeated briefings while preserving the route-amendment mystery, communications-log anomaly and limited-authority conflict.
 - Scenes 8–11 were tightened to reduce repeated exposition and distinguish the patrol status update, the Dabira warning file, the live 18:22 transmission and the 19:18 signal.
-- V1.9 makes a focused pacing edit to Scenes 4 and 6. Scene 4 removes a short, non-essential exchange about the timing of outstanding records. Scene 6 removes repeated movement-record and communications-status dialogue already established earlier, while retaining equipment preparation, character interaction, the team's readiness and Ibrahim's final instruction.
+- V1.9 made a focused pacing edit to Scenes 4 and 6. Scene 4 removed a short, non-essential exchange about the timing of outstanding records. Scene 6 removed repeated movement-record and communications-status dialogue already established earlier, while retaining equipment preparation, character interaction, the team's readiness and Ibrahim's final instruction.
+- V1.11 establishes the planned Kordai-Meruba road distance as approximately 310 km and the amended branch as roughly one hour beyond Dabira. It treats the gap between the 15:35 check-in and 18:42 query as an unresolved clue; the internal case file records an ordered hold but Episode One does not reveal it.
+- V1.11 revises the Dabira exchange to ask where the convoy was during that interval. The warning is played through the tablet speaker so the whole team hears it, and Scene 9 runs directly into Scene 10 without a repeated playback.
 - The Kordai report explicitly keeps the three communications sources separate: the 18:42 route-verification file, the undated warning file and the live 18:22 vehicle recordings.
 - The 18:22 message, the unexplained forwarding delay and the final 19:18 signal remain unresolved.
 
 ### Preliminary dialogue timing
-- Current speaker-labelled dialogue count: approximately **2,634 words**.
-- At 125–135 spoken words per minute, dialogue alone takes approximately **19.5–21.1 minutes**.
+- V1.9 speaker-labelled dialogue baseline: approximately **2,634 words**. Recount V1.11 before relying on a runtime estimate.
+- The earlier 19.5–21.1-minute dialogue estimate applies to V1.9 only, not the revised V1.11 draft.
 - This is not the final episode runtime. Visual holds, transitions, ambient sound, action and pauses add time. Confirm the finished duration with a timed read-through or rough edit.
-- The V1.9 reduction is concentrated in Scene 6; Scene 4 receives only a small trim. Recheck Scene 6 in a read-through to ensure the preparation sequence still feels natural and not abrupt.
+- V1.9's reduction was concentrated in Scene 6; Scene 4 received only a small trim. Recheck Scene 6 in a read-through to ensure the preparation sequence still feels natural and not abrupt. Recalculate timing after V1.11 changes are read aloud.
 - Episode One may run approximately 22–25 minutes if the pacing supports it. Do not accelerate dialogue unnaturally to force the target.
 
 ### Storyboard alignment decisions
