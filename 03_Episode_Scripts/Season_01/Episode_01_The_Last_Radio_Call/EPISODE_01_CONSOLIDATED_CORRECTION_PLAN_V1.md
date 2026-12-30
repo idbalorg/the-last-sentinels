@@ -1,7 +1,7 @@
 # THE LAST SENTINELS
 ## Episode One Consolidated Correction Plan V1.3
 
-**Status:** CANONICAL CONSOLIDATED CORRECTION PLAN — DECISIONS RECORDED; IMPLEMENTATION PENDING  
+**Status:** CANONICAL CONSOLIDATED CORRECTION PLAN — SCREENPLAY V1.10 PREPARED FOR REVIEW; DEPENDENT UPDATES PENDING  
 **Prepared:** 30 December 2026 | Consolidated after independent review and follow-up decisions  
 **Scope:** Episode One story, screenplay, storyboard, visual continuity and production documentation.
 
@@ -304,9 +304,9 @@ This table is the current operational status summary. Where an earlier section c
 | S-03 | Scene 7 Shot 7.4 describes a face-to-face Musa/Zainab exchange | CONFIRMED BLOCKING CONFLICT | Musa and Zainab are in separate vehicles. Remove the face-to-face staging or redesign it as separate shots without implying direct physical interaction. |
 | S-04 | Patrol leader named as both Nura Adamu and Haruna Sule | CONFIRMED | Keep Staff Sergeant Nura Adamu as patrol leader. Retire Haruna Sule's conflicting patrol-leader notes unless a separate role is deliberately established later. |
 | S-05 | Scene 8 Shot C may imply Nura is at Kordai | VERIFY / LIKELY REDUNDANT | Nura's first clear on-screen introduction should be at Dabira. Review Shot C; do not identify the man in that frame as Nura. Remove it from required coverage if it adds no information beyond Adebisi's briefing. |
-| S-06 | Ibrahim's statement about whether Kordai sent a message | CONFIRMED DIALOGUE ISSUE | Replace the premature assertion with the question: **“Did Kordai send a message?”** Preserve the later verification and the line **“We never sent one.”** Check the surrounding exchange so the question sounds natural and does not imply knowledge he does not have. |
-| S-07 | Warning audio playback timing | CONFIRMED DOCUMENT/SCRIPT ALIGNMENT ISSUE | Retain the Scene 9 ending as the first playback, as proposed in the consolidated review. Update the Scene 9 README to say the file is played there. Remove the duplicate playback in Scene 10; Scene 10 should continue with analysis/reaction rather than replaying the same audio without a clear reason. Check the screenplay and shot coverage before editing. |
-| S-08 | Convoy route amendment is questioned several hours after Dabira check-in | CONFIRMED LOGIC GAP; STORY DECISION AGREED IN PRINCIPLE | Establish that the amendment applies at a later diversion point, not Dabira Junction. The convoy passes Dabira and questions the instruction as it approaches the later point where the amended route branches off. Update the movement record and clarify only as much as needed in dialogue. Make the geography explicit enough that viewers do not mistake Dabira's secondary road for the later diversion. |
+| S-06 | Ibrahim's statement about whether Kordai sent a message | SCREENPLAY REVISED V1.10; REVIEW PENDING | The first reaction now asks: **“Did Kordai send a message?”** The later verification and the line **“We never sent one.”** remain. Review the exchange before locking the revision. |
+| S-07 | Warning audio playback timing | SCREENPLAY REVISED V1.10; README UPDATE PENDING | Scene 9 remains the first playback. Scene 10 now continues after the fragment ends and analyses it without replaying it. Update Scene 9 and Scene 10 READMEs after the screenplay revision is approved. |
+| S-08 | Convoy route amendment is questioned several hours after Dabira check-in | SCREENPLAY REVISED V1.10; CASE FILE/TRACKER UPDATE PENDING | The screenplay now establishes a later diversion point beyond Dabira. The Dabira secondary road is explicitly separate. The 18:42 query is understood to have been made as the convoy approached the later branch, based on the route and timing, not GPS confirmation. Align the case file and continuity tracker after the screenplay is approved. |
 | S-09 | Scenes 1–4 repeat some briefing information | CONFIRMED EDITORIAL ISSUE | Tighten repeated exposition. Scene 1 establishes the alert and stakes; Scene 2 carries confirmed facts and the recording; Scene 3 examines evidence and the second voice; Scene 4 focuses on operational implications. Do not merge Scenes 3 and 4 automatically. Judge the revision by the read-through. |
 | S-10 | Character voices overlap | CONFIRMED EDITORIAL ISSUE | Differentiate dialogue by each character's established role and perspective. Include at least one genuine, consequential disagreement, preferably about whether the evidence justifies expanding the search beyond the team's authorised corridor. Do not manufacture incompetence or a deliberately foolish error. |
 | S-11 | External/political pressure is vague | CONFIRMED EDITORIAL ISSUE | Identify a credible office or official, what they want, and the practical consequence or deadline. Plant pressure without revealing the wider conspiracy prematurely. |
@@ -348,3 +348,17 @@ The read-through may continue, but do not spend ElevenLabs credits generating di
 The separate file `EPISODE_01_CORRECTION_REGISTER_V1.md` is a temporary duplicate created during review. This consolidated plan is the single source of truth. The separate register must not be maintained in parallel; it is marked superseded and points back to this plan.
 
 **V1.3 decision note:** This revision consolidates the follow-up review decisions. It records agreed directions but does not claim that the screenplay, images, audio or dependent documentation have already been corrected.
+
+
+### 11.4 Screenplay revision checkpoint — 30 December 2026
+
+**Draft prepared:** Episode One Complete Screenplay V1.10  
+**GitHub commit:** `a24ca583d98f4d81b8ec856e9170bf5e8105526d`
+
+The screenplay now:
+- Distinguishes Dabira's narrow secondary road from the amended route's later diversion point.
+- Connects the 18:42 route-verification query to the convoy's approach to that later branch, while preserving the fact that its exact location is not authenticated.
+- Keeps the warning fragment's first playback at the end of Scene 9 and removes the repeated playback from Scene 10.
+- Changes Ibrahim's initial reaction to the 18:22 transmission into a question, with verification still occurring at Kordai.
+
+**Current state:** V1.10 is prepared for review, not locked. The Missing Convoy Case File, Season One Continuity and Story Tracker, and affected Scene 9/10 READMEs have not yet been updated to match. Do not generate replacement audio or images until the screenplay changes are approved and their impact is checked.
