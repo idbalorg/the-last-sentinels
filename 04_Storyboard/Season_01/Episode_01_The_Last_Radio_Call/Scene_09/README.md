@@ -11,6 +11,8 @@ The Sentinels travel from Kordai Forward Operations Base to Dabira Junction for 
 
 Dabira Junction is the convoy's **last confirmed position in the movement record**. It is not established as the place where the convoy disappeared. The convoy has not been located.
 
+The planned Kordai-Meruba road journey is approximately 310 km. The amended diversion branch is roughly one hour beyond Dabira under normal conditions. It is separate from the narrow secondary road at this junction. The 15:35 check-in and 18:42 route-verification transmission leave an unexplained interval; the team does not know where the convoy was during that time.
+
 ## Authority and continuity
 
 - The team has separate approval for a limited assessment of the last confirmed position.
@@ -26,7 +28,9 @@ Dabira Junction is the convoy's **last confirmed position in the movement record
 - The Sentinels receive it at Dabira at approximately 16:50.
 - Its original recording time and source are unknown.
 - It is a separate audio file, not a live radio transmission.
-- The team has not played it during this scene. Playback begins in Scene 10.
+- The warning fragment is first played at the end of Scene 9 through Tamuno's tablet speaker, so the whole team hears it.
+- Scene 10 continues immediately from the static, with no cut to black and no second playback.
+- Use Scene 10 transition assets 10.1 and 10.2 as the visual coverage for preparing and playing the file at the end of this scene. Keep their source files in the Scene 10 folder until the asset-organisation pass.
 - Do not conflate this file with the later live transmission received at 18:22 while the team is returning to Kordai.
 
 ## Approved shot register
