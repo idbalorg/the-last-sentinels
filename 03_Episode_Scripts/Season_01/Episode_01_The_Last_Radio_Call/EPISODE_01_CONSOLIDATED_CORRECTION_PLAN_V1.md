@@ -1,7 +1,7 @@
 # THE LAST SENTINELS
-## Episode One Consolidated Correction Plan V1.4
+## Episode One Consolidated Correction Plan V1.5
 
-**Status:** CANONICAL CONSOLIDATED CORRECTION PLAN — SCREENPLAY V1.11 PREPARED FOR REVIEW; CASE FILE, TRACKER AND SCENE 9/10 READMEs ALIGNED; EDIT VERIFICATION PENDING  
+**Status:** CANONICAL CONSOLIDATED CORRECTION PLAN — SCREENPLAY V1.12 PREPARED AS READ-THROUGH CANDIDATE; CASE FILE AND TRACKER ALIGNED TO ROUTE LOGIC; SCENE READMEs NOT SYNCED TO V1.12; VISUAL/BLOCKING ITEMS OPEN  
 **Prepared:** 30 December 2026 | Consolidated after independent review and follow-up decisions  
 **Scope:** Episode One story, screenplay, storyboard, visual continuity and production documentation.
 
@@ -293,9 +293,9 @@ Do not decide these by assumption:
 
 ---
 
-## 11. Consolidated status and decision table — V1.4
+## 11. Consolidated status and decision table — V1.5
 
-This table is the current operational status summary. Where an earlier section conflicts with a decision below, the decision in this V1.4 table takes precedence. The detailed sections above remain useful for context and implementation requirements.
+This table is the current operational status summary. Where an earlier section conflicts with a decision below, the decision in this V1.5 table takes precedence. The detailed sections above remain useful for context and implementation requirements.
 
 | ID | Issue | Status | Agreed direction / next action |
 |---|---|---|---|
@@ -305,8 +305,8 @@ This table is the current operational status summary. Where an earlier section c
 | S-04 | Patrol leader named as both Nura Adamu and Haruna Sule | CONFIRMED | Keep Staff Sergeant Nura Adamu as patrol leader. Retire Haruna Sule's conflicting patrol-leader notes unless a separate role is deliberately established later. |
 | S-05 | Scene 8 Shot C may imply Nura is at Kordai | VERIFY / LIKELY REDUNDANT | Nura's first clear on-screen introduction should be at Dabira. Review Shot C; do not identify the man in that frame as Nura. Remove it from required coverage if it adds no information beyond Adebisi's briefing. |
 | S-06 | Ibrahim's statement about whether Kordai sent a message | SCREENPLAY REVISED V1.11; REVIEW PENDING | The first reaction now asks: **“Did Kordai send a message?”** The later verification and the line **“We never sent one.”** remain. Review the exchange before locking the revision. |
-| S-07 | Warning audio playback and Scene 9–10 transition | SCREENPLAY AND BOTH READMEs UPDATED V1.11; EDIT VERIFICATION PENDING | Scene 9 plays the warning through Tamuno's tablet speaker so the whole team hears it. Scene 10 continues immediately without a cut to black, headphone removal or repeated playback. Use approved transition images 10.1 and 10.2 at the end of Scene 9; use 10.3 and 10.4 for Scene 10. Confirm the final edit follows this order. |
-| S-08 | Unexplained interval between Dabira check-in and route query | SCREENPLAY V1.11; CASE FILE V1.5 AND TRACKER V1.5 ALIGNED; REVIEW PENDING | Kordai-Meruba is approximately 310 km by road. The amended branch is roughly one hour beyond Dabira. Chukwudi states the branch distance and 15:35 check-in; Zainab asks where the convoy was until 18:42; Ibrahim says this is what they report. The internal case file records a roughly two-hour ordered hold at an unofficial point before the branch. Episode One does not reveal it or claim GPS confirmation of the convoy's location. |
+| S-07 | Warning audio playback and Scene 9–10 transition | SCREENPLAY V1.12 REVISED; READMEs NOT SYNCED TO V1.12 | Scene 9 plays the warning through Tamuno's communications unit speaker, matching the existing handheld-unit images. Scene 10 continues immediately without a second playback. Use images 10.1 and 10.2 at the end of Scene 9; use 10.3 and 10.4 for Scene 10. Do not update or rely on the separate scene files for this read-through. |
+| S-08 | Unexplained interval between Dabira check-in and route query | SCREENPLAY V1.12 REVISED; CASE FILE V1.5 AND TRACKER V1.5 RETAIN INTERNAL HOLD; READ-THROUGH REVIEW PENDING | The branch distance is stated once in Chukwudi's Scene 9 dialogue. He calculates that after the 15:35 check-in the convoy should have reached it by about 16:30; Zainab asks why the route query came at 18:42. The internal case file retains the writers' provisional two-hour ordered hold at an unofficial point before the branch. Episode One does not reveal the hold or claim GPS confirmation of the convoy's location. |
 | S-09 | Scenes 1–4 repeat some briefing information | CONFIRMED EDITORIAL ISSUE | Tighten repeated exposition. Scene 1 establishes the alert and stakes; Scene 2 carries confirmed facts and the recording; Scene 3 examines evidence and the second voice; Scene 4 focuses on operational implications. Do not merge Scenes 3 and 4 automatically. Judge the revision by the read-through. |
 | S-10 | Character voices overlap | CONFIRMED EDITORIAL ISSUE | Differentiate dialogue by each character's established role and perspective. Include at least one genuine, consequential disagreement, preferably about whether the evidence justifies expanding the search beyond the team's authorised corridor. Do not manufacture incompetence or a deliberately foolish error. |
 | S-11 | External/political pressure is vague | CONFIRMED EDITORIAL ISSUE | Identify a credible office or official, what they want, and the practical consequence or deadline. Plant pressure without revealing the wider conspiracy prematurely. |
@@ -378,3 +378,23 @@ The screenplay and dependent case documents now agree on the following:
 - Scene 9 plays the undated warning through the tablet speaker. Scene 10 continues directly with Chukwudi's and Zainab's competing interpretations before Ibrahim asks Tamuno whether he can recover more.
 
 **Current state:** V1.11 is prepared for review, not locked. The case file, continuity tracker and Scene 9/10 READMEs have been aligned. No audio or storyboard images have been changed; two existing Scene 10 images are reassigned editorially to the end of Scene 9. Verify their placement in the final edit. Do not regenerate affected dialogue until the screenplay is approved.
+
+
+### 11.6 Read-through candidate revision checkpoint — 30 December 2026
+
+**Draft:** Episode One Complete Screenplay V1.12  
+**GitHub commit:** `2a3ceb6c6ff54c844d87ad577459cf9a71d7d945`  
+**Status:** Prepared for user review as a read-through script. Not locked.
+
+Changes made:
+- Replaced the tablet speaker with Tamuno's communications unit speaker so the script matches the existing handheld communications-unit transition images. No image regeneration.
+- Removed Adebisi's spoken 310-kilometre distance explanation. The branch-distance estimate is now stated once, by Chukwudi in Scene 9.
+- Revised the time-gap exchange: Chukwudi says the convoy checked in at 15:35, the branch is an hour on, and it should have reached it by about half past four. Zainab asks why the route query came at 18:42.
+- Removed Zainab's repeated question about whether the warning is connected to the amended route and Musa's reply.
+- Kept the continuous Scene 9–10 transition and the existing approved images.
+
+**Production instructions:** For the read-through, use the complete screenplay V1.12 as the sole dialogue source. The separate Scene 9 and Scene 10 READMEs have not been updated to V1.12 and must not be treated as current dialogue authority. Do not spend ElevenLabs credits on other changed lines until the user approves the read-through wording.
+
+**Still open:** Scene 7 vehicle seating and Shots B/C/D need visual correction/review; the duplicate patrol-leader notes naming Haruna Sule still need to be retired in favour of Nura Adamu. The storyboard has not been synchronised to V1.12. These items do not prevent recording Scenes 9 and 10 from the complete screenplay once the user approves the wording, but they remain required before Episode One is locked.
+
+**Next step after approval:** Record Scenes 9 and 10 from V1.12, then assess the actual read-through before making further dialogue revisions. Do not continue document-only polishing unless the recording reveals a specific problem.
