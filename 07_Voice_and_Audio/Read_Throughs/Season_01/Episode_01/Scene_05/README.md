@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 5 — The Commander's Decision  
 **Location/time:** SSOG Operations Room, Nambara; Day Two, 07:20  
-**Status:** Voice casting resolved; Scene 5 read-through preparation can proceed.
+**Status:** Chunk 01 uploaded and user-approved; Chunk 02 preparation is next.
 
 ## Source and continuity
 
@@ -18,14 +18,14 @@ This scene establishes the limits of the Sentinels' authority:
 
 The Regional Commander is a separate voice role from Captain Adebisi and the SDF Duty Officer. The user approved this existing voice-library selection after listening to a test dialogue.
 
-## Planned read-through split
+## Read-through status
 
-Two chunks are planned, with the break at a natural dialogue beat:
+| Chunk | Dialogue coverage | Output | Status |
+|---|---|---|---|
+| 01 | Duty Officer's first line through Chukwudi's line, “If approval comes, I'll record the exact limits and outstanding documents.” | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | Uploaded, 0:45.79, user-approved |
+| 02 | From Ibrahim's “Good. Nobody goes beyond what is authorised.” through the end of Scene 5. | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | Awaiting preparation |
 
-| Chunk | Dialogue coverage | Planned output |
-|---|---|---|
-| 01 | From the Duty Officer's first line through Chukwudi's line, “If approval comes, I'll record the exact limits and outstanding documents.” | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` |
-| 02 | From Ibrahim's “Good. Nobody goes beyond what is authorised.” through the end of Scene 5. | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` |
+Chunk 01 is stored in the [Chunk 01 folder](https://github.com/idbalorg/the-last-sentinels/tree/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_05/Chunk_01). Its MP3 file is present on the main branch and its frame duration has been verified.
 
 ## Approved voice assignments required
 
