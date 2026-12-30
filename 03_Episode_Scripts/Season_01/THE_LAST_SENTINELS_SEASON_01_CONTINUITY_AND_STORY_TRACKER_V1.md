@@ -457,3 +457,11 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - Scene 1: the read-through log records four approved V01 chunks and an assembled 01:28 MOV. Several chunk READMEs had stale preparation-only statuses; those records have been reconciled. The original source screenplay version is not conclusively documented, and the audio has not been independently checked against V1.14. Preserve the takes as approved historical assets, not certified V1.14 reads.
 - Scene 2: the four approved V01 chunks and assembled MOV are documented as sourced from screenplay V1.9. Scene 2 has since been substantially rewritten in V1.14. Preserve the existing files as historical takes; they are not current-script read-throughs.
 - No existing audio or video files were replaced. New V1.14 reads, if required, must use new version numbers and exact current screenplay dialogue.
+
+
+### 17.6 Episode One individual scene-copy alignment — 30 December 2026
+
+- Refreshed individual Scene 1–11 script files to reproduce the corresponding scene text from Complete Screenplay V1.14.
+- The former Scene 3–10 individual drafts contained superseded dialogue and/or staging. Scene 11's previous individual copy was aligned to V1.13 and did not include the latest V1.14 comparison direction. The old copies are preserved in Git history; the current files now match the controlling screenplay.
+- Complete Screenplay V1.14 remains the sole dialogue authority. Update the master first, then refresh the affected individual scene copy.
+- This is a document-alignment action only. It does not certify historical audio read-throughs against V1.14 and does not require image regeneration.
