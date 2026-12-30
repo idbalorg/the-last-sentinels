@@ -3,6 +3,7 @@
 **Episode:** The Last Radio Call  
 **Day:** Day Two  
 **Storyboard time:** 17:05–19:18  
+**Current screenplay authority:** Complete Screenplay V1.14  
 **Screenplay events:** 18:22 live transmission; 19:18 final brief signal  
 **Locations:** Road back to Kordai; Kordai Forward Operations Base
 
@@ -14,7 +15,7 @@ End Episode One with a new piece of evidence that raises the stakes without conf
 - At 18:22, a live transmission is received on the convoy's assigned channel while the Sentinels are returning.
 - The message includes: “We received your message” and “Do not trust the movement record.” The first phrase is a deliberate unresolved clue because no outgoing message from Kordai or the Sentinels is established in Episode One.
 - The assigned channel confirms the channel used, not the sender's identity or location.
-- The 18:22 event is a live reception, not the separate undated audio file heard at Dabira. Vehicle 01 receives the transmission. Ibrahim asks Vehicle 02 over the inter-vehicle radio whether it copied the call; Tamuno confirms clear reception and states that Vehicle 02's receiver captured it. Both vehicle recordings are preserved separately. At Kordai, the team compares the two vehicle captures with the preserved base reception file before any enhancement or export.
+- The 18:22 event is a live reception, not the separate undated audio file heard at Dabira. Vehicle 01 receives the transmission. Ibrahim asks Vehicle 02 over the inter-vehicle radio whether it copied the call; Tamuno confirms clear reception and states that Vehicle 02's receiver captured it. Both vehicle recordings are preserved separately.
 - At 19:05, the team compares the original Vehicle 01 and Vehicle 02 captures with the preserved base reception file. The three originals are compared before any enhancement or export.
 - At 19:18, Kordai receives a brief unidentified signal with no intelligible words.
 - Preserve the original 18:42 route-verification recording, the separate undated warning file, the live 18:22 transmission and the 19:18 brief signal as four distinct events.
