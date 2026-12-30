@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.11
+### Complete Screenplay Draft – Version 1.12
 
 **Status:** Revised working draft V1.12. This pass sharpens the time-gap clue, removes the unnecessary Kordai-Meruba distance explanation, and uses Tamuno's communications unit for the warning playback to match the approved transition images. Scene 10 removes a repeated discussion of whether the warning is connected to the amended route. Prepared for read-through review; not locked.
 
