@@ -2,19 +2,21 @@
 
 **Scene:** Two Different Accounts  
 **Screenplay source:** Complete Screenplay Draft V1.13  
-**Overall status:** Chunk 01 uploaded; awaiting listening approval
+**Overall status:** Chunk 01 approved; Chunk 02 prepared
 
 ## Chunk status
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
-| 01 | `E01_S03_READTHROUGH_CHUNK_01_V01.mp3` | 39 sec (user-reported) | Uploaded; awaiting listening approval |
+| 01 | `E01_S03_READTHROUGH_CHUNK_01_V01.mp3` | 39 sec | Uploaded and approved; no repeated phrases reported |
+| 02 | `E01_S03_READTHROUGH_CHUNK_02_V01.mp3` | Pending | Prepared for generation |
 
 ## Voice continuity
 
 - The unidentified second speaker in the 18:42 route-verification recording uses the existing VO voice selected by the user, instead of the SDF Duty Officer voice.
 - This is a production voice reuse, not a story identity reveal. The speaker remains unidentified.
-- Performance tags were removed from the submitted text for this generation. The recording is intended to remain clean; radio treatment belongs in post-production on a duplicate.
+- Chunk 01 was generated without performance tags. User confirmed no repeated phrases.
+- For subsequent chunks, concise inline performance tags will be retained where useful, with a careful pre-generation audit for duplicate dialogue and tag placement.
 - The Dabira warning voice remains a separate role and continues to reuse the existing radio VO as previously agreed.
 
 ## Workflow
