@@ -3,7 +3,7 @@
 **Scene:** What We Know  
 **Screenplay source:** Complete Screenplay V1.14  
 **Output filename:** `E01_S04_READTHROUGH_CHUNK_02_V01.mp3`  
-**Status:** MP3 uploaded to GitHub; duration verified; awaiting listening review
+**Status:** Uploaded, listened to and approved by the user
 
 ## Voice assignments
 
@@ -53,4 +53,4 @@ We know enough to prepare. We do not know enough to explain what happened. Keep 
 - Uploaded file verified in this folder on GitHub: `E01_S04_READTHROUGH_CHUNK_02_V01.mp3`.
 - File size: 753,381 bytes.
 - Duration calculated from MP3 frame headers: approximately 46.03 seconds (1,762 frames; full file parsed).
-- Listening review remains pending. Do not mark approved until the user confirms dialogue accuracy, repetition, speaker transitions and delivery.
+- **Review status:** User confirmed the recording is approved. Dialogue accuracy, repetition, speaker transitions and delivery passed the user's review.
