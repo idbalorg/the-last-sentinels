@@ -1,0 +1,34 @@
+# Episode 1, Scene 7 — Read-Through Log
+
+**Scene:** The Road to Kordai  
+**Screenplay source:** Complete Screenplay V1.14  
+**Overall status:** In progress; Chunk 01 prepared, not yet generated.
+
+## Chunk status
+
+| Chunk | Coverage | Output filename | Duration | Status |
+|---|---|---|---:|---|
+| 01 | Vehicle 01 radio check and road conversation | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | Pending | Prepared; awaiting generation |
+| 02 | Vehicle 02 conversation | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | Pending | Not yet prepared |
+| 03 | Roadside observation and Kordai arrival exchange | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Pending | Not yet prepared |
+
+## Voice continuity
+
+- Ibrahim Danjuma: `yP3RlBtqaQVte5ll6BD4`
+- Chukwudi Okafor: `dc7m1W7nUwsQVc0mUx8I`
+- Zainab Bello: `RKURfuL1ZTzCFuytQfFw`
+- Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
+- Musa Gambo: `QzgNa8Mw4kA1WeoR8I87`
+- Tamuno Briggs: `0eRpiH2DPOV603UHAMpI`
+
+## Workflow
+
+1. Prepare each chunk from the exact dialogue in Complete Screenplay V1.14.
+2. Use concise performance tags where useful; tags are not spoken.
+3. Generate a clean read-through without radio effects.
+4. Upload the MP3 to its matching Chunk folder.
+5. Verify the uploaded file, size, technical properties and actual duration.
+6. User listens and approves before the next chunk is prepared.
+7. Diagnose any unexpected repeated or extra lines against the exact submitted dialogue before considering regeneration.
+8. Add radio processing later to a duplicate, preserving the clean read-through.
+
