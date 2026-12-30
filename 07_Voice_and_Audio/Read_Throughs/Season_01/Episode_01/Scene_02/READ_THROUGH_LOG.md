@@ -10,7 +10,7 @@
 | Chunk | Output file | Duration | Status |
 |---|---|---:|---|
 | 01 | `E01_S02_READTHROUGH_CHUNK_01_V01.mp3` | 35 sec | Approved by user |
-| 02 | `E01_S02_READTHROUGH_CHUNK_02_V01.mp3` | 16 sec | Uploaded to GitHub; awaiting user review |
+| 02 | `E01_S02_READTHROUGH_CHUNK_02_V01.mp3` | 16 sec | Approved by user |
 
 ## Continuity and audio notes
 
@@ -21,4 +21,4 @@
 
 ## Next step
 
-Review Chunk 02 for voice identity, delivery, intelligibility and whether the operator sounds convincingly radio-transmitted. Record approval or any specific correction before preparing the next chunk.
+Chunk 02 approved. The user confirmed the delivery sounded good and natural. Continue with Chunk 03.
