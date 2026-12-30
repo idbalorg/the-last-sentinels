@@ -398,3 +398,41 @@ Changes made:
 **Still open:** Scene 7 vehicle seating and Shots B/C/D need visual correction/review; the duplicate patrol-leader notes naming Haruna Sule still need to be retired in favour of Nura Adamu. The storyboard has not been synchronised to V1.12. These items do not prevent recording Scenes 9 and 10 from the complete screenplay once the user approves the wording, but they remain required before Episode One is locked.
 
 **Next step after approval:** Record Scenes 9 and 10 from V1.12, then assess the actual read-through before making further dialogue revisions. Do not continue document-only polishing unless the recording reveals a specific problem.
+
+
+---
+
+## 12. Latest production-control checkpoint — 30 December 2026
+
+**Current screenplay authority:** Complete Screenplay Draft V1.13. This supersedes the older V1.12 read-through-candidate references in the historical sections above. V1.13 remains a working draft and is not production-locked.
+
+### Confirmed current decisions
+
+- The Unity Relief Convoy is a civilian-led humanitarian relief convoy with an SDF escort; it is not a military convoy.
+- The convoy comprises four vehicles and eleven personnel.
+- Scene 7 seating: Vehicle 01 — Chukwudi driving, Ibrahim front passenger, Musa rear. Vehicle 02 — Tamuno driving, Tunde front passenger, Zainab rear.
+- Scene 7 Shot 7.4 must not stage Musa and Zainab face-to-face or in the same vehicle. The screenplay contains no direct Musa/Zainab exchange in that scene.
+- The separate warning audio first plays at the end of Scene 9 through the speaker on Tamuno's handheld communications unit. Scene 10 continues without replay.
+- The 18:42 route-verification second voice, the Dabira warning voice and the later unknown caller remain distinct unless a future story decision establishes a connection.
+
+### Documentation changes made in this checkpoint
+
+- Episode One README updated to identify V1.13 as the sole dialogue authority and to warn that individual scene files have not all been verified against it.
+- Story Bible V2 and Season One Master Episode Outline updated to describe the civilian-led relief convoy with SDF escort.
+- Scene 7 README corrected for the established vehicle seating and Shot 7.4 blocking.
+- Scene 9 and Scene 10 READMEs corrected to identify Tamuno's handheld communications unit, not a tablet, as the warning playback device.
+
+### Still open before Episode One can be locked
+
+1. Audit all individual scene files and scene READMEs against complete screenplay V1.13; do not assume they are aligned because older documentation says so.
+2. Inspect Scene 7 Shots B, C and D at full resolution against the established vehicle seating. Replace only confirmed contradictory images; preserve approved work otherwise.
+3. Verify all remaining patrol-leader references use Staff Sergeant Nura Adamu and mark older Haruna Sule references as superseded where they refer to the same role.
+4. Audit Scene 8 Shot C and the relevant patrol-location coverage against the approved Nura appearance and the fact that the patrol leader is at Dabira, not Kordai.
+5. Compare approved Scene 1 and Scene 2 audio/dialogue with V1.13. Record material differences; do not regenerate unless a mismatch affects story, continuity or comprehension.
+6. Confirm the current source screenplay version for every approved scene audio log.
+7. Resolve remaining Scene 11 vehicle-radio relay and report-room continuity checks without reopening approved images unless a real contradiction is demonstrated.
+8. Continue timing scenes before deciding whether the episode runtime target should change. Do not pad or cut solely to hit a number.
+
+### Production gate
+
+No new audio generation should begin from an unverified or outdated scene document. For each next chunk, use the complete screenplay V1.13, compare the exact dialogue, confirm voice IDs and tags, then generate. After upload, verify the file on GitHub, record duration and review outcome, and update the README and scene log. A scene is complete only after its approved chunks have been assembled and the user has reviewed the complete export.
