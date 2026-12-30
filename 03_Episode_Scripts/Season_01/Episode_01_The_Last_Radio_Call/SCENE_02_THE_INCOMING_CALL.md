@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 2 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 2: The Incoming Call
 **Location:** SSOG Operational Facility, Nambara  
@@ -9,107 +11,68 @@
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The six Sentinels enter. A large digital display shows northern Aderia. An SDF DUTY OFFICER stands beside the main console.
+The six Sentinels enter. A large display shows northern Aderia. An SDF DUTY OFFICER waits beside the console.
 
-**IBRAHIM:** What have we got?
+**IBRAHIM:** Give us the confirmed facts.
 
-**DUTY OFFICER:** An emergency transmission from Unity Relief Convoy V-D/17 came in at 18:42 yesterday evening. The convoy had departed Kordai at 13:20 and was travelling towards Meruba. It missed its next scheduled check-in at 06:00 this morning.
+**DUTY OFFICER:** Unity Relief Convoy V-D/17 left Kordai yesterday at 13:20, bound for Meruba. Four vehicles. The regional station received an incomplete route-verification transmission at 18:42. The convoy missed its scheduled 06:00 check-in. Regional Command alerted the SSOG at 06:20.
 
-**CHUKWUDI:** How long have they been overdue?
+**CHUKWUDI:** Any contact since the transmission?
 
-**DUTY OFFICER:** The control station raised the alert at 06:20 after the 06:00 check-in was missed. No contact has been confirmed since the emergency transmission.
+**DUTY OFFICER:** None confirmed.
 
-**IBRAHIM:** How many vehicles?
+**ZAINAB:** Where was the convoy last confirmed?
 
-**DUTY OFFICER:** The movement record lists four vehicles: three carrying relief supplies and one escort vehicle. The passenger and driver list is still being verified.
+The officer marks Dabira Junction on the map.
 
-Zainab studies the map.
+**DUTY OFFICER:** On the Veyara-Darsen corridor. That is the last position in the movement record, not a confirmed stopping point.
 
-**ZAINAB:** Who authorised the movement?
-
-**DUTY OFFICER:** The regional logistics command. The convoy was cleared for the usual route.
-
-**ZAINAB:** And their last confirmed position?
-
-The officer points to the map.
-
-**DUTY OFFICER:** Here. Along the Veyara-Darsen corridor.
-
-**IBRAHIM:** Play the transmission.
+**IBRAHIM:** Play the recording.
 
 Static fills the room.
 
-**CONVOY RADIO OPERATOR (V.O.):** Kordai Control, this is Unity Relief Convoy V-D/17. Our movement sheet shows an amended route instruction. We need confirmation before we proceed—
+**CONVOY RADIO OPERATOR (V.O.):** Kordai Control, Unity Relief Convoy V-D/17. Our movement sheet shows an amended route instruction. We need confirmation before we proceed—
 
-The signal breaks. A faint voice returns.
+The signal breaks.
 
 **CONVOY RADIO OPERATOR (V.O.):** The amended route does not match the plan we were briefed on. Please confirm—
 
-Static. Silence.
+Silence.
 
-**TUNDE:** Did they sound injured? Was anyone asking for help?
+**TUNDE:** Do we know if anyone is hurt?
 
-**DUTY OFFICER:** The recording doesn't tell us, sir.
+**DUTY OFFICER:** No casualty report or medical request has been received.
 
-**DUTY OFFICER:** That's the complete transmission received by the regional station.
+Tamuno steps closer to the console.
 
-**CHUKWUDI:** Did they acknowledge the change in instructions before leaving?
+**TAMUNO:** I want the raw recording. Not an enhanced export.
 
-**DUTY OFFICER:** We haven't confirmed that.
+**DUTY OFFICER:** This is the file sent to us.
 
-**ZAINAB:** Who sent the instruction?
+**TAMUNO:** Then let me check its properties and listen to the original data.
 
-**DUTY OFFICER:** That is still being checked.
-
-Tamuno steps closer.
-
-**TAMUNO:** Can I hear it again?
-
-The officer replays it.
-
-**TAMUNO:** Don't play the enhanced version. I want the original recording.
-
-**DUTY OFFICER:** This is the recording we received.
-
-**TAMUNO:** I mean the raw audio. No filtering, no noise reduction. Let me hear what actually came through.
-
-The officer looks to Ibrahim. Ibrahim nods.
-
-**IBRAHIM:** Give him access.
-
-Tamuno connects his workstation.
+Ibrahim nods. Tamuno connects his workstation and studies the waveform.
 
 **MUSA:** Could be a damaged radio.
 
-**ZAINAB:** Could be. But the message about changing the route is important.
+**ZAINAB:** It could. But the route instruction is the part we need to understand.
 
-**CHUKWUDI:** Especially if the change didn't come through the proper channel.
+**IBRAHIM:** Tamuno, check the recording. Chukwudi, get the movement record. We need to know what the convoy was told, not what someone later says it was told.
 
-**IBRAHIM:** We don't know that yet. Keep the possibilities open. First, establish exactly what was said and when.
+Tamuno isolates a section of audio. His expression changes.
 
-He turns to Tamuno.
+**TAMUNO:** There's another voice underneath the interference.
 
-**IBRAHIM:** Can you recover anything useful from that recording?
+**IBRAHIM:** Can you make it out?
 
-**TAMUNO:** I'll see what I can get.
-
-Tamuno studies the waveform.
-
-**TAMUNO:** There's something else here.
-
-Everyone turns.
-
-**IBRAHIM:** What?
-
-**TAMUNO:** Let me check it first.
+**TAMUNO:** Not yet. Give me a moment.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 2
 
 ### Production notes
-- Keep the operations room functional, not overly futuristic.
-- Show the fictional Aderian map.
-- The radio transmission should sound distressed, interrupted and difficult to understand.
-- Do not show the convoy yet. Let the audience imagine what happened.
-- End on Tamuno's discovery.
+- Keep the operations room practical and functional.
+- The route-verification transmission is concerning but does not establish an attack or a request for rescue.
+- Show Tamuno working from the original audio. Do not depict magical or instant audio recovery.
+- End on the discovery of the second voice.
