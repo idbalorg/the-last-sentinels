@@ -227,7 +227,7 @@ Chukwudi opens the movement record.
 
 **IBRAHIM:** Is the approval attached?
 
-**CHUKWUDI:** No. The destination field is blank, and the supporting approval is missing.
+**CHUKWUDI:** No. The amended route is plotted, but the destination field is blank and the supporting approval is missing.
 
 **TUNDE:** They questioned the route, got told to proceed, and now nobody can find them.
 
