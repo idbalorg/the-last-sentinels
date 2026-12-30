@@ -58,4 +58,4 @@ Do not delete the V03 files or overwrite the V02 files. Preserve both versions f
 
 ## Remaining approved exterior coverage
 
-Retain the approved exterior shots 7A, 7E and 7F. Shot 7E has now been explicitly reviewed and approved by the user (30 December 2026). Do not regenerate approved Scene 7 images unless a new, specific continuity issue is identified.
+Retain the approved exterior shots 7A, 7E and 7F. Shot 7E and Shot 7F have both been explicitly reviewed and approved by the user (30 December 2026). Shot 7F — Kordai arrival — passes the location, vehicle design/order, forward-base setting, military-detail, continuity, story-accuracy and visual-quality checks. Do not regenerate approved Scene 7 images unless a new, specific continuity issue is identified.
