@@ -2,7 +2,7 @@
 
 **Scene:** What We Know  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Both chunks approved; Scene 4 read-through complete
+**Overall status:** Both chunks and assembled complete read-through uploaded and approved
 
 ## Chunk status
 
@@ -60,3 +60,12 @@ The user confirmed that Chunk 02 was checked and approved. Dialogue accuracy, re
 ## Scene 4 completion
 
 Both Scene 4 read-through chunks are uploaded and user-approved. Combined recorded duration: approximately 1 minute 26.39 seconds. Scene 4 read-through is complete.
+
+
+## Complete read-through upload and approval — 30 December 2026
+
+- The assembled Scene 4 read-through is uploaded in this parent folder as `E01_S04_COMPLETE_READTHROUGH_V01.MOV`.
+- GitHub verification: file present on `main`; size 3,349,344 bytes.
+- The user confirmed the assembled read-through was reviewed and approved.
+- The assembled asset is a MOV file, not an MP3. Duration has not been independently verified here and is therefore not recorded.
+- Scene 4 is complete: both individual audio chunks and the assembled read-through are uploaded and user-approved.
