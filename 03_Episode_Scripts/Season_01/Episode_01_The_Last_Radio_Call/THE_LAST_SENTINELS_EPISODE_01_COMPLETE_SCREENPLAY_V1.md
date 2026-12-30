@@ -711,7 +711,7 @@ Musa looks towards the narrow secondary road.
 
 **MUSA:** This road leads towards the smaller settlements.
 
-**ZAINAB:** It isn't the amended route. That branch is about an hour beyond here.
+**ZAINAB:** That's not the amended route.
 
 **CHUKWUDI:** That branch is an hour from here. They checked in at 15:35.
 
