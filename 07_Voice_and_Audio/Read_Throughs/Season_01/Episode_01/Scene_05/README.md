@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 5 — The Commander's Decision  
 **Location/time:** SSOG Operations Room, Nambara; Day Two, 07:20  
-**Status:** Both chunks uploaded and user-approved; complete Scene 5 assembly is next.
+**Status:** Both chunks uploaded and user-approved. Complete assembled read-through uploaded and user-reviewed; final approval pending.
 
 ## Source and continuity
 
@@ -27,7 +27,15 @@ The Regional Commander is a separate voice role from Captain Adebisi and the SDF
 
 Chunk 01 is stored in the [Chunk 01 folder](https://github.com/idbalorg/the-last-sentinels/tree/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_05/Chunk_01). Its MP3 file is present on the main branch and its frame duration has been verified.
 
-Chunk 02 dialogue, inline performance tags and voice assignments are documented in the [Chunk 02 README](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_05/Chunk_02/README.md). The MP3 is uploaded, its 38.84-second duration is verified, and the user has approved it. Both chunks are approved; complete Scene 5 assembly is next.
+Chunk 02 dialogue, inline performance tags and voice assignments are documented in the [Chunk 02 README](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_05/Chunk_02/README.md). The MP3 is uploaded, its 38.84-second duration is verified, and the user has approved it. Both chunks are approved. The complete assembled read-through has now been uploaded and reviewed by the user; explicit final approval is pending.
+
+## Complete assembled read-through
+
+- File: `E01_S05_COMPLETE_READTHROUGH_V01.MOV`
+- GitHub path: this parent Scene 5 folder.
+- File size: 3,285,978 bytes.
+- Container duration verified from the MOV movie header: **84.684 seconds (1:24.684)**.
+- The user confirmed the assembled read-through was generated, reviewed and uploaded. Final approval of the assembled file is still pending.
 
 ## Approved voice assignments required
 
@@ -47,7 +55,7 @@ Chunk 02 dialogue, inline performance tags and voice assignments are documented 
 - Regional Commander voice selection: existing ElevenLabs library voice `ideEOMYLgcyF9rr94ycz`; no additional voice-design slot was used.
 - Prepare and verify each chunk README before generating its audio.
 - After upload, verify the MP3 file and duration. The user must listen and approve each chunk before the next chunk is treated as approved.
-- Assemble the approved chunks into a complete Scene 5 read-through, upload it to this parent folder, then update this log and the Season One Continuity Tracker.
+- After both chunks are approved, assemble the complete Scene 5 read-through, upload it to this parent folder, verify the file and duration, and obtain the user's final review and approval.
 
 ## Links
 
