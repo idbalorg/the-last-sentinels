@@ -2,7 +2,7 @@
 
 **Scene:** The Commander's Decision  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Both chunks uploaded, duration-verified and approved by the user; complete Scene 5 assembly is next.
+**Overall status:** Both chunks uploaded, duration-verified and approved. Complete assembled read-through uploaded and reviewed by the user; final approval pending.
 
 ## Chunk status
 
@@ -33,7 +33,8 @@
 4. Chunk 02 dialogue, voice assignments and README prepared and verified against Complete Screenplay V1.14.
 5. Chunk 02 generated, uploaded, duration-verified and approved by the user.
 6. Assemble the approved chunks into the complete Scene 5 read-through and upload it to this parent folder.
-7. Update this log and the Season One Continuity Tracker after each confirmed milestone.
+7. Verify the assembled file and duration, then obtain the user's final approval.
+8. Update this log and the Season One Continuity Tracker after each confirmed milestone.
 
 ## Chunk 01 file verification
 
@@ -57,3 +58,13 @@ Performance tags are production guidance, not spoken words. Preserve the exact s
 ## Approval confirmation
 
 The user has listened to and approved Chunk 02. Both Scene 5 chunks are now approved. Their verified durations total approximately 1 minute 24.63 seconds. The complete Scene 5 read-through assembly is the next production step; the assembled file has not yet been created or uploaded.
+
+
+## Complete assembled read-through
+
+- Filename: `E01_S05_COMPLETE_READTHROUGH_V01.MOV`.
+- GitHub path: Scene 5 parent folder.
+- File size: 3,285,978 bytes.
+- MOV movie-header duration: **84.684 seconds (1:24.684)**.
+- The user confirmed the assembled file was generated, reviewed and uploaded.
+- Status: uploaded and user-reviewed; explicit final approval remains pending.
