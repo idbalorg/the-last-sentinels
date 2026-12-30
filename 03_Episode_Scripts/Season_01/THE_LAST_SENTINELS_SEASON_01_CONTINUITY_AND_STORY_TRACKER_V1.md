@@ -401,7 +401,7 @@ Do not mark an item CONFIRMED or LOCKED simply because it appears in a draft. It
 - Scene 9 and Scene 10 READMEs now identify the handheld communications unit as the playback device.
 
 ### Open checks before Episode One lock
-1. Review Scene 7 Shots B, C and D at full resolution against the established seating allocation. Do not regenerate unless a material mismatch is confirmed.
+1. Replace Scene 7 Shots B, C and D. Direct visual inspection confirmed all three contradict the established seating allocation. Preserve exterior Shots A, E and F.
 2. Review Scene 8 Shot 8.3's actual image to determine whether it depicts Nura at Kordai or can be used as generic/Adebisi-led report coverage. Remove or replace only if the frame contradicts the scene.
 3. Compare all individual scene files and storyboard READMEs with screenplay V1.13; the master screenplay remains the dialogue authority.
 4. Audit approved Scene 1 and Scene 2 audio/dialogue against V1.13. Record material differences and preserve takes unless a mismatch affects story, continuity or comprehension.
@@ -410,3 +410,13 @@ Do not mark an item CONFIRMED or LOCKED simply because it appears in a draft. It
 7. Recalculate runtime from assembled scenes against the agreed guide: Episode One approximately 22–25 minutes; Episodes Two onward generally 15–20 minutes. Pacing takes priority.
 
 Do not mark any of these open checks complete until the relevant source image, script, audio or repository record has been inspected.
+
+
+### 17.1 Scene 7 image audit result — 30 December 2026
+
+Direct inspection confirmed three blocking mismatches:
+- Shot B shows Ibrahim and Chukwudi together on the rear bench; Chukwudi must drive and Ibrahim must sit front passenger.
+- Shot C shows Tamuno and Tunde together on the rear bench; Tamuno must drive and Tunde must sit front passenger.
+- Shot D shows Musa and Zainab together in one vehicle; they are assigned to separate vehicles.
+
+Replace only these three images. Shots A, E and F remain approved and should be preserved. The screenplay seating is correct and must not be changed to accommodate the images.
