@@ -20,11 +20,22 @@ Show the long journey to Kordai and give the team room for restrained character 
 
 ## Planned visual coverage
 1. **Shot 7.1 — Highway master:** Wide exterior of both SDF vehicles travelling along a northern Aderian highway. Establish a reusable road plate and vehicle continuity.
-2. **Shot 7.2 — Vehicle 01 interior:** Chukwudi drives, Ibrahim sits in the front passenger seat and Musa sits in the rear. Cover Ibrahim's route questions, Chukwudi's response and Musa's observations of the changing approach to Kordai.
-3. **Shot 7.3 — Vehicle 02 interior:** Tamuno drives, Tunde sits in the front passenger seat and Zainab sits in the rear. Cover the communications check, Tunde's missed call, and the discussion about the unclear second voice.
-4. **Shot 7.4 — Vehicle-interior continuity coverage:** If a separate shot is needed, use a close-up or reaction within one of the two established vehicles. Do not stage Musa and Zainab face-to-face or imply that they occupy the same vehicle. Their Scene 7 dialogue does not include a direct exchange.
+2. **Shot 7.2 — Vehicle 01 interior:** Chukwudi drives, Ibrahim sits in the front passenger seat and Musa sits in the rear. Cover Ibrahim's route questions, Chukwudi's response and Musa's observations of the changing approach to Kordai. **Existing Shot B is confirmed incorrect:** it places Ibrahim and Chukwudi together on the rear bench. Replace it with the correct seating.
+3. **Shot 7.3 — Vehicle 02 interior:** Tamuno drives, Tunde sits in the front passenger seat and Zainab sits in the rear. Cover the communications check, Tunde's missed call, and the discussion about the unclear second voice. **Existing Shot C is confirmed incorrect:** it places Tamuno and Tunde together on the rear bench. Replace it with the correct seating.
+4. **Shot 7.4 — Vehicle-interior continuity coverage:** Use a close-up or reaction within one of the two established vehicles, or separate coverage from each vehicle. Do not stage Musa and Zainab face-to-face or imply that they occupy the same vehicle. Their Scene 7 dialogue does not include a direct exchange. **Existing Shot D is confirmed incorrect:** it places Musa and Zainab together in one vehicle. Replace it with separate, correctly seated coverage.
 5. **Shot 7.5 — Roadside pause:** A brief safe pause caused by a minor road delay or obstruction. No attack or new threat.
 6. **Shot 7.6 — Kordai arrival:** Exterior establishing view of Kordai and the vehicles approaching the forward base.
 
 ## Production approach
 This scene should be assembled from a small number of reusable stills, one short vehicle movement clip if useful, and separately recorded dialogue. Do not generate a continuous six-hour journey. Avoid unnecessary AI video generation.
+
+
+## Visual audit — 30 December 2026
+
+The existing Scene 7 images were inspected against the screenplay seating allocation. All three interior images B, C and D contradict the established vehicle blocking and require targeted replacement:
+
+- **B — Ibrahim/Chukwudi movement plan:** both are shown on the rear bench, but Chukwudi must be driving and Ibrahim must be in the front passenger seat.
+- **C — Tamuno/Tunde:** both are shown on the rear bench, but Tamuno must be driving and Tunde must be in the front passenger seat.
+- **D — Musa/Zainab:** both are shown together in one vehicle, but Musa and Zainab travel in separate vehicles.
+
+Keep the approved exterior road, roadside pause and Kordai arrival images. Do not regenerate them for this seating correction. Replace only B, C and D, then review the three replacements as a continuous sequence before approval.
