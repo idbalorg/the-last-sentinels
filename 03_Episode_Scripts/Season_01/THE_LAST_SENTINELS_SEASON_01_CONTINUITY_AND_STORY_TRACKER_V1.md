@@ -516,3 +516,10 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - `E01_S04_READTHROUGH_CHUNK_02_V01.mp3` was found in the correct Chunk 02 GitHub folder on the main branch.
 - File size: 753,381 bytes. MP3 frame-header duration: approximately 46.03 seconds (1,762 frames; full file parsed).
 - Chunk 02 is uploaded and duration-verified. Listening review and user approval remain pending; do not close Scene 4 until confirmed.
+
+
+### 17.14 Scene 4 Chunk 02 approval and read-through completion — 30 December 2026
+
+- The user confirmed Scene 4 Chunk 02 was checked and approved. Dialogue accuracy, repetition, speaker transitions and voice delivery passed review.
+- Chunk 02 remains `E01_S04_READTHROUGH_CHUNK_02_V01.mp3`, approximately 46.03 seconds.
+- Both Scene 4 read-through chunks are now uploaded and approved. Combined duration is approximately 1:26.39. Scene 4 read-through is complete.
