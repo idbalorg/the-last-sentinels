@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 9 — The Last Known Point  
 **Location/time:** Dabira Junction, Veyara-Darsen corridor; Day Two, 16:20–16:50  
-**Status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Staff Sergeant Nura Adamu's voice approved by the user on 30 December 2026.
+**Status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Chunk 02 is prepared for generation following user approval of the roadside man's voice on 30 December 2026.
 
 ## Scene purpose and continuity
 
@@ -17,7 +17,7 @@ Continuity controls:
 - The civilian witness must remain uncertain. Do not give him a confident identification of the convoy or its route.
 - The secondary road is recorded as a separate, unverified lead. Ibrahim does not authorise the team to investigate it.
 - The separate warning audio reached Kordai at 16:38. That is receipt time, not original recording time. Adebisi forwards it to the team at approximately 16:50.
-- The warning is first played through Tamuno's communications unit speaker at the end of Scene 9. Scene 10 continues immediately from the static; do not add a second playback.
+- The warning is first played through Tamuno's communications unit speaker at the end of Scene 9. Scene 10 continues immediately, without a second playback.
 - Reuse the existing approved radio VO voice for the unidentified warning speaker. Do not create a new voice design.
 - Do not add narration, sound effects, scene headings or stage directions to clean dialogue read-throughs.
 
@@ -26,9 +26,7 @@ Continuity controls:
 | Chunk | Coverage | Status |
 |---|---|---|
 | 01 | Arrival at Dabira through the patrol briefing and timing discussion, ending with Ibrahim's “That's what we report.” | Generated, uploaded, technically verified and user-approved (30 December 2026) |
-| 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Pending roadside man voice generation and approval |
-
-Chunk 02 depends on the roadside man's voice design, which is still awaiting generation and listening approval. Do not assign a voice ID until the user supplies it and approves the voice.
+| 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Prepared for generation; roadside man's voice approved by user (30 December 2026) |
 
 ## Approved voice assignments
 
@@ -39,8 +37,9 @@ Chunk 02 depends on the roadside man's voice design, which is still awaiting gen
 - Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
 - Tamuno Briggs: `0eRpiH2DPOV603UHAMpI`
 - Staff Sergeant Nura Adamu: `kZxC5lZrvw9RLywfoCVj` (approved by user)
+- Roadside man: `yFdhLvTFDaKiPJV4dWU0` (approved by user, 30 December 2026)
 - Captain Adebisi: `rM18b6qcrnwCUkOad7FU`
-- Unknown warning voice: reuse existing approved radio VO; no new ID.
+- Unknown warning voice: reuse the existing approved radio VO; no new ID or voice design.
 
 ## Chunk 01 audio verification
 
