@@ -2,13 +2,13 @@
 
 **Scene:** Forward Base  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Preparation in progress; no audio generated or approved yet.
+**Overall status:** Chunk 01 generated, uploaded and technically verified; awaiting user listening approval.
 
 ## Chunk status
 
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
-| 01 | Arrival, Adebisi introduction, patrol update and first movement-map briefing | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | — | Prepared; awaiting generation |
+| 01 | Arrival, Adebisi introduction, patrol update and first movement-map briefing | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | 52.846 sec | Technical verification passed; user approval pending |
 | 02 | Original-file check, outstanding records, passenger list and limited-assessment approval | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | — | Planned; prepare after Chunk 01 approval |
 
 ## Voice continuity
@@ -38,6 +38,13 @@
 6. User listens and approves before the next chunk is prepared.
 7. Diagnose unexpected repeated or extra lines against the submitted dialogue before considering regeneration.
 8. Add radio processing later to a duplicate, preserving the clean master.
+
+## Chunk 01 technical verification
+
+- File size: 862,468 bytes.
+- Duration: 52.846 seconds (2,023 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).
+- GitHub blob SHA: `0e87fce681811da0f8d5919b718774c09f3f4782`.
+- Technical verification passed; user listening approval pending.
 
 ## Source
 
