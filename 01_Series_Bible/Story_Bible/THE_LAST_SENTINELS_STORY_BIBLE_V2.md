@@ -9,7 +9,7 @@
 ## 1. Series identity
 
 **Logline**  
-In the fictional Republic of Aderia, a close-knit six-person special operations unit is sent to investigate a missing military convoy. What begins as a search becomes an investigation into a network of corruption involving political figures, powerful commercial interests and compromised personnel within the security establishment. The six soldiers must uncover the truth while protecting civilians, maintaining their principles and carrying the personal cost of service.
+In the fictional Republic of Aderia, a close-knit six-person special operations unit is sent to investigate a missing civilian-led humanitarian relief convoy travelling with a Sentinel Defence Force (SDF) escort. What begins as a search becomes an investigation into a network of corruption involving political figures, powerful commercial interests and compromised personnel within the security establishment. The six soldiers must uncover the truth while protecting civilians, maintaining their principles and carrying the personal cost of service.
 
 **Premise**  
 The Last Sentinels is a character-led military drama. Its action and suspense come from the team's missions, difficult decisions and the consequences of institutional failure. The series also follows the lives waiting beyond the military compound: spouses, children, parents and communities affected by insecurity.
@@ -60,7 +60,7 @@ The six roles are:
 
 ## 6. Central conflict
 
-Season One begins with the disappearance of a military convoy along a remote corridor in northern Aderia, between the Veyara and Darsen regions.
+Season One begins with the disappearance of the Unity Relief Convoy, a civilian-led humanitarian relief convoy with an SDF escort, along the Veyara-Darsen corridor in northern Aderia.
 
 The SSOG is tasked with establishing what happened, locating the missing personnel and determining whether the disappearance was an isolated incident or part of a larger pattern.
 
@@ -153,3 +153,7 @@ When documents conflict, flag the conflict and resolve it before producing depen
 
 ---
 **Document note:** This repository edition consolidates the approved working decisions and original series framework. It is a reconstructed master reference, not a verbatim export of the earlier writing-block draft.
+
+## Canon clarification — convoy identity (30 December 2026)
+
+The missing Unity Relief Convoy is civilian-led and carries humanitarian relief supplies. It travels with an SDF escort. It is not a military convoy or a military logistics operation. The working Episode One canon is four vehicles and eleven personnel. This clarification supersedes any older wording elsewhere in this document that describes the convoy itself as military.
