@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 8 — Forward Base  
 **Location/time:** SDF Kordai Forward Operations Base, Veyara Region; Day Two, 13:30–14:15  
-**Status:** Chunk 01 generated, uploaded and technically verified; awaiting user listening approval.
+**Status:** Chunk 01 approved by the user; Chunk 02 prepared and awaiting generation.
 
 ## Scene purpose and continuity
 
@@ -20,12 +20,12 @@ Continuity requirements:
 - Keep the amended route branch distinct from the later diversion branch and from the narrow secondary road at Dabira.
 - Do not add narration, sound effects, scene headings or stage directions to the clean dialogue read-through.
 
-## Planned read-through chunks
+## Read-through chunks
 
 | Chunk | Coverage | Output filename | Status |
 |---|---|---|---|
-| 01 | Arrival, introduction to Adebisi, initial patrol update and first movement-map briefing, through Adebisi's explanation that the regional station had the original recording overnight. | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | Technically verified; awaiting user listening approval |
-| 02 | Original-file check, outstanding records, passenger list, limited-assessment request and approval, ending with Ibrahim's “We'll keep to that scope.” | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | Planned; prepare after Chunk 01 approval |
+| 01 | Arrival, introduction to Adebisi, initial patrol update and first movement-map briefing, through Adebisi's explanation that the regional station had the original recording overnight. | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | Approved by user |
+| 02 | Original-file check, outstanding records, passenger list, limited-assessment request and approval, ending with Ibrahim's “We'll keep to that scope.” | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | Prepared; awaiting generation |
 
 ## Voice assignments
 
@@ -45,13 +45,14 @@ Continuity requirements:
 - Obtain the user's listening approval before preparing the next chunk.
 - If ElevenLabs produces repeated or extra words, compare the audio against the exact submitted text and diagnose the affected passage before considering regeneration. Do not regenerate a whole chunk by default.
 
-## Chunk 01 technical verification
+## Chunk 01 technical verification and approval
 
+- File: `E01_S08_READTHROUGH_CHUNK_01_V01.mp3`
 - File size: 862,468 bytes.
 - Duration: 52.846 seconds (2,023 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).
 - GitHub blob SHA: `0e87fce681811da0f8d5919b718774c09f3f4782`.
 - All bytes parsed into complete frames. Technical verification passed.
-- User listening approval remains pending.
+- User confirmed all checks and approved Chunk 01 on 30 December 2026.
 
 ## Source
 
