@@ -68,7 +68,7 @@ This document is the single source of truth for ElevenLabs character voice casti
 
 > A Nigerian male voice in his mid-forties, with authentic Nigerian English pronunciation and a natural South-Western Nigerian influence. Medium-low pitch, firm resonance and a slightly weightier tone. Experienced, confident and practical, with the calm authority of a military base commander. Speaks clearly and deliberately, but with a more conversational and locally grounded rhythm than a senior special operations commander. Professional and direct, capable of showing concern or urgency without raising his voice unnecessarily. Avoid deep theatrical bass, aggressive delivery, exaggerated Yoruba accent, robotic speech or news-presenter style. Keep the voice realistic, distinctly Nigerian and believable.
 
-## New voice designs for Episode One Scenes 9–10
+## Additional voice designs for Episode One
 
 These three roles require fresh voice designs. The prompts below are starting points for ElevenLabs Voice Design. Generate clean, unprocessed voices first. Do not add radio/static effects in the voice design itself.
 
