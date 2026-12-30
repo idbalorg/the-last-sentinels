@@ -2,7 +2,7 @@
 
 **Scene:** Two Different Accounts  
 **Screenplay source:** Complete Screenplay Draft V1.13  
-**Overall status:** Both source chunks approved; complete scene export uploaded and duration confirmed; continuous-playback confirmation pending
+**Overall status:** Complete read-through assembled, uploaded, listened to and approved
 
 ## Chunk status
 
@@ -16,8 +16,9 @@
 - **Filename:** `E01_S03_COMPLETE_READTHROUGH_V01.MOV`
 - **GitHub status:** Uploaded and verified present.
 - **File size:** 3,317,606 bytes.
-- **Export duration:** 1 minute 20 seconds, confirmed by the user.
-- **Continuous-playback review:** Awaiting user confirmation.
+- **Export duration:** 1 minute 20 seconds.
+- **Playback review:** User confirmed listening to the complete export from beginning to end.
+- **Final status:** Approved; Scene 3 read-through complete.
 
 ## Voice continuity
 
@@ -26,10 +27,3 @@
 - Chunk 01 was generated without performance tags. User confirmed no repeated phrases.
 - For subsequent chunks, concise inline performance tags will be retained where useful, with a careful pre-generation audit for duplicate dialogue and tag placement.
 - The Dabira warning voice remains a separate role and continues to reuse the existing radio VO as previously agreed.
-
-## Workflow
-
-1. Confirm the uploaded MP3 is present in its Chunk folder.
-2. Listen to the recording and check for any unintended repeated phrases.
-3. Record listening approval and final duration.
-4. Prepare the next chunk only after the current chunk has been reviewed.
