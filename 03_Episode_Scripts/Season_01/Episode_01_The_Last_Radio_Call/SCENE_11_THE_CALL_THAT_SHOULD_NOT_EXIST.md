@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.5
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
 
-**Dialogue authority:** Episode One Complete Screenplay V1.13. This scene file is aligned to the master screenplay and must not be treated as an independent dialogue authority.
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 11 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 11: The Call That Should Not Exist
 **Location:** Veyara-Darsen corridor and SDF Kordai Forward Operations Base, Veyara Region  
@@ -79,6 +79,8 @@ Captain Adebisi stands beside the communications console.
 
 **ADEBISI:** The original reception file is secured.
 
+Tamuno brings up the two vehicle recordings alongside the preserved base reception file. The team compares the three original captures before any enhancement or export.
+
 **ZAINAB:** Did the operator send any message to the convoy before the caller said they had received one?
 
 **ADEBISI:** Not from this base. We have no outgoing message recorded.
@@ -128,13 +130,3 @@ The camera moves towards the map. The convoy's last confirmed position remains h
 - Preserve the known vehicle allocation and lead order. Do not retry known failed visual corrections to Shots 11.1, 11.3 or 11.4.
 - The 19:18 signal is a separate event. Do not imply that it is a continuation of the 18:22 transmission.
 - End on the preserved evidence and the unresolved message, not an explanation.
-
----
-
-## Scene continuity notes
-- The 18:22 transmission is first received live in Vehicle 01 while both vehicles are returning from Dabira.
-- Vehicle 02 monitors the same assigned channel, confirms reception over the inter-vehicle radio and records the transmission independently on its own receiver.
-- Both vehicle recordings are preserved separately and compared with the regional station's reception file at Kordai. Do not merge, overwrite, enhance or substitute one recording for another.
-- The channel and convoy call sign do not authenticate the sender or location.
-- The caller's phrase, “We received your message,” remains unresolved. No outgoing message from Kordai or the Sentinels is established in Episode One.
-- The 19:18 brief signal is a separate event and contains no intelligible message.
