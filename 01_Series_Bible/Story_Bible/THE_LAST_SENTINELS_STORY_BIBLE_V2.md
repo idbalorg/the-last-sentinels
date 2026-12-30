@@ -4,7 +4,7 @@
 **Format:** Serialized military action drama / thriller  
 **Season One:** *The Missing Convoy*  
 **Initial release target:** YouTube  
-**Episode format:** 8 episodes, approximately 15–20 minutes each
+**Episode format:** 8 episodes. Episode One targets approximately 22–25 minutes; Episodes Two onward generally target 15–20 minutes, with pacing and story value taking priority over an exact duration.
 
 ## 1. Series identity
 
@@ -157,3 +157,8 @@ When documents conflict, flag the conflict and resolve it before producing depen
 ## Canon clarification — convoy identity (30 December 2026)
 
 The missing Unity Relief Convoy is civilian-led and carries humanitarian relief supplies. It travels with an SDF escort. It is not a military convoy or a military logistics operation. The working Episode One canon is four vehicles and eleven personnel. This clarification supersedes any older wording elsewhere in this document that describes the convoy itself as military.
+
+
+## Episode runtime clarification — 30 December 2026
+
+Episode One has a working target of approximately 22–25 minutes because it establishes the six-person team, the Republic of Aderia, the missing humanitarian relief convoy and the central communications mystery. Episodes Two onward generally target 15–20 minutes. These are pacing guides, not quotas: do not pad scenes or rush essential moments to meet a number.
