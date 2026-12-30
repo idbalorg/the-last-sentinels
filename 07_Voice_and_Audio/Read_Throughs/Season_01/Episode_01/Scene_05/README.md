@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 5 — The Commander's Decision  
 **Location/time:** SSOG Operations Room, Nambara; Day Two, 07:20  
-**Status:** Chunk 01 user-approved; Chunk 02 uploaded and duration-verified, awaiting user listening approval.
+**Status:** Both chunks uploaded and user-approved; complete Scene 5 assembly is next.
 
 ## Source and continuity
 
@@ -23,11 +23,11 @@ The Regional Commander is a separate voice role from Captain Adebisi and the SDF
 | Chunk | Dialogue coverage | Output | Status |
 |---|---|---|---|
 | 01 | Duty Officer's first line through Chukwudi's line, “If approval comes, I'll record the exact limits and outstanding documents.” | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | Uploaded, 0:45.79, user-approved |
-| 02 | From Ibrahim's “Good. Nobody goes beyond what is authorised.” through the end of Scene 5. | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | Uploaded, 0:38.84; awaiting user approval |
+| 02 | From Ibrahim's “Good. Nobody goes beyond what is authorised.” through the end of Scene 5. | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | Uploaded, 0:38.84; user-approved |
 
 Chunk 01 is stored in the [Chunk 01 folder](https://github.com/idbalorg/the-last-sentinels/tree/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_05/Chunk_01). Its MP3 file is present on the main branch and its frame duration has been verified.
 
-Chunk 02 dialogue, inline performance tags and voice assignments are documented in the [Chunk 02 README](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_05/Chunk_02/README.md). The MP3 is uploaded and its 38.84-second duration is verified; user listening approval is pending.
+Chunk 02 dialogue, inline performance tags and voice assignments are documented in the [Chunk 02 README](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_05/Chunk_02/README.md). The MP3 is uploaded, its 38.84-second duration is verified, and the user has approved it. Both chunks are approved; complete Scene 5 assembly is next.
 
 ## Approved voice assignments required
 
