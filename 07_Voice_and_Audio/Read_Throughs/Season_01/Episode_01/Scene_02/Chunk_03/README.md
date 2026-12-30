@@ -3,11 +3,15 @@
 **Scene:** The Incoming Call  
 **Location:** SSOG Operations Room, Nambara  
 **Day/Time:** Day Two, 06:50  
-**Status:** PROMPT READY
+**Status:** APPROVED BY USER
 
 ## Audio file
 
 `E01_S02_READTHROUGH_CHUNK_03_V01.mp3`
+
+- Duration: 22 seconds
+- GitHub upload verified.
+- User confirmed all speakers sounded good.
 
 ## Speakers
 
@@ -17,35 +21,39 @@
 - Musa Gambo
 - Zainab Bello
 
-## Dialogue scope
+## Dialogue scope and approved generation text
 
 Tunde asks whether anyone is hurt. The Duty Officer confirms that no casualty report or medical request has been received. Tamuno requests the raw recording rather than an enhanced export. The Duty Officer explains that this is the file sent to the team. Tamuno says he will check its properties and listen to the original data. Musa raises the possibility of radio damage, and Zainab redirects attention to the unexplained route instruction.
 
-## Dialogue for this chunk
+### Tagged dialogue
 
-Tunde: "Do we know if anyone is hurt?"
+**Tunde:**  
+[concerned, conversational, natural Nigerian English pronunciation] Do we know if anyone is hurt?
 
-Duty Officer: "No casualty report or medical request has been received."
+**SDF Duty Officer:**  
+[calm, professional, factual, measured delivery] No casualty report or medical request has been received.
 
-Tamuno: "I want the raw recording. Not an enhanced export."
+**Tamuno:**  
+[firm, technically focused, slightly impatient, natural conversational delivery] I want the raw recording. Not an enhanced export.
 
-Duty Officer: "This is the file sent to us."
+**SDF Duty Officer:**  
+[composed, neutral, matter-of-fact] This is the file sent to us.
 
-Tamuno: "Then let me check its properties and listen to the original data."
+**Tamuno:**  
+[confident, analytical, focused, natural Nigerian English pronunciation] Then let me check its properties and listen to the original data.
 
-Musa: "Could be a damaged radio."
+**Musa:**  
+[quiet, thoughtful, restrained, experienced, slightly reflective] Could be a damaged radio.
 
-Zainab: "It could. But the route instruction is the part we need to understand."
+**Zainab:**  
+[measured, precise, analytical, calmly redirecting the discussion] It could. But the route instruction is the part we need to understand.
 
 ## Production notes
 
-- Preserve the screenplay dialogue exactly.
-- Use the already approved character voices.
-- Keep all dialogue in the operations room clean and natural. No radio effect on these speakers.
-- Keep Tamuno technically confident but conversational.
-- Musa should sound restrained and experienced.
-- Zainab should sound precise and analytical.
-- Record duration and review outcome after generation.
+- Dialogue follows Episode 1 screenplay Version 1.9 without changes.
+- Inline tags are performance directions, not spoken dialogue.
+- All speakers are in the operations room. Keep their voices clean and natural. No radio effect on these speakers.
+- User approved the generated delivery without requesting corrections.
 
 ## Source
 
