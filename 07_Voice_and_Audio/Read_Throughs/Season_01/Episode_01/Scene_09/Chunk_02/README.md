@@ -4,7 +4,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Coverage:** Civilian witness at Dabira Junction through the warning fragment at the end of Scene 9.  
 **Output filename:** `E01_S09_READTHROUGH_CHUNK_02_V01.mp3`  
-**Status:** Prepared for generation. No audio has been generated or uploaded yet.
+**Status:** Generated, uploaded and technically verified. Awaiting user listening approval (30 December 2026).
 
 ## Voice assignments
 
@@ -83,6 +83,18 @@ Performance tags are delivery instructions, not spoken words. Keep the screenpla
 **UNKNOWN VOICE (V.O.)** — Reuse existing approved radio VO  
 [low, urgent, controlled; cautious warning] ...don't use the main road...
 
+## Uploaded audio verification
+
+- GitHub file: [E01_S09_READTHROUGH_CHUNK_02_V01.mp3](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_09/Chunk_02/E01_S09_READTHROUGH_CHUNK_02_V01.mp3)
+- File size: 1,054,311 bytes
+- Duration: 64.836 seconds
+- MPEG-1 Layer III frames: 2,482
+- Sample rate: 44.1 kHz
+- Bitrate: 128 kbps
+- Git blob SHA: `b4bfb5596e5d0f74d8ce9eed21ff26376d728c21`
+- Technical verification: passed; complete frame stream parsed with zero skipped bytes and no trailing partial frame.
+- User listening approval: pending. Do not mark the chunk complete until the user confirms.
+
 ## Continuity and performance controls
 
 - The roadside man is uncertain. He saw trucks but cannot identify them or confirm which road they took.
@@ -96,12 +108,12 @@ Performance tags are delivery instructions, not spoken words. Keep the screenpla
 
 ## Generation and approval checklist
 
-- [ ] Generate the dialogue using the voice assignments above.
-- [ ] Check every line against Complete Screenplay V1.14.
-- [ ] Check speaker transitions and ensure the warning fragment appears only once.
-- [ ] Upload `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` to this folder.
-- [ ] Verify the uploaded file, byte size, MPEG frame stream, sample rate, bitrate and actual duration.
-- [ ] Ask the user to listen and approve before closing Chunk 02.
-- [ ] After approval, update this README, the Scene 9 README and read-through log with verified audio details.
+- [x] Generate the dialogue using the voice assignments above.
+- [x] Check the submitted dialogue against Complete Screenplay V1.14.
+- [x] Check speaker transitions and ensure the warning fragment appears only once.
+- [x] Upload `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` to this folder.
+- [x] Verify the uploaded file, byte size, MPEG frame stream, sample rate, bitrate and actual duration.
+- [ ] Obtain user listening approval before closing Chunk 02.
+- [ ] After user approval, update approval status in this README, the Scene 9 README and read-through log.
 
 **Source:** Complete Screenplay V1.14, Scene 9. The screenplay remains authoritative.
