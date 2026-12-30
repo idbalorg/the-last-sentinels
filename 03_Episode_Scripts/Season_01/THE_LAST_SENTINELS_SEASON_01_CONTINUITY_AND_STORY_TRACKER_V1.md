@@ -531,3 +531,11 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - User confirmed the assembled complete read-through was reviewed, uploaded and approved.
 - This assembled deliverable is a MOV file. Its duration has not been independently verified in this update.
 - Scene 4 is complete: Chunk 01, Chunk 02 and the assembled read-through are all uploaded and user-approved.
+
+### 17.16 Scene 5 Chunk 01 upload and approval — 30 December 2026
+
+- `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` is present in the Scene 5 Chunk 01 GitHub folder on the main branch.
+- File size: 749,619 bytes. The fetched MP3 was fully parsed: 1,753 MPEG-1 Layer III frames at 44.1 kHz, 128 kbps; duration approximately **45.79 seconds**.
+- The user confirmed Chunk 01 was listened to and approved.
+- Chunk 01 is complete and approved. Chunk 02 preparation may proceed against Complete Screenplay V1.14.
+
