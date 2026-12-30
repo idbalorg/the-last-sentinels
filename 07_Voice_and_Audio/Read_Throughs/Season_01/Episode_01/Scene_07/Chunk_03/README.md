@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 7 — The Road to Kordai  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Prepared for ElevenLabs generation.  
+**Status:** Generated, uploaded and technically verified; awaiting user listening approval.  
 **Output filename:** `E01_S07_READTHROUGH_CHUNK_03_V01.mp3`
 
 ## Coverage
@@ -65,6 +65,18 @@ Good. Let's get there.
 - Do not speak the roadside descriptions, Kordai sign, action directions, vehicle movements, exterior city description or CUT TO BLACK.
 - Export a clean MP3 without sound effects or radio processing.
 - Upload to this folder using the exact filename: `E01_S07_READTHROUGH_CHUNK_03_V01.mp3`.
+
+## Uploaded audio and technical verification
+
+- GitHub file: `E01_S07_READTHROUGH_CHUNK_03_V01.mp3`
+- File size: 301,567 bytes
+- Duration: 17.789 seconds
+- MPEG-1 Layer III frames: 681
+- Audio: 44.1 kHz, 128 kbps
+- Parser: all bytes parsed; no invalid frame gaps or incomplete trailing frame detected
+- Git blob SHA: `d973714b967e9b0cd42feb50847923064d6a36fa`
+- Technical verification: passed
+- User listening approval: pending
 
 ## Source
 
