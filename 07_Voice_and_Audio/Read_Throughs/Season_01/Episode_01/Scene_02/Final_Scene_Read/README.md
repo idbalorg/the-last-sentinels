@@ -2,7 +2,7 @@
 
 **Episode:** 01 – The Last Radio Call  
 **Scene:** 02 – The Incoming Call  
-**Status:** Assembly completed locally; final video upload pending.
+**Status:** Final video uploaded to GitHub and verified.
 
 ## Final recording
 
@@ -13,7 +13,7 @@
 
 ## Upload and verification
 
-Upload the assembled MOV file to this folder. Once uploaded, verify the file and update the Scene 2 read-through log with its final status and link.
+**Upload complete.** The assembled MOV file is present in this folder and has been verified on GitHub. The Scene 2 read-through log has been updated.
 
 ## Assembly notes
 
