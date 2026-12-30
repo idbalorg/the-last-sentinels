@@ -1,0 +1,24 @@
+# Episode 1, Scene 2: Read-Through Log
+
+**Scene:** The Incoming Call  
+**Location:** SSOG Operations Room, Nambara  
+**Time:** Day Two, 06:50  
+**Source screenplay:** Version 1.9
+
+## Chunk status
+
+| Chunk | Output file | Duration | Status |
+|---|---|---:|---|
+| 01 | `E01_S02_READTHROUGH_CHUNK_01_V01.mp3` | 35 sec | Approved by user |
+| 02 | `E01_S02_READTHROUGH_CHUNK_02_V01.mp3` | 16 sec | Uploaded to GitHub; awaiting user review |
+
+## Continuity and audio notes
+
+- Use the approved character voice assignments.
+- Keep in-room dialogue clean and natural.
+- The Convoy Radio Operator in Chunk 02 is the first radio-treated voice in this scene. The intended effect is a believable military radio transmission while keeping every word intelligible.
+- Apply final radio filtering, restrained distortion/compression and low-level static as a separate post-production layer in CapCut. Do not apply radio treatment to Ibrahim's in-room line.
+
+## Next step
+
+Review Chunk 02 for voice identity, delivery, intelligibility and whether the operator sounds convincingly radio-transmitted. Record approval or any specific correction before preparing the next chunk.
