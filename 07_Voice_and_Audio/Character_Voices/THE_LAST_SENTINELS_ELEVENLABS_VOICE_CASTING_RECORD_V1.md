@@ -104,6 +104,16 @@ These three roles require fresh voice designs. The prompts below are starting po
 | Roadside man | Civilian witness | Voice design prepared; ID pending |
 | Unknown voice – Dabira warning | Unidentified speaker | Voice design prepared; ID pending |
 
+## Scene 9–10 radio voice-over workflow
+
+Captain Adebisi keeps his already approved voice ID. Generate his Scene 9–10 lines as a clean voice recording first.
+
+- Preserve the untouched clean export as the master.
+- Duplicate the audio before processing. Never overwrite the clean master.
+- Apply the radio treatment only to the duplicate in CapCut: telephone/radio-style band-pass EQ, light compression, subtle saturation or distortion, and low-level static/squelch at natural transmission boundaries.
+- Keep every word intelligible. Do not add random dropouts inside dialogue or alter the spoken wording.
+- Export and label the clean and processed versions separately so the clean performance remains available for later editing.
+
 ## Casting control rules
 
 1. The approved voice IDs and prompts above are retained as the current canon.
