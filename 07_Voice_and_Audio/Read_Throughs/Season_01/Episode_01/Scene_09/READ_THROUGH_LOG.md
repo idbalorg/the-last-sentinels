@@ -2,14 +2,14 @@
 
 **Scene:** The Last Known Point  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Chunk 02 remains blocked pending roadside man voice generation and approval.
+**Overall status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Chunk 02 prepared for generation after the roadside man's voice approval on 30 December 2026.
 
 ## Chunk status
 
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
 | 01 | Arrival, Nura's patrol briefing and timing discussion through “That's what we report.” | `E01_S09_READTHROUGH_CHUNK_01_V01.mp3` | 33.149 sec | Uploaded; technical verification passed; approved by the user on 30 December 2026 |
-| 02 | Civilian witness, evidence assessment, authority decision and warning-file playback | `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` | — | Awaiting roadside man voice generation and approval |
+| 02 | Civilian witness, evidence assessment, authority decision and warning-file playback | `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` | — | Dialogue and voice assignments prepared; ready for generation; no audio uploaded yet |
 
 ## Chunk 01 technical verification
 
@@ -26,6 +26,7 @@
 ## Voice continuity
 
 - Staff Sergeant Nura Adamu: `kZxC5lZrvw9RLywfoCVj` (user-approved)
+- Roadside man: `yFdhLvTFDaKiPJV4dWU0` (user-approved 30 December 2026)
 - Ibrahim Danjuma: `yP3RlBtqaQVte5ll6BD4`
 - Chukwudi Okafor: `dc7m1W7nUwsQVc0mUx8I`
 - Zainab Bello: `RKURfuL1ZTzCFuytQfFw`
@@ -53,7 +54,7 @@
 3. Generate a clean read-through without radio effects.
 4. Upload the MP3 to its matching Chunk folder.
 5. Verify the uploaded file, size, technical properties and actual duration.
-6. Obtain user listening approval before preparing the next chunk.
+6. Obtain user listening approval before closing the chunk.
 7. Diagnose unexpected repeated or extra lines against the submitted dialogue before considering regeneration.
 8. Add radio processing later to a duplicate, preserving the clean master.
 
