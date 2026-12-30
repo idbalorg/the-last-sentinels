@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Master Case File: The Missing Convoy
-**Document version:** 1.4  
+**Document version:** 1.5  
 **Status:** Episode One working canon, pending user approval  
 **Season:** The Missing Convoy  
 **Setting:** Republic of Aderia  
@@ -142,6 +142,8 @@ The episode uses a two-day sequence. The calendar date is intentionally not disp
 - **15:35:** The convoy makes its last routine check-in from **Dabira Junction**, on the Veyara-Darsen corridor, approximately two hours by road from Kordai under normal conditions.
 - **18:42:** The regional station receives the convoy's incomplete route-verification transmission questioning the amended route instruction. The recording includes an unidentified second voice saying the instruction has already been approved.
 - **18:46:** The transmission ends. No confirmed two-way contact is established after this point. Kordai Base does not receive its copy until after the convoy misses its next scheduled check-in at 06:00 on Day Two. The reason for this forwarding delay is unresolved.
+- **Route geometry:** The planned road journey from Kordai to Meruba is approximately **310 km**. The amended diversion branch is roughly **one hour beyond Dabira Junction** under normal road conditions. This is a route estimate, not proof of the convoy's position at 18:42.
+- The interval between the 15:35 Dabira check-in and the 18:42 route-verification transmission is deliberately unexplained to the Sentinels in Episode One. Do not state or imply that the transmission proves the convoy was at the branch.
 - The convoy's next scheduled check-in is set for **06:00 on Day Two**, following its planned overnight movement and rest/holding arrangements.
 
 ### Day Two: SSOG response
@@ -172,6 +174,8 @@ The episode uses a two-day sequence. The calendar date is intentionally not disp
 - The last routine check-in and the later route-verification transmission are separate events.
 - The convoy's missed scheduled check-in occurs at 06:00 on Day Two.
 - Dabira Junction is the last confirmed position in the official movement record, not proof that the convoy stopped there or that the later route-verification transmission originated there.
+- The amended diversion branch is roughly one hour beyond Dabira under normal road conditions; Dabira's narrow secondary road is a separate road and is not the amended route.
+- The 15:35 to 18:42 interval is a deliberate clue. The internal case account includes an approximately two-hour ordered hold before the convoy reaches the later branch; Episode One must not reveal this explanation.
 - The undated warning fragment and the later live transmission are separate pieces of evidence.
 - The Sentinels' journey from Nambara to Kordai is approximately six hours; Kordai to Dabira Junction is approximately two hours each way.
 - These are locked working production times. Adjustments require updating the screenplay, continuity review and tracker together.
@@ -192,7 +196,9 @@ This section contains the writers' full account. It is not the order in which th
 
 ### During the journey
 
-The convoy encounters a planned interruption to its movement. Its communications become unreliable and the official movement record no longer reflects what is happening on the ground.
+The convoy is delayed after its 15:35 check-in at Dabira. A routine-sounding movement/escort verification instruction causes it to hold at an unofficial intermediate point between Dabira and the amended diversion branch for roughly two hours. The instruction is presented as legitimate and is part of the planned interruption, not an ordinary traffic delay. After the hold, the convoy resumes and reaches the later branch at approximately the time of the 18:42 route-verification transmission. The convoy questions the amended route before the diversion proceeds.
+
+This is the writers' working account of the time gap. The Sentinels do not know about the hold, its location or who issued the instruction in Episode One. The precise identity of the person who arranged the hold remains to be established in the wider investigation.
 
 The convoy is diverted from its intended destination and prevented from completing its delivery. Some personnel are separated from the vehicles and cargo. The situation becomes confused, and not everyone understands why the movement has been interrupted.
 
