@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.5  
+**Version:** 1.6  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -130,8 +130,8 @@ Add a row for every meaningful clue. Split separate pieces of evidence into sepa
 | C-01 | Incomplete route-verification transmission questions the amended route and contains an unidentified second voice | Ep. 1, Scenes 2–3 | SSOG / audience | The convoy challenged an amended instruction; the second voice claims it was approved | Original recording, station logs and movement records; OPEN |
 | C-02 | Official movement summary conflicts with transmission details | Ep. 1 | Chukwudi / Zainab | SSOG / audience | Records may be incomplete | Compare source records and timestamps; OPEN |
 | C-09 | Kordai receives its copy of the 18:42 route-verification transmission only after the 06:00 missed check-in | Ep. 1, Scene 8 | Zainab challenges Adebisi | SSOG / audience | The handling or forwarding timeline is unexplained | Establish where the original was held, who forwarded the copy and why; do not assume deliberate suppression yet; OPEN |
-| C-10 | Unusual communications test-log entry timestamped on the same night as the convoy transmission | Ep. 1, Scenes 1 and 4 | Zainab | Zainab, Tamuno, Ibrahim / audience | A separate communications event may be relevant | Verify channel assignment, source record and system access; timing alone does not prove a connection; OPEN |
-| C-11 | 18:22 caller says, “We received your message,” although no outgoing message from Kordai or SSOG is established | Ep. 1, Scene 11 | Ibrahim / team | SSOG / audience | Caller may be responding to an unknown or misattributed communication | Identify the message, sender, channel and reason for attribution; retain as unresolved hook; OPEN |
+| C-10 | Unusual communications test-log entry timestamped on the same night as the convoy transmission | Ep. 1, Scenes 1 and 3 | Zainab | Zainab, Tamuno, Ibrahim / audience | A separate communications event may be relevant | Verify channel assignment, source record and system access; timing alone does not prove a connection; OPEN |
+| C-11 | 18:22 caller says, “We received your message,” although no outgoing message from Kordai or SSOG is established | Ep. 1, Scene 11 | Ibrahim / team | SSOG / audience | Caller may be responding to an unknown or misattributed communication | Identify the message, sender, channel and reason for attribution; retain as unresolved hook; OPEN |\n| C-12 | Scene 3's movement-record copy has a blank destination field, while Scene 8 shows Adebisi tracing an amended route and later diversion branch on a map | Ep. 1, Scenes 3 and 8 | Not yet noticed in-story | SSOG / audience | The map may be based on a different or more complete copy, creating a useful records discrepancy | Before Episode One lock, establish whether the two scenes use different document copies or clarify how a route can be mapped while the destination field remains blank; keep open for now; DEFERRED |
 | C-03 | Field evidence does not fit a routine breakdown | Ep. 2 | To assign | SSOG / audience | Other events may have occurred | Corroborate physical evidence and witnesses; OPEN |
 | C-04 | Civilian information contradicts the official account | Ep. 4 | To assign | Relevant team / audience | Official account may be unreliable | Independently verify source; OPEN |
 | C-05 | Support arrangement or record appears altered or omitted | Ep. 5 | To assign | SSOG / audience | A decision away from the field contributed | Identify record, authorisation and office; OPEN |
@@ -331,7 +331,7 @@ Complete before an episode is approved for production.
 
 ## 15. Episode One screenplay and storyboard revision status
 
-The current master screenplay is **Episode One Complete Screenplay V1.11**. The current storyboard is **Episode One Storyboard V1.2**. These are working production references, not a locked shooting script.
+The current master screenplay is **Episode One Complete Screenplay V1.13**. The current storyboard is **Episode One Storyboard V1.2**. These are working production references, not a locked shooting script.
 
 ### Screenplay revision record
 - Scenes 2–5 were tightened to reduce repeated briefings while preserving the route-amendment mystery, communications-log anomaly and limited-authority conflict.
@@ -340,7 +340,7 @@ The current master screenplay is **Episode One Complete Screenplay V1.11**. The 
 - V1.11 establishes the planned Kordai-Meruba road distance as approximately 310 km and the amended branch as roughly one hour beyond Dabira. It treats the gap between the 15:35 check-in and 18:42 query as an unresolved clue; the internal case file records an ordered hold but Episode One does not reveal it.
 - V1.11 revises the Dabira exchange to ask where the convoy was during that interval. The warning is played through the tablet speaker so the whole team hears it, and Scene 9 runs directly into Scene 10 without a repeated playback.
 - The Kordai report explicitly keeps the three communications sources separate: the 18:42 route-verification file, the undated warning file and the live 18:22 vehicle recordings.
-- The 18:22 message, the unexplained forwarding delay and the final 19:18 signal remain unresolved.
+- V1.13 revises Scene 3: Zainab refers back to the communications-test log she showed Tamuno in Scene 1; the second speaker in the 18:42 transmission is a separate casting role from the Dabira warning; Ibrahim asks about contact with all four vehicles; and redundant movement-record summary dialogue is removed.\n- The 18:22 message, the unexplained forwarding delay and the final 19:18 signal remain unresolved.\n- Deferred continuity question C-12: Scene 3 says the movement-record destination field is blank, while Scene 8 shows Adebisi tracing the amended route and diversion branch. Decide before Episode One lock whether the map is based on a different/more complete copy or whether a clarification is needed. Do not change either scene during the current Scene 3 recording preparation.
 
 ### Preliminary dialogue timing
 - V1.9 speaker-labelled dialogue baseline: approximately **2,634 words**. Recount V1.11 before relying on a runtime estimate.
