@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
-## Episode One Consolidated Correction Plan V1.2
+## Episode One Consolidated Correction Plan V1.3
 
-**Status:** REVISED WORKING PLAN — IMPLEMENTATION IN PROGRESS  
-**Prepared:** 29 December 2026 | Revised after independent Claude review and runtime decision  
+**Status:** CANONICAL CONSOLIDATED CORRECTION PLAN — DECISIONS RECORDED; IMPLEMENTATION PENDING  
+**Prepared:** 30 December 2026 | Consolidated after independent review and follow-up decisions  
 **Scope:** Episode One story, screenplay, storyboard, visual continuity and production documentation.
 
 ## 1. Purpose and rules
@@ -164,7 +164,7 @@ These issues require comparison against approved images at full resolution. Do n
 
 | Item | Status | Required action |
 |---|---|---|
-| Vehicle seating/pairing differs between screenplay and frames | CONFIRMED DOCUMENT ISSUE | Correct the screenplay and tracker to match the approved return-journey allocation: Vehicle 01, Chukwudi driving, Ibrahim front passenger, Musa rear; Vehicle 02, Tamuno driving, Tunde front passenger, Zainab rear. Check lead/follow order separately. Do not regenerate approved frames merely to preserve the older script arrangement. |
+| Vehicle seating/pairing differs between screenplay and frames | CONFIRMED VISUAL ISSUE; TARGETED IMAGE CORRECTION REQUIRED | Retain the established screenplay and continuity allocation: Vehicle 01, Chukwudi driving, Ibrahim front passenger, Musa rear; Vehicle 02, Tamuno driving, Tunde front passenger, Zainab rear. The reviewed Scene 7 Shot B appears to place Ibrahim and Chukwudi together in the rear, contradicting Chukwudi's driver position. Recheck Shots B, C and D as a sequence, then replace only the shots that visibly contradict the established allocation. Do not rewrite the screenplay to fit incorrect images. |
 | Lead vehicle changes between road shots | VERIFY | Compare vehicle identity, convoy order and camera direction across Scenes 6–7. |
 | SSOG departure gate resembles Kordai gate | VERIFY | Compare location references and establishing shots; use editing/shot selection if possible. |
 | Kordai background changes from town to bush | VERIFY | Compare Scene 7F and Scene 8A; check camera direction and geography. |
@@ -289,3 +289,62 @@ Do not decide these by assumption:
 7. Whether the all-eleven-survive outcome remains unchanged after wider Season One consequences are developed. Current working direction remains that all eleven are found alive.
 
 **End of revised working plan V1.2.** This document records the agreed correction direction. Screenplay, tracker and scene README updates must be completed and checked before Episode One is locked.
+
+
+---
+
+## 11. Consolidated status and decision table — V1.3
+
+This table is the current operational status summary. Where an earlier section conflicts with a decision below, the decision in this V1.3 table takes precedence. The detailed sections above remain useful for context and implementation requirements.
+
+| ID | Issue | Status | Agreed direction / next action |
+|---|---|---|---|
+| S-01 | Convoy identity differs between series documents | CONFIRMED | Canon is a civilian-led Unity Relief Convoy with SDF escort, four vehicles and eleven personnel. Update Story Bible and Season One Outline to match the case file and screenplay. |
+| S-02 | Scene 7 vehicle seating and Shot B | CONFIRMED VISUAL MISMATCH | Keep the established screenplay allocation: Vehicle 01, Chukwudi driving, Ibrahim front passenger, Musa rear; Vehicle 02, Tamuno driving, Tunde front passenger, Zainab rear. Review Shots B, C and D together and replace only the shots that contradict this blocking. Do not change the screenplay to accommodate incorrect frames. |
+| S-03 | Scene 7 Shot 7.4 describes a face-to-face Musa/Zainab exchange | CONFIRMED BLOCKING CONFLICT | Musa and Zainab are in separate vehicles. Remove the face-to-face staging or redesign it as separate shots without implying direct physical interaction. |
+| S-04 | Patrol leader named as both Nura Adamu and Haruna Sule | CONFIRMED | Keep Staff Sergeant Nura Adamu as patrol leader. Retire Haruna Sule's conflicting patrol-leader notes unless a separate role is deliberately established later. |
+| S-05 | Scene 8 Shot C may imply Nura is at Kordai | VERIFY / LIKELY REDUNDANT | Nura's first clear on-screen introduction should be at Dabira. Review Shot C; do not identify the man in that frame as Nura. Remove it from required coverage if it adds no information beyond Adebisi's briefing. |
+| S-06 | Ibrahim's statement about whether Kordai sent a message | CONFIRMED DIALOGUE ISSUE | Replace the premature assertion with the question: **“Did Kordai send a message?”** Preserve the later verification and the line **“We never sent one.”** Check the surrounding exchange so the question sounds natural and does not imply knowledge he does not have. |
+| S-07 | Warning audio playback timing | CONFIRMED DOCUMENT/SCRIPT ALIGNMENT ISSUE | Retain the Scene 9 ending as the first playback, as proposed in the consolidated review. Update the Scene 9 README to say the file is played there. Remove the duplicate playback in Scene 10; Scene 10 should continue with analysis/reaction rather than replaying the same audio without a clear reason. Check the screenplay and shot coverage before editing. |
+| S-08 | Convoy route amendment is questioned several hours after Dabira check-in | CONFIRMED LOGIC GAP; STORY DECISION AGREED IN PRINCIPLE | Establish that the amendment applies at a later diversion point, not Dabira Junction. The convoy passes Dabira and questions the instruction as it approaches the later point where the amended route branches off. Update the movement record and clarify only as much as needed in dialogue. Make the geography explicit enough that viewers do not mistake Dabira's secondary road for the later diversion. |
+| S-09 | Scenes 1–4 repeat some briefing information | CONFIRMED EDITORIAL ISSUE | Tighten repeated exposition. Scene 1 establishes the alert and stakes; Scene 2 carries confirmed facts and the recording; Scene 3 examines evidence and the second voice; Scene 4 focuses on operational implications. Do not merge Scenes 3 and 4 automatically. Judge the revision by the read-through. |
+| S-10 | Character voices overlap | CONFIRMED EDITORIAL ISSUE | Differentiate dialogue by each character's established role and perspective. Include at least one genuine, consequential disagreement, preferably about whether the evidence justifies expanding the search beyond the team's authorised corridor. Do not manufacture incompetence or a deliberately foolish error. |
+| S-11 | External/political pressure is vague | CONFIRMED EDITORIAL ISSUE | Identify a credible office or official, what they want, and the practical consequence or deadline. Plant pressure without revealing the wider conspiracy prematurely. |
+| S-12 | Overnight handling of the 18:42–18:46 transmission is unclear | CONFIRMED STORY CLARITY ISSUE | Keep the established explanation: Kordai received its copy only after the missed 06:00 check-in. Let the team question the delay. Do not invent a detailed SDF procedure or claim the transmission was a confirmed distress call. |
+| S-13 | Scene 1 communications-log discrepancy is not followed up | CONFIRMED STORY FOLLOW-THROUGH ISSUE | Carry the anomaly into later evidence review. Keep it distinct from the delayed recording and the 18:22 caller's claim. Timing alone must not prove the clues share a source. |
+| S-14 | Episode README points to screenplay V1.4 | CONFIRMED DOCUMENTATION ISSUE | After screenplay revisions settle, update the Episode README to the actual canonical screenplay version. |
+| S-15 | Scene 10 README lists three shots while four exist | CONFIRMED DOCUMENTATION ISSUE | Update the README to include shots 10.1–10.4 and their current approval status. No image regeneration is needed for this documentation correction. |
+| S-16 | Scene 2 Chunk 1 MP3 absent from GitHub | CONFIRMED REPOSITORY GAP | Upload the already generated and approved MP3. Do not regenerate it. Verify the upload and update its README and Scene 2 read-through log. |
+| S-17 | Scene 2 Chunk 3 documentation update uncertain | VERIFY | Fetch the Chunk 3 README and Scene 2 log. Confirm the 22-second approved take is recorded before claiming the update is complete. |
+| S-18 | Canonical master storyboard file not found at expected path | VERIFY | Search repository history and working files for the actual master. Restore only after confirming its version and alignment. Do not recreate it from memory or assume V1.1/V1.2 are identical. |
+| S-19 | Scene 11 report-room shots 11.6 and 11.7 may not match Kordai briefing-room reference | VERIFY | Compare source images with the correct room reference when full-resolution assets/contact sheets are available. Retain current approvals until a material mismatch is confirmed. |
+| S-20 | Scene 11 vehicle reception and screenplay staging | CONFIRMED ALIGNMENT REQUIREMENT | Retain live reception in Vehicle 01 while returning from Dabira, consistent with approved production shots. Vehicle 02 must hear it through an established relay or its own monitoring. At Kordai, the team reviews preserved evidence. Keep live reception, recorded evidence and later review distinct. |
+| S-21 | Runtime estimate is not yet supported by enough timed scenes | IN PROGRESS | Continue timing the read-through. Do not cut or pad dialogue based on one scene. Episode One may run 22–25 minutes if justified by pacing; later episodes generally target 15–20 minutes. |
+| S-22 | Scene 11 approved images have known minor imperfections | DEFERRED / ACCEPTED NOTES | Do not reopen approved shots 11.1, 11.3 or 11.4 solely for imperfect facial likeness or minor seating differences. Reconsider only if a material continuity problem is demonstrated. |
+
+### 11.1 Audio generation hold
+
+The read-through may continue, but do not spend ElevenLabs credits generating dialogue that is already expected to change.
+
+- Continue with unaffected Scene 2 dialogue where the wording and performance remain valid.
+- Hold any line or chunk containing a pending screenplay correction until the revised text is approved.
+- Do not regenerate already approved audio unless the final screenplay change materially affects it.
+- After each approved upload, verify the MP3 in GitHub and update the chunk README and scene read-through log.
+
+### 11.2 Implementation order
+
+1. Confirm and correct the relevant story facts and screenplay lines, including S-06, S-07 and S-08.
+2. Align the Story Bible, Season One Outline, case file and continuity tracker with the civilian-led relief-convoy canon.
+3. Correct patrol-leader references and Scene 7 blocking documentation.
+4. Review and selectively replace the affected Scene 7 images, especially Shots B, C and D. Do not alter approved shots outside the confirmed mismatch.
+5. Tighten Scenes 1–4 and improve character differentiation using the timed read-through.
+6. Clarify external pressure and the authorised-corridor disagreement.
+7. Update dependent READMEs and episode documentation after the screenplay revision is settled.
+8. Resolve repository gaps and pending visual/document verification.
+9. Recalculate runtime from assembled scene timings before locking Episode One.
+
+### 11.3 Superseded correction register
+
+The separate file `EPISODE_01_CORRECTION_REGISTER_V1.md` is a temporary duplicate created during review. This consolidated plan is the single source of truth. The separate register must not be maintained in parallel; it is marked superseded and points back to this plan.
+
+**V1.3 decision note:** This revision consolidates the follow-up review decisions. It records agreed directions but does not claim that the screenplay, images, audio or dependent documentation have already been corrected.
