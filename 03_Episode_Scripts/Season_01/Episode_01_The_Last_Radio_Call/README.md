@@ -1,20 +1,20 @@
 # Episode 1: The Last Radio Call
 
-**Current screenplay authority: Complete Screenplay Draft V1.13**  
+**Current screenplay authority: Complete Screenplay Draft V1.14**  
 **Status:** Working read-through draft. Not production-locked.
 
-This folder contains the Episode One screenplay materials and supporting scene documents. The complete screenplay V1.13 is the sole dialogue and scene-direction authority until a newer version is explicitly approved and recorded.
+This folder contains the Episode One screenplay materials and supporting scene documents. The complete screenplay V1.14 is the sole dialogue and scene-direction authority until a newer version is explicitly approved and recorded.
 
 ## Master documents
 
-- [Complete Screenplay V1.13](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md) — current dialogue authority.
-- [Episode One Storyboard V1.2](EPISODE_01_STORYBOARD_V1_2.md) — latest storyboard file in the repository. Its original alignment notes reference an earlier screenplay; verify affected scene details against screenplay V1.13 before production.
+- [Complete Screenplay V1.14](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md) — current dialogue authority.
+- [Episode One Storyboard V1.2](EPISODE_01_STORYBOARD_V1_2.md) — latest storyboard file in the repository. Its original alignment notes reference an earlier screenplay; verify affected scene details against screenplay V1.14 before production.
 - [Episode One Continuity Review V1.3](EPISODE_01_CONTINUITY_REVIEW_V1.md) — historical review document; not a substitute for the current screenplay or correction register.
 - [Episode One Consolidated Correction Plan V1.5](EPISODE_01_CONSOLIDATED_CORRECTION_PLAN_V1.md) — historical correction register with the latest production checkpoint appended.
 
 ## Scene files
 
-The individual scene files are retained as supporting working documents. Their version alignment with V1.13 has not yet been fully verified. **Do not use an individual scene file as dialogue authority when it differs from the complete screenplay V1.13.**
+The individual scene files are supporting copies refreshed to reproduce their corresponding scenes from Complete Screenplay V1.14. The complete screenplay remains the sole dialogue and scene-direction authority. Update the master first, then refresh any affected individual scene copy.
 
 1. [Scene 01 — Before the Briefing](SCENE_01_BEFORE_THE_BRIEFING.md)
 2. [Scene 02 — The Incoming Call](SCENE_02_THE_INCOMING_CALL.md)
@@ -39,7 +39,7 @@ The individual scene files are retained as supporting working documents. Their v
 
 ## Production control
 
-- Use Complete Screenplay V1.13 for all dialogue checks and read-through preparation.
+- Use Complete Screenplay V1.14 for all dialogue checks and read-through preparation. Scene 1 and Scene 2 V01 read-throughs remain historical assets pending current-version audio verification.
 - Keep older screenplay versions for history; label them superseded when a newer version becomes the current authority.
 - Update this README and dependent scene documentation whenever the screenplay authority changes.
 - Do not mark Episode One production-locked until screenplay, storyboard, continuity records and approved audio have been reconciled.
