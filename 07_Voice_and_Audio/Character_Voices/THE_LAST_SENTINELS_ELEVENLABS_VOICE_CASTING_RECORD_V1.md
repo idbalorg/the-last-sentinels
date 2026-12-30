@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 1.9  
+**Version:** 2.0  
 **Status:** Active working record  
 **Last updated:** 30 December 2026
 
@@ -89,20 +89,27 @@ These three roles require fresh voice designs. The prompts below are starting po
 > A middle-aged Nigerian man with natural Nigerian English pronunciation and a subtle North-Western Nigerian influence. Medium pitch, ordinary conversational resonance, slightly dry and unpolished vocal texture. He is a civilian who runs a small roadside stall. He is polite but cautious, speaking simply and without confidence about what he saw. His delivery should feel spontaneous and everyday, with a natural Nigerian rhythm and no dramatic tension. He is not a trained official and should not sound like a military character. Avoid comic acting, exaggerated accent, poverty stereotypes, theatrical uncertainty or overly polished narration.
 
 ### Unknown voice – Dabira warning
-- **Role:** Unidentified speaker in the separate audio fragment received at Kordai Base
+- **Role:** Unidentified speaker in the separate warning audio fragment received at Kordai Base
+- **ElevenLabs voice ID:** Reuse the existing radio VO voice; no new voice design or voice ID required.
+- **Status:** Reuse approved radio VO; tune delivery with concise inline performance tags.
+- **Performance direction:** Low, urgent and controlled. Tense and cautious, with a clear sense of warning. Use deliberate pacing and slight pauses. Preserve the existing voice identity. Generate a clean take and apply radio filtering and restrained static to a duplicate in post-production.
+
+### Unknown voice – 18:42 route-verification second speaker
+- **Role:** Unidentified second speaker heard in the incomplete route-verification transmission; speaks the opening line of Scene 3.
 - **ElevenLabs voice ID:** Pending user generation
-- **Status:** Awaiting listening approval
+- **Status:** Voice design prompt prepared; awaiting generation and listening approval.
 - **Voice design prompt:**
 
-> An adult Nigerian male voice with natural Nigerian English pronunciation and no strongly identifiable regional accent. Mid-range pitch, lean and slightly dry resonance, with a faint roughness and restrained breath in the delivery. The voice should sound unfamiliar, guarded and difficult to place, speaking quietly but clearly, as if choosing words carefully under pressure. It must be recognisably different from every already approved voice in this production: do not imitate the deep authority of Ibrahim, the warmth of Tunde, the texture of Musa, the brightness of Chukwudi or Tamuno, or the established voices of the Duty Officer and Captain Adebisi. Avoid theatrical menace, whispering, exaggerated distortion, robotic delivery or a recognisable radio-announcer style. Generate the voice clean; apply the damaged-transmission treatment separately in post-production.
+> An adult Nigerian man, calm, flat and official, mid-low pitch. Sounds used to giving instructions. No strong regional accent.
 
-**Continuity note:** The screenplay uses the label “UNKNOWN VOICE” for more than one transmission event. Do not assume the speaker in the Dabira warning is the same person as the second speaker in the 18:42 route-verification recording or the purported convoy caller in Scene 11. Keep those identities separate unless the story later establishes a connection.
+**Continuity note:** Keep the 18:42 route-verification second speaker separate from the Dabira warning speaker and the purported convoy caller in Scene 11. The Dabira warning reuses the existing radio VO; the 18:42 second speaker requires this new voice design. Do not merge these identities unless the story later establishes a connection.
 
-| Character | Role | Status |
+| Character / voice role | Role | Status |
 |---|---|---|
 | Staff Sergeant Nura Adamu | Local patrol leader | Candidate generated; awaiting listening approval |
 | Roadside man | Civilian witness | Voice design prepared; ID pending |
-| Unknown voice – Dabira warning | Unidentified speaker | Voice design prepared; ID pending |
+| Unknown voice – Dabira warning | Unidentified speaker in separate warning audio | Reuse existing radio VO; no new voice design |
+| Unknown voice – 18:42 route-verification second speaker | Unidentified second speaker in route-verification transmission | Voice design prepared; ID pending |
 
 ## Scene 9–10 radio voice-over workflow
 
