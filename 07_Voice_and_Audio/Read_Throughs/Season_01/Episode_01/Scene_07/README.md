@@ -20,7 +20,7 @@ Vehicle 01 leads; Vehicle 02 follows. Keep the radio exchange between vehicles c
 | Chunk | Coverage | Output filename | Status |
 |---|---|---|---|
 | 01 | Vehicle 01 communications check and road conversation, from Tamuno's “Lead vehicle, communications check” through Ibrahim's “Keep monitoring the route.” | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | Approved; 28.369 sec |
-| 02 | Vehicle 02 conversation, from Tunde's “Any progress with that recording?” through Zainab's “Maybe you should listen to him more often.” | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | Uploaded; 20.114 sec; awaiting listening approval |
+| 02 | Vehicle 02 conversation, from Tunde's “Any progress with that recording?” through Zainab's “Maybe you should listen to him more often.” | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | Approved; 20.114 sec |
 | 03 | Roadside breakdown observation and Kordai arrival exchange, from Musa's “Vehicle ahead” through Ibrahim's “Good. Let's get there.” | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Not yet prepared |
 
 The scene's exterior descriptions, action and stage directions are not spoken. Do not add scene headings, narration or sound effects to the clean dialogue read-through.
@@ -55,3 +55,7 @@ The user listened to Chunk 01 and confirmed all checks passed on 30 December 202
 ## Chunk 02 preparation
 
 Chunk 02 dialogue and ElevenLabs instructions were prepared in the [Chunk 02 README](Chunk_02/README.md). The silent missed-call action is not spoken. The uploaded MP3 has passed technical verification: 338,765 bytes, 20.114 seconds, 44.1 kHz, 128 kbps, mono. User listening approval is pending.
+
+## Chunk 02 approval
+
+The user listened to Chunk 02 and confirmed all checks passed on 30 December 2026. No regeneration is required. Chunk 03 may now be prepared.
