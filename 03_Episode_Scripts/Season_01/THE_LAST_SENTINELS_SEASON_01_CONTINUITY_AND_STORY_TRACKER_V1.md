@@ -494,3 +494,11 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - Scene 4 Chunk 01 remains prepared, not generated. Its tagged dialogue contains the first eight dialogue turns of Scene 4 and matches Complete Screenplay V1.14 exactly.
 - The chunk README and Scene 4 read-through log now cite Complete Screenplay V1.14. Approved voice IDs and concise inline performance tags are retained.
 - Output filename remains `E01_S04_READTHROUGH_CHUNK_01_V01.mp3`. Generate and review this chunk before preparing Chunk 02.
+
+
+### 17.11 Scene 4 Chunk 01 upload verification — 30 December 2026
+
+- `E01_S04_READTHROUGH_CHUNK_01_V01.mp3` has been uploaded and verified in the Scene 4 Chunk 01 GitHub folder.
+- File size: 662,683 bytes. MP3 frame duration: approximately 40.36 seconds.
+- Status is uploaded, not yet approved. Listening review for exact dialogue, repetitions, speaker transitions and delivery is still required.
+- Scene 4 Chunk 02 remains on hold until Chunk 01 is approved.
