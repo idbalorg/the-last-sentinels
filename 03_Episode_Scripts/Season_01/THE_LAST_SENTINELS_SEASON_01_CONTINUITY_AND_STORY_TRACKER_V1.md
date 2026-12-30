@@ -560,4 +560,12 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - The user confirmed listening review and approval of `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`.
 - Chunk 02 duration remains verified at 38.84 seconds. Chunk 01 is also approved at 45.79 seconds.
 - Both Scene 5 chunks are approved. Combined verified duration: approximately **1 minute 24.63 seconds**.
-- Complete Scene 5 read-through assembly is the next production step. The assembled file has not yet been created or uploaded.
+- The complete assembled read-through was subsequently uploaded and reviewed by the user; see entry 17.20. Final approval of the assembled file remains pending.
+
+
+### 17.20 Scene 5 complete assembled read-through upload and review — 30 December 2026
+
+- `E01_S05_COMPLETE_READTHROUGH_V01.MOV` is present in the Scene 5 parent folder on GitHub main.
+- File size: 3,285,978 bytes. The MOV movie-header duration was parsed and verified at **84.684 seconds (1:24.684)**.
+- The user confirmed the assembled file was generated, reviewed and uploaded.
+- Status: uploaded and user-reviewed. Do not mark the assembled file approved until the user explicitly confirms final approval.
