@@ -2,13 +2,13 @@
 
 **Scene:** The Road to Kordai  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** In progress; Chunk 01 generated, uploaded and technically verified. Awaiting user listening approval.
+**Overall status:** In progress; Chunk 01 generated, uploaded, technically verified and approved. Chunk 02 is next.
 
 ## Chunk status
 
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
-| 01 | Vehicle 01 radio check and road conversation | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | 28.369 sec | Uploaded; awaiting listening approval |
+| 01 | Vehicle 01 radio check and road conversation | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | 28.369 sec | Approved by user, 30 Dec 2026 |
 | 02 | Vehicle 02 conversation | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | Pending | Not yet prepared |
 | 03 | Roadside observation and Kordai arrival exchange | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Pending | Not yet prepared |
 
@@ -21,7 +21,7 @@
 - Musa Gambo: `QzgNa8Mw4kA1WeoR8I87`
 - Tamuno Briggs: `0eRpiH2DPOV603UHAMpI`
 
-## Chunk 01 technical verification\n\n- GitHub file: `E01_S07_READTHROUGH_CHUNK_01_V01.mp3`\n- File size: 470,840 bytes.\n- Duration: 28.369 seconds (1,086 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).\n- GitHub blob SHA: `9b05a04c88e6b647a46aa23dce057c3ddf5fa259`.\n- Technical file verification: passed. User listening approval: pending.\n\n## Workflow
+## Chunk 01 technical verification\n\n- GitHub file: `E01_S07_READTHROUGH_CHUNK_01_V01.mp3`\n- File size: 470,840 bytes.\n- Duration: 28.369 seconds (1,086 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).\n- GitHub blob SHA: `9b05a04c88e6b647a46aa23dce057c3ddf5fa259`.\n- Technical file verification: passed. User listening approval: passed on 30 December 2026.\n\n## Workflow
 
 1. Prepare each chunk from the exact dialogue in Complete Screenplay V1.14.
 2. Use concise performance tags where useful; tags are not spoken.
@@ -32,3 +32,7 @@
 7. Diagnose any unexpected repeated or extra lines against the exact submitted dialogue before considering regeneration.
 8. Add radio processing later to a duplicate, preserving the clean read-through.
 
+
+## User approval
+
+Chunk 01 was listened to and approved by the user on 30 December 2026. All checks passed; no regeneration is required. Proceed to Chunk 02.
