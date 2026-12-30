@@ -39,3 +39,14 @@ The existing Scene 7 images were inspected against the screenplay seating alloca
 - **D — Musa/Zainab:** both are shown together in one vehicle, but Musa and Zainab travel in separate vehicles.
 
 Keep the approved exterior road, roadside pause and Kordai arrival images. Do not regenerate them for this seating correction. Replace only B, C and D, then review the three replacements as a continuous sequence before approval.
+
+
+## Replacement image approval — 30 December 2026
+
+All three replacement interior images have now been generated, uploaded and approved:
+
+- **Shot 7B — Vehicle 01:** `E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.jpeg`. Chukwudi drives, Ibrahim occupies the front passenger seat and Musa occupies the rear seat. Vehicle direction and rear seating were checked.
+- **Shot 7C — Vehicle 02:** `E01_S07_C_VEHICLE_02_CORRECT_SEATING_V02.jpeg`. Tamuno drives, Tunde occupies the front passenger seat and Zainab occupies the rear seat. The rear seat faces forward, aligned with the front seats, and the vehicle direction was checked.
+- **Shot 7D — Vehicle 02 reaction insert:** `E01_S07_D_TUNDE_MISSED_CALL_VEHICLE_02_V01.jpeg`. Tunde is shown in the front passenger seat reacting to the missed call. Tamuno remains the driver; Zainab remains in the rear seat as continuity requires.
+
+The three replacement images are approved. Retain the approved exterior shots 7A, 7E and 7F. Do not regenerate the approved Scene 7 images unless a new, specific continuity issue is identified.
