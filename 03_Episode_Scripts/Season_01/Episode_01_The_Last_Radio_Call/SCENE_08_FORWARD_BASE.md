@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 8 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 8: Forward Base
 **Location:** SDF Kordai Forward Operations Base, Veyara Region  
@@ -31,59 +33,47 @@ They shake hands.
 
 **ADEBISI:** Nothing confirmed. We have contacted the regional control station and the last known receiving point. No one has established contact.
 
-**IBRAHIM:** Has anyone been sent to check the last confirmed position?
+**IBRAHIM:** Has anyone checked the last confirmed position?
 
-**ADEBISI:** A local patrol is already at the last confirmed position. They have completed an initial check and will brief your team there.
-
-**IBRAHIM:** Let's get the details.
+**ADEBISI:** A local patrol is there. They've completed an initial check and will brief you at the junction.
 
 ### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EARLY AFTERNOON
 
 Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen corridor is displayed.
 
-**ADEBISI:** This is the route shown on the original movement plan. The convoy departed Kordai and was expected to continue towards Meruba. The amended sheet points to a different route, but the supporting approval is missing.
+**ADEBISI:** This is the original movement plan to Meruba. The amended sheet points to a different route, but its supporting approval is missing.
 
-He points to another marker.
+He traces the amended line across the map and marks the later diversion branch on the corridor map.
 
-**ADEBISI:** This is Dabira Junction, the last confirmed position in the movement record.
+**ADEBISI:** It does not turn at this junction.
 
-**ZAINAB:** Who confirmed this position?
+He points to Dabira Junction.
 
-**ADEBISI:** The regional control station. It came from the convoy's last routine check-in.
+**ADEBISI:** The regional station confirmed this as the convoy's last routine check-in.
 
-**ZAINAB:** And the emergency transmission?
+**ZAINAB:** And the route-verification transmission?
 
-**ADEBISI:** We received a copy. It was forwarded to us after the convoy failed to make its next check-in.
+**ADEBISI:** Received by the regional station at 18:42. Kordai got its copy only after the missed check-in.
 
-**TAMUNO:** Do you still have the original recording?
+**ZAINAB:** Someone had this all night?
 
-**ADEBISI:** The communications section has the file we received.
+**ADEBISI:** The regional station had the original. I don't yet know why the copy reached us so late.
 
-**TAMUNO:** I need to know whether it's the original or an exported copy.
+**TAMUNO:** Is the file here the original?
 
-**ADEBISI:** I'll have someone check.
+**ADEBISI:** I'll have communications verify that.
 
-**CHUKWUDI:** Have they sent a written report?
+**CHUKWUDI:** Has the patrol sent a report?
 
-**ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
+**ADEBISI:** Only a brief radio update. They'll give you the details at Dabira.
 
-**ADEBISI:** Not yet. Their radio update was brief. I'll ask them to give your team a full account at the location.
+**TUNDE:** Do we have the names of everyone in the convoy?
 
-**MUSA:** Did they report anything unusual along the road?
+**ADEBISI:** We have the passenger and driver list. I'll send it to you.
 
-**ADEBISI:** Not in their last update.
+**IBRAHIM:** I also need the complete movement record and all available communication files.
 
-**TUNDE:** Any information about the people travelling in the convoy?
-
-**ADEBISI:** We have the passenger and driver list. I can arrange for it to be brought here.
-
-**TUNDE:** Please do. We need to know how many people we're looking for.
-
-**IBRAHIM:** Captain, I need three things. The complete convoy movement record, the original communication files and the patrol's latest position.
-
-**ADEBISI:** I'll arrange it.
-
-**ADEBISI:** I should warn you. There's been some pressure to resolve this quickly. The convoy was carrying relief supplies, and people are already asking questions.
+**ADEBISI:** I'll arrange it. There's pressure to resolve this quickly. People are already asking about the relief supplies.
 
 **IBRAHIM:** Our priority is to locate the convoy and establish the condition of everyone involved.
 
