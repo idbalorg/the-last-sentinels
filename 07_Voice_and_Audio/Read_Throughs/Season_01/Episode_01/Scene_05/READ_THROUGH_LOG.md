@@ -2,14 +2,14 @@
 
 **Scene:** The Commander's Decision  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 approved; Chunk 02 uploaded and duration-verified, awaiting user listening approval.
+**Overall status:** Both chunks uploaded, duration-verified and approved by the user; complete Scene 5 assembly is next.
 
 ## Chunk status
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
 | 01 | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | 0:45.79 | Uploaded, duration-verified and user-approved |
-| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | 0:38.84 | Uploaded and duration-verified; awaiting user approval |
+| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | 0:38.84 | Uploaded, duration-verified and user-approved |
 
 ## Planned split
 
@@ -31,7 +31,7 @@
 2. Chunk 01 dialogue, voice assignments and README prepared and verified.
 3. Chunk 01 generated, uploaded, duration-verified and approved by the user.
 4. Chunk 02 dialogue, voice assignments and README prepared and verified against Complete Screenplay V1.14.
-5. Chunk 02 generated, uploaded and duration-verified; user listening review and approval pending.
+5. Chunk 02 generated, uploaded, duration-verified and approved by the user.
 6. Assemble the approved chunks into the complete Scene 5 read-through and upload it to this parent folder.
 7. Update this log and the Season One Continuity Tracker after each confirmed milestone.
 
@@ -52,4 +52,8 @@ Performance tags are production guidance, not spoken words. Preserve the exact s
 - Output filename: `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`.
 - File size: 638,442 bytes.
 - MP3 duration: 38.84 seconds (1,487 MPEG-1 Layer III frames; 44.1 kHz, 128 kbps).
-- Status: uploaded and duration-verified; awaiting user listening approval.
+- Status: uploaded, duration-verified and approved by the user.
+
+## Approval confirmation
+
+The user has listened to and approved Chunk 02. Both Scene 5 chunks are now approved. Their verified durations total approximately 1 minute 24.63 seconds. The complete Scene 5 read-through assembly is the next production step; the assembled file has not yet been created or uploaded.
