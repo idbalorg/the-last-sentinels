@@ -10,7 +10,7 @@
 |---|---|---|---:|---|
 | 01 | Vehicle 01 radio check and road conversation | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | 28.369 sec | Approved by user, 30 Dec 2026 |
 | 02 | Vehicle 02 conversation | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | 20.114 sec | Approved by user, 30 Dec 2026 |
-| 03 | Roadside observation and Kordai arrival exchange | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Pending | Not yet prepared |
+| 03 | Roadside observation and Kordai arrival exchange | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Pending | Prepared; awaiting generation |
 
 ## Voice continuity
 
@@ -52,3 +52,7 @@ Chunk 02 dialogue and generation instructions are prepared in `Chunk_02/README.m
 ## Chunk 02 user approval
 
 Chunk 02 was listened to and approved by the user on 30 December 2026. All checks passed; no regeneration is required. Proceed to Chunk 03.
+
+## Chunk 03 preparation
+
+Chunk 03 dialogue and ElevenLabs instructions are prepared in `Chunk_03/README.md`. Await the user's MP3 upload, then verify the file and duration before listening approval.
