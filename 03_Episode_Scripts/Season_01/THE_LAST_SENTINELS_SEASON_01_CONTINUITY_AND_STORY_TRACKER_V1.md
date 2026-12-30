@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## Season One Continuity and Story Tracking Document
-**Version:** 1.6  
+**Version:** 1.7  
 **Status:** Working production control document  
 **Season:** The Missing Convoy
 
@@ -338,7 +338,7 @@ The current master screenplay is **Episode One Complete Screenplay V1.13**. The 
 - Scenes 8–11 were tightened to reduce repeated exposition and distinguish the patrol status update, the Dabira warning file, the live 18:22 transmission and the 19:18 signal.
 - V1.9 made a focused pacing edit to Scenes 4 and 6. Scene 4 removed a short, non-essential exchange about the timing of outstanding records. Scene 6 removed repeated movement-record and communications-status dialogue already established earlier, while retaining equipment preparation, character interaction, the team's readiness and Ibrahim's final instruction.
 - V1.11 establishes the planned Kordai-Meruba road distance as approximately 310 km and the amended branch as roughly one hour beyond Dabira. It treats the gap between the 15:35 check-in and 18:42 query as an unresolved clue; the internal case file records an ordered hold but Episode One does not reveal it.
-- V1.11 revises the Dabira exchange to ask where the convoy was during that interval. The warning is played through the tablet speaker so the whole team hears it, and Scene 9 runs directly into Scene 10 without a repeated playback.
+- V1.11 revises the Dabira exchange to ask where the convoy was during that interval. The warning is played through the speaker on Tamuno's handheld communications unit so the whole team hears it, and Scene 9 runs directly into Scene 10 without a repeated playback. (The earlier tablet reference is superseded.)
 - The Kordai report explicitly keeps the three communications sources separate: the 18:42 route-verification file, the undated warning file and the live 18:22 vehicle recordings.
 - V1.13 revises Scene 3: Zainab refers back to the communications-test log she showed Tamuno in Scene 1; the second speaker in the 18:42 transmission is a separate casting role from the Dabira warning; Ibrahim asks about contact with all four vehicles; and redundant movement-record summary dialogue is removed.\n- The 18:22 message, the unexplained forwarding delay and the final 19:18 signal remain unresolved.\n- Deferred continuity question C-12: Scene 3 says the movement-record destination field is blank, while Scene 8 shows Adebisi tracing the amended route and diversion branch. Decide before Episode One lock whether the map is based on a different/more complete copy or whether a clarification is needed. Do not change either scene during the current Scene 3 recording preparation.
 
@@ -372,6 +372,41 @@ Do not mark an item CONFIRMED or LOCKED simply because it appears in a draft. It
 
 ---
 
-**End of Season One Continuity and Story Tracking Document V1.3**
+**End of Season One Continuity and Story Tracking Document V1.7**
 
 **Canon note:** Items marked OPEN or WORKING are not established facts. The approved Story Bible, Character Bible, Aderia World and Geography Bible, and Military and Institutional Structure Bible remain the controlling references for existing canon.
+
+
+## 17. Latest production-control checkpoint — 30 December 2026
+
+**Current screenplay authority:** Episode One Complete Screenplay V1.13. This is a working draft, not a production lock.
+
+### Confirmed patrol-leader continuity
+- Staff Sergeant Nura Adamu is the current local patrol leader.
+- Nura and the patrol are at Dabira Junction before the Sentinels arrive. Nura gives the field briefing there in Scene 9.
+- Nura is not physically present at Kordai in Scene 8. Captain Adebisi or generic base staff relays the preliminary patrol update.
+- The old Sergeant Haruna Sule character notes are archived and superseded. Do not use them as current character or visual references.
+- Nura's candidate voice remains unapproved until reviewed by the user.
+
+### Warning playback continuity
+- The separate warning audio first plays at the end of Scene 9 through the speaker on Tamuno's handheld communications unit.
+- Scene 10 continues immediately without a second playback.
+- The earlier tablet reference in the historical V1.11 note is superseded.
+
+### Current documentation state
+- Episode One screenplay README now identifies V1.13 as the sole dialogue authority.
+- The latest storyboard file in the repository is V1.2. Its original alignment notes reference an earlier screenplay, so scene-level details must be checked against V1.13.
+- Scene 7 README now records the approved seating allocation and removes the impossible face-to-face Musa/Zainab staging.
+- Scene 8 README now records all five existing approved images and clarifies that Shot 8.3 must not identify the person shown as Nura at Kordai.
+- Scene 9 and Scene 10 READMEs now identify the handheld communications unit as the playback device.
+
+### Open checks before Episode One lock
+1. Review Scene 7 Shots B, C and D at full resolution against the established seating allocation. Do not regenerate unless a material mismatch is confirmed.
+2. Review Scene 8 Shot 8.3's actual image to determine whether it depicts Nura at Kordai or can be used as generic/Adebisi-led report coverage. Remove or replace only if the frame contradicts the scene.
+3. Compare all individual scene files and storyboard READMEs with screenplay V1.13; the master screenplay remains the dialogue authority.
+4. Audit approved Scene 1 and Scene 2 audio/dialogue against V1.13. Record material differences and preserve takes unless a mismatch affects story, continuity or comprehension.
+5. Verify the live 18:22 transmission relay/recording logic between Vehicle 01 and Vehicle 02 in Scene 11.
+6. Resolve the Scene 3 blank destination field versus Scene 8 route-map depiction (continuity clue C-12) before Episode One lock.
+7. Recalculate runtime from assembled scenes against the agreed guide: Episode One approximately 22–25 minutes; Episodes Two onward generally 15–20 minutes. Pacing takes priority.
+
+Do not mark any of these open checks complete until the relevant source image, script, audio or repository record has been inspected.
