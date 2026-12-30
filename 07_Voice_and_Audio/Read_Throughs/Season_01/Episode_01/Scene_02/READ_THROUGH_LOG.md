@@ -23,6 +23,12 @@
 - Chunk 03 contains only in-room dialogue. User confirmed all five speakers sounded good.
 - Chunk 04 contains only in-room dialogue. User listened and approved the 15-second recording.
 
-## Next step
+## Final assembled read-through
 
-All four Scene 2 chunks are uploaded and approved. Next: assemble the four approved chunks into one continuous Scene 2 read-through, then upload the assembled file and update this log.
+- **File:** `E01_S02_COMPLETE_READTHROUGH_V01.MOV`
+- **Location:** `Final_Scene_Read/`
+- **Status:** Uploaded to GitHub and verified.
+- **Source audio duration:** 1 minute 28 seconds across the four approved chunks.
+- **GitHub file:** [E01_S02_COMPLETE_READTHROUGH_V01.MOV](Final_Scene_Read/E01_S02_COMPLETE_READTHROUGH_V01.MOV)
+
+All four source chunks and the assembled Scene 2 read-through are now uploaded. The assembled file is present in the repository.
