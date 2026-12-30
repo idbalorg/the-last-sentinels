@@ -1,0 +1,49 @@
+# Episode 1, Scene 7 — The Road to Kordai
+
+**Screenplay authority:** Complete Screenplay V1.14  
+**Scene:** 7 — The Road to Kordai  
+**Location/time:** Nambara–Kordai highway, Veyara Region; Day Two, 07:30–13:30  
+**Status:** Read-through preparation in progress. Chunk 01 prepared; not yet generated or approved.
+
+## Scene purpose and continuity
+
+The team travels from Nambara to Kordai in two SDF vehicles. Keep the dialogue grounded and conversational. The journey is routine travel, not an action sequence.
+
+Preserve the established seating:
+- Vehicle 01: Chukwudi driving, Ibrahim front passenger, Musa rear.
+- Vehicle 02: Tamuno driving, Tunde front passenger, Zainab rear.
+
+Vehicle 01 leads; Vehicle 02 follows. Keep the radio exchange between vehicles clear. Tamuno's lines marked (V.O.) are heard over the radio.
+
+## Planned read-through chunks
+
+| Chunk | Coverage | Output filename | Status |
+|---|---|---|---|
+| 01 | Vehicle 01 communications check and road conversation, from Tamuno's “Lead vehicle, communications check” through Ibrahim's “Keep monitoring the route.” | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | Prepared; awaiting generation |
+| 02 | Vehicle 02 conversation, from Tunde's “Any progress with that recording?” through Zainab's “Maybe you should listen to him more often.” | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | Not yet prepared |
+| 03 | Roadside breakdown observation and Kordai arrival exchange, from Musa's “Vehicle ahead” through Ibrahim's “Good. Let's get there.” | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Not yet prepared |
+
+The scene's exterior descriptions, action and stage directions are not spoken. Do not add scene headings, narration or sound effects to the clean dialogue read-through.
+
+## Voice assignments
+
+- Ibrahim Danjuma: `yP3RlBtqaQVte5ll6BD4`
+- Chukwudi Okafor: `dc7m1W7nUwsQVc0mUx8I`
+- Zainab Bello: `RKURfuL1ZTzCFuytQfFw`
+- Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
+- Musa Gambo: `QzgNa8Mw4kA1WeoR8I87`
+- Tamuno Briggs: `0eRpiH2DPOV603UHAMpI`
+
+## Production rules
+
+- Use concise inline ElevenLabs performance tags before dialogue where they improve delivery.
+- Tags are delivery instructions, not spoken words.
+- Preserve every screenplay line exactly. Do not add, remove, paraphrase or repeat dialogue.
+- Generate clean dialogue first. Add radio processing later to a duplicate; do not bake effects into this read-through.
+- After each upload, verify the MP3 exists and check its actual duration and technical properties.
+- Listen and obtain the user's approval before preparing the next chunk.
+- If ElevenLabs produces repeated or extra words, compare the audio against the exact submitted text and diagnose the affected passage before considering any regeneration. Do not regenerate a whole chunk by default.
+
+## Source
+
+Complete Screenplay V1.14, Scene 7. The complete screenplay remains the authority for dialogue and scene direction.
