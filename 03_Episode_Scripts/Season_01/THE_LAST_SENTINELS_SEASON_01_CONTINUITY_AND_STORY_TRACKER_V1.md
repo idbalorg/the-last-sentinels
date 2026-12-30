@@ -480,3 +480,10 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - Scene 8 storyboard README now identifies Complete Screenplay V1.14 as its current authority; its prior V1.13 references have been removed.
 - Scene 11 storyboard README now identifies Complete Screenplay V1.14 and contains one consolidated 19:05 comparison note. The duplicated comparison statement was removed.
 - The Scene 11 comparison remains a screenplay continuity beat; no additional storyboard image is required.
+
+
+### 17.9 Episode One folder README authority update — 30 December 2026
+
+- Episode One folder README now identifies Complete Screenplay V1.14 as the sole dialogue and scene-direction authority.
+- It records that individual Scene 1–11 files are refreshed supporting copies and that Scene 1–2 V01 audio remains historical pending current-version verification.
+- Older V1.13 authority references in this README were replaced. Storyboard V1.2 remains a historical storyboard file and must be checked against V1.14 where relevant.
