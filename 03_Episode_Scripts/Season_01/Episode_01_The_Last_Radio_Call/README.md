@@ -8,7 +8,7 @@ This folder contains the Episode One screenplay materials and supporting scene d
 ## Master documents
 
 - [Complete Screenplay V1.13](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md) — current dialogue authority.
-- [Episode One Storyboard V1.1](EPISODE_01_STORYBOARD_V1_1.md) — storyboard reference; check scene-level notes against current screenplay before production.
+- [Episode One Storyboard V1.2](EPISODE_01_STORYBOARD_V1_2.md) — latest storyboard file in the repository. Its original alignment notes reference an earlier screenplay; verify affected scene details against screenplay V1.13 before production.
 - [Episode One Continuity Review V1.3](EPISODE_01_CONTINUITY_REVIEW_V1.md) — historical review document; not a substitute for the current screenplay or correction register.
 - [Episode One Consolidated Correction Plan V1.5](EPISODE_01_CONSOLIDATED_CORRECTION_PLAN_V1.md) — historical correction register with the latest production checkpoint appended.
 
