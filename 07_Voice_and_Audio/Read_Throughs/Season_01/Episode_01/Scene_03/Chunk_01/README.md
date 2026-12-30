@@ -3,7 +3,7 @@
 **Scene:** Two Different Accounts  
 **Screenplay source:** Complete Screenplay Draft V1.13  
 **Output filename:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`  
-**Status:** Uploaded; awaiting listening approval
+**Status:** Approved after listening
 
 ## Voice assignments
 
@@ -48,7 +48,7 @@ Keep that distinction clear. What else?
 - **Uploaded file:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`
 - **Reported duration:** 39 seconds
 - **Generation change:** Performance tags were removed from the submitted text. The user selected the existing VO voice instead of the SDF Duty Officer voice for the unknown second speaker.
-- **Status:** File is present on GitHub. Listening approval is pending.
+- **Status:** User listened and confirmed there are no repeated phrases. Chunk approved.
 
 ## Generation notes
 
