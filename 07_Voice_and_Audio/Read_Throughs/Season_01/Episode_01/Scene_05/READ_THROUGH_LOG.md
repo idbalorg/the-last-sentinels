@@ -2,14 +2,14 @@
 
 **Scene:** The Commander's Decision  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 uploaded and approved; Chunk 02 preparation is next.
+**Overall status:** Chunk 01 uploaded and approved; Chunk 02 prepared and ready for generation.
 
 ## Chunk status
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
 | 01 | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | 0:45.79 | Uploaded, duration-verified and user-approved |
-| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | — | Planned; awaiting preparation |
+| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | — | Prepared; ready for ElevenLabs generation |
 
 ## Planned split
 
@@ -30,7 +30,7 @@
 1. Regional Commander voice assignment recorded and approved.
 2. Chunk 01 dialogue, voice assignments and README prepared and verified.
 3. Chunk 01 generated, uploaded, duration-verified and approved by the user.
-4. Prepare Chunk 02 against Complete Screenplay V1.14.
+4. Chunk 02 dialogue, voice assignments and README prepared and verified against Complete Screenplay V1.14.
 5. Generate, upload, verify and listen-review Chunk 02.
 6. Assemble the approved chunks into the complete Scene 5 read-through and upload it to this parent folder.
 7. Update this log and the Season One Continuity Tracker after each confirmed milestone.
@@ -43,3 +43,11 @@
 - User confirmed listening review and approval.
 
 Performance tags are production guidance, not spoken words. Preserve the exact screenplay dialogue. Do not mark any further chunk approved until the user confirms listening review.
+
+## Chunk 02 preparation
+
+- README and tagged dialogue prepared from Complete Screenplay V1.14, Scene 5.
+- Coverage: Ibrahim's “Good. Nobody goes beyond what is authorised.” through “Prepare to move.”
+- Four assigned voices: Ibrahim, SDF Duty Officer, Chukwudi and Musa.
+- Output filename: `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`.
+- Status: prepared and ready for generation; not yet generated or approved.
