@@ -2,14 +2,14 @@
 
 **Scene:** The Last Known Point  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 approved by the user. Chunk 02 generated, uploaded and technically verified; awaiting user listening approval.
+**Overall status:** Both chunks approved by the user on 30 December 2026. Scene 9 read-through complete.
 
 ## Chunk status
 
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
 | 01 | Arrival, Nura's patrol briefing and timing discussion through “That's what we report.” | `E01_S09_READTHROUGH_CHUNK_01_V01.mp3` | 33.149 sec | Uploaded; technical verification passed; approved by the user on 30 December 2026 |
-| 02 | Civilian witness, evidence assessment, authority decision and warning-file playback | `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` | 64.836 sec | Uploaded; technical verification passed; awaiting user listening approval |
+| 02 | Civilian witness, evidence assessment, authority decision and warning-file playback | `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` | 64.836 sec | Uploaded; technical verification passed; approved by the user on 30 December 2026 |
 
 ## Chunk 01 technical verification
 
@@ -32,7 +32,7 @@
 - Duration: 64.836 seconds
 - Git blob SHA: `b4bfb5596e5d0f74d8ce9eed21ff26376d728c21`
 - Complete frame stream parsed; zero skipped bytes and no trailing partial frame.
-- User listening approval: pending.
+- User listening approval: approved by the user on 30 December 2026.
 
 [Open Chunk 02 MP3 on GitHub](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_09/Chunk_02/E01_S09_READTHROUGH_CHUNK_02_V01.mp3)
 
