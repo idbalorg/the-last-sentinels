@@ -2,14 +2,14 @@
 
 **Scene:** Forward Base  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 generated, uploaded and technically verified; awaiting user listening approval.
+**Overall status:** Chunk 01 approved; Chunk 02 prepared and awaiting generation.
 
 ## Chunk status
 
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
-| 01 | Arrival, Adebisi introduction, patrol update and first movement-map briefing | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | 52.846 sec | Technical verification passed; user approval pending |
-| 02 | Original-file check, outstanding records, passenger list and limited-assessment approval | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | — | Planned; prepare after Chunk 01 approval |
+| 01 | Arrival, Adebisi introduction, patrol update and first movement-map briefing | `E01_S08_READTHROUGH_CHUNK_01_V01.mp3` | 52.846 sec | Technically verified and approved by user, 30 Dec 2026 |
+| 02 | Original-file check, outstanding records, passenger list and limited-assessment approval | `E01_S08_READTHROUGH_CHUNK_02_V01.mp3` | — | Prepared; awaiting generation |
 
 ## Voice continuity
 
@@ -39,12 +39,13 @@
 7. Diagnose unexpected repeated or extra lines against the submitted dialogue before considering regeneration.
 8. Add radio processing later to a duplicate, preserving the clean master.
 
-## Chunk 01 technical verification
+## Chunk 01 technical verification and approval
 
 - File size: 862,468 bytes.
 - Duration: 52.846 seconds (2,023 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).
 - GitHub blob SHA: `0e87fce681811da0f8d5919b718774c09f3f4782`.
-- Technical verification passed; user listening approval pending.
+- Technical verification passed.
+- User confirmed all checks and approved Chunk 01 on 30 December 2026.
 
 ## Source
 
