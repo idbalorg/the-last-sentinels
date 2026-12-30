@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 7 — The Road to Kordai  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Generated, uploaded and technically verified; awaiting user listening approval.  
+**Status:** Generated, uploaded, technically verified and approved by the user on 30 December 2026.  
 **Output filename:** `E01_S07_READTHROUGH_CHUNK_03_V01.mp3`
 
 ## Coverage
@@ -81,3 +81,8 @@ Good. Let's get there.
 ## Source
 
 Complete Screenplay V1.14, Scene 7, final highway and Kordai arrival dialogue. Dialogue reproduced verbatim.
+
+
+## User listening approval
+
+The user reviewed and approved Chunk 03 on 30 December 2026. No regeneration required.
