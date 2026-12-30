@@ -3,8 +3,20 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 9 — The Last Known Point  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Prepared for generation; not yet generated or approved.  
+**Status:** Generated and uploaded; technical verification passed; awaiting user listening approval.  
 **Output filename:** `E01_S09_READTHROUGH_CHUNK_01_V01.mp3`
+
+## Audio file
+
+[Open the uploaded MP3 on GitHub](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_09/Chunk_01/E01_S09_READTHROUGH_CHUNK_01_V01.mp3)
+
+- File size: 547,327 bytes
+- Duration: 33.149 seconds
+- MPEG-1 Layer III frames: 1,269
+- Sample rate: 44.1 kHz
+- Bitrate: 128 kbps
+- Git blob SHA: `047e9b03355c7d5d3b82906263a4f8ad63eb307f`
+- Verification: complete frame stream parsed; no skipped bytes or trailing partial frame.
 
 ## Coverage
 
@@ -79,6 +91,10 @@ That's what we report.
 - Do not voice the civilian witness in this chunk. His lines belong to Chunk 02 and depend on a separate voice design still awaiting approval.
 - Do not add radio effects. This is a clean read-through.
 - Export as MP3 using the exact filename above.
+
+## Review gate
+
+Technical verification is complete. User listening review and approval are still pending. Do not prepare Chunk 02 until the user confirms this chunk is approved.
 
 ## Source
 
