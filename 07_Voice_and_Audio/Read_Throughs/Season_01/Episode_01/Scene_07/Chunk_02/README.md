@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 7 — The Road to Kordai  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Generated, uploaded and technically verified; awaiting user listening approval.  
+**Status:** Generated, uploaded, technically verified and approved by the user on 30 December 2026.  
 **Output filename:** `E01_S07_READTHROUGH_CHUNK_02_V01.mp3`
 
 ## Coverage
@@ -79,3 +79,8 @@ Maybe you should listen to him more often.
 ## Source
 
 Complete Screenplay V1.14, Scene 7, Vehicle 02 section. Dialogue reproduced verbatim.
+
+## User listening approval
+
+- User confirmed all listening checks passed and approved Chunk 02 on 30 December 2026.
+- No regeneration required.
