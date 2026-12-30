@@ -35,7 +35,7 @@ The voice remains unidentified. The recording's original time and source remain 
 |---|---|---|---|
 | 10.1 V02 | Preparing the Recording for Playback | E01_S10_A_PREPARING_RECORDING_FOR_PLAYBACK_V02.jpeg | APPROVED; use at end of Scene 9 |
 | 10.2 V01 | The Warning Plays | E01_S10_B_THE_WARNING_PLAYS_V01.jpeg | APPROVED; use at end of Scene 9, with speaker playback |
-| 10.3 V01 | Team Reacts / Weighs the Warning | E01_S10_C_TEAM_REACTS_TO_WARNING_V01.jpeg | APPROVED; Scene 10 discussion coverage |
+| 10.3 V01 | Team Reacts / Weighs the Warning | E01_S10_C_SOURCE_UNCERTAINTY_V01.jpeg | APPROVED; Scene 10 discussion coverage |
 | 10.4 V01 | Decision to Preserve and Report | E01_S10_D_DECISION_TO_REPORT_V01.jpeg | APPROVED; Scene 10 decision coverage |
 
 Shots 10.1 and 10.2 now cover the playback beat at the end of Scene 9. Their source files remain in this folder for now. Shots 10.3 and 10.4 cover the continuing Scene 10 discussion and decision. Do not regenerate approved images solely because their editorial placement has changed.
