@@ -1,113 +1,117 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Draft – Version 1.5
+
+**Dialogue authority:** Episode One Complete Screenplay V1.13. This scene file is aligned to the master screenplay and must not be treated as an independent dialogue authority.
 
 ## Scene 11: The Call That Should Not Exist
-**Location:** SDF Kordai Forward Operations Base, Veyara Region  
+**Location:** Veyara-Darsen corridor and SDF Kordai Forward Operations Base, Veyara Region  
 **Day:** Two  
-**Time:** 18:22–19:18, evening
+**Time:** 17:05–19:18, evening
 
-### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EVENING
+### EXT. VEYARA-DARSEN CORRIDOR – MOVING – EVENING
 
-The six Sentinels return to the operations room. Captain Adebisi stands beside the communications console.
+The two SDF vehicles travel back towards Kordai. Vehicle 01 leads. Chukwudi drives, Ibrahim sits in the front passenger seat and Musa is in the rear. In Vehicle 02, Tamuno drives, Tunde sits beside him and Zainab is in the rear.
 
-**IBRAHIM:** You said there was another update.
+Both vehicles keep their radios tuned to the convoy's assigned channel, as requested by Kordai Base.
 
-**ADEBISI:** Yes. It was received at 18:22 while your vehicles were returning from Dabira Junction. The operator preserved the live reception immediately.
+### INT. VEHICLE 01 – MOVING – 18:22
 
-Tamuno moves towards the console.
-
-**TAMUNO:** Was it recorded?
-
-**ADEBISI:** Yes. But there's something you should hear first.
-
-The communications operator plays the recording. Static fills the room.
+A burst of static breaks through the radio.
 
 **UNKNOWN VOICE (V.O.):** Kordai Control... this is Unity Relief Convoy V-D/17.
 
-Everyone looks towards the speaker.
+Chukwudi glances at Ibrahim. Ibrahim reaches for the radio recorder.
 
 **UNKNOWN VOICE (V.O.):** We received your message. Do not send anyone along the route listed in the movement record.
 
-The transmission breaks. A few seconds of static follow. Then the voice returns.
+The signal breaks, then returns.
 
 **UNKNOWN VOICE (V.O.):** Repeat... do not trust the movement record.
 
-The recording ends.
+The transmission ends.
 
-Silence.
+**IBRAHIM:** Did Kordai send a message?
 
-**TUNDE:** Did they just say not to trust the movement record?
+**MUSA:** Not that we know of. So who are they answering?
 
-**CHUKWUDI:** Was the transmission live, or was this another forwarded recording?
+Ibrahim keys the inter-vehicle radio.
 
-**ADEBISI:** Live. The operator received it while your team was on the road back here.
+**IBRAHIM:** Vehicle Two, did you copy that transmission?
 
-Tamuno checks the recording details.
+### INT. VEHICLE 02 – MOVING – CONTINUOUS
 
-**TAMUNO:** It came through the channel assigned to the convoy. That confirms the channel used, not the identity or location of the sender.
+Tamuno keeps his eyes on the road. Zainab leans forward slightly.
 
-**ZAINAB:** Can we confirm it came from one of their vehicles?
+**TAMUNO:** Copied. We heard it clearly. Our receiver has captured the transmission too.
 
-**TAMUNO:** Not from the recording alone.
+**TUNDE:** Was that really the convoy?
 
-**MUSA:** If someone has access to their channel, that doesn't mean they're with the convoy.
+**ZAINAB:** We don't know. The call sign can be repeated. It doesn't prove who's speaking.
 
-**IBRAHIM:** Exactly.
+**TAMUNO:** I'm preserving the reception from this vehicle. Don't switch channels.
 
-He turns to the communications operator.
+### INT. VEHICLE 01 – MOVING – CONTINUOUS
 
-**IBRAHIM:** Did anyone respond?
+**CHUKWUDI:** Sir, should we respond?
 
-**COMMUNICATIONS OPERATOR:** No, sir. The transmission ended before we could establish contact.
+**IBRAHIM:** No. We don't know who is on the other end. Keep recording and maintain the route to Kordai.
 
-**IBRAHIM:** Has another attempt been made?
 
-**COMMUNICATIONS OPERATOR:** We've tried twice. No response.
 
-**TAMUNO:** Sir, there's something else.
+Ibrahim keys the inter-vehicle radio again.
 
-**IBRAHIM:** Go ahead.
+**IBRAHIM:** Vehicle Two, preserve your recording. No response to the caller.
 
-**TAMUNO:** The earlier transmission and this one appear to use the same assigned channel. But the signal characteristics are different. I need the original files before I can say more.
+**TAMUNO (V.O.):** Understood.
 
-**ZAINAB:** Could someone else be using their channel?
+### EXT. SDF KORDAI FORWARD OPERATIONS BASE – EVENING
 
-**TAMUNO:** It's possible.
+The two vehicles enter the base. The team disembarks and moves directly to the operations room.
 
-**CHUKWUDI:** If the warning is genuine, then someone may have known the movement record was wrong before we did.
+### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – EVENING
 
-Ibrahim studies the map.
+Captain Adebisi stands beside the communications console.
 
-**IBRAHIM:** We still don't know who sent that message, where it came from or whether the convoy is still together.
+**ADEBISI:** The regional station logged the same transmission at 18:22. We preserved the incoming recording and reception details.
 
-**IBRAHIM:** I want every original communication file preserved. Nobody deletes, edits or replaces anything.
+**TAMUNO:** We captured it in both vehicles. I've kept the 18:42 route-verification file and the Dabira warning separate from these live-call recordings. I want to compare our captures with the base copy before anyone enhances or exports them.
+
+**ADEBISI:** The original reception file is secured.
+
+**ZAINAB:** Did the operator send any message to the convoy before the caller said they had received one?
+
+**ADEBISI:** Not from this base. We have no outgoing message recorded.
+
+**IBRAHIM:** Then that line matters. We never sent one.
+
+**CHUKWUDI:** Could the caller be referring to a message from another station?
+
+**ZAINAB:** Possible. But we have no evidence of that yet.
+
+**TAMUNO:** The channel identifies the frequency they used. It does not authenticate the sender or prove where they were transmitting from.
+
+Ibrahim turns to Adebisi.
+
+**IBRAHIM:** Preserve the original files, the reception logs and the transfer history. I want a record of what each station received and when.
 
 **ADEBISI:** Understood.
 
-**IBRAHIM:** We came here to find a missing convoy. Now we have a warning that directly challenges the movement record. We still don't know who sent it or whether it is genuine.
+**IBRAHIM:** We still don't know who sent that warning. We will establish what happened, carefully.
 
-He pauses.
+### INT. KORDAI FORWARD BASE – OPERATIONS ROOM – 19:18
 
-**IBRAHIM:** We will find out what happened. But we do it carefully.
+A communications light begins blinking.
 
-The six Sentinels stand around the operations table. The main display shows the last confirmed convoy position.
-
-At 19:18, a communications light begins blinking.
-
-**COMMUNICATIONS OPERATOR:** Sir...
-
-**IBRAHIM:** What is it?
-
-**COMMUNICATIONS OPERATOR:** There's another incoming signal. Very brief. No voice identification.
+**COMMUNICATIONS OPERATOR:** Sir. Another incoming signal. Very brief. No voice identification.
 
 Everyone turns towards the console. The speaker releases a short burst of static, then silence. The communications light goes dark.
 
-Ibrahim stares at the screen.
+Ibrahim looks at the operator.
 
-**IBRAHIM:** Record everything.
+**IBRAHIM:** Record everything. Preserve the original.
 
-The camera slowly moves towards the map. The convoy's last confirmed position remains highlighted.
+The camera moves towards the map. The convoy's last confirmed position remains highlighted.
 
 **FADE TO BLACK.**
 
@@ -118,16 +122,19 @@ The camera slowly moves towards the map. The convoy's last confirmed position re
 *Somewhere, someone knows what happened to the convoy. And someone does not want the truth found.*
 
 ### Production notes
-- Keep the new transmission tense but restrained.
-- The voice should not be conclusively identified as a convoy member.
-- Do not reveal the source of the warning or the conspiracy.
-- End on the silent communications console and highlighted map.
-
+- The 18:22 transmission is received live in Vehicle 01. Vehicle 02 hears and records it through its own receiver while monitoring the same assigned channel.
+- Keep the caller's identity unverified. A call sign and channel match do not authenticate the sender.
+- "We received your message" is a deliberate unresolved clue. No outgoing message from Kordai or the Sentinels is established in Episode One.
+- Preserve the known vehicle allocation and lead order. Do not retry known failed visual corrections to Shots 11.1, 11.3 or 11.4.
+- The 19:18 signal is a separate event. Do not imply that it is a continuation of the 18:22 transmission.
+- End on the preserved evidence and the unresolved message, not an explanation.
 
 ---
 
-## Episode continuity notes
-- The missing convoy is Unity Relief Convoy V-D/17, travelling from Kordai towards Meruba.
-- The main unresolved clues are the pre-departure route amendment, missing supporting authorisation, the first distress recording, the separate undated warning fragment, the later live transmission and the final unclassified signal.
-- The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
-- Scene 1 is reconstructed from the approved scene direction and dialogue beats available in the conversation. Compare it with the original chat draft if exact line-for-line recovery is required.
+## Scene continuity notes
+- The 18:22 transmission is first received live in Vehicle 01 while both vehicles are returning from Dabira.
+- Vehicle 02 monitors the same assigned channel, confirms reception over the inter-vehicle radio and records the transmission independently on its own receiver.
+- Both vehicle recordings are preserved separately and compared with the regional station's reception file at Kordai. Do not merge, overwrite, enhance or substitute one recording for another.
+- The channel and convoy call sign do not authenticate the sender or location.
+- The caller's phrase, “We received your message,” remains unresolved. No outgoing message from Kordai or the Sentinels is established in Episode One.
+- The 19:18 brief signal is a separate event and contains no intelligible message.
