@@ -57,7 +57,7 @@ A newer Vehicle 01 interior candidate has been uploaded:
 
 - **Candidate:** `E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`
 - **Path:** `04_Storyboard/Season_01/Episode_01_The_Last_Radio_Call/Scene_07/E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`
-- **Status:** Uploaded to the repository; visual review and approval are pending.
-- **Current approved reference:** `E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.PNG` remains the last documented approved Shot 7B image until V03 is inspected and explicitly approved.
-
-Do not treat V03 as approved or replace the approved reference in production until its seating, character identity, vehicle layout and continuity have been visually checked.
+- **Status:** Approved by the user on 30 December 2026.
+- **Approved Shot 7B reference:** `E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`.
+- **Previous version:** `E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.PNG` is superseded for Shot 7B and retained as version history.
+- **Approval record:** The user confirmed that V03 was checked and approved. This records the user's approval; it does not imply a separate visual inspection by the assistant.
