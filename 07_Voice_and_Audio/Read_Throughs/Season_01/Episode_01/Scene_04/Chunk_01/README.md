@@ -1,7 +1,7 @@
 # Episode 1, Scene 4 — Read-Through Chunk 01
 
 **Scene:** What We Know  
-**Screenplay source:** Complete Screenplay Draft V1.13  
+**Screenplay source:** Complete Screenplay V1.14  
 **Output filename:** `E01_S04_READTHROUGH_CHUNK_01_V01.mp3`  
 **Status:** Prepared for generation
 
@@ -44,7 +44,7 @@ Make sure we have it. Prepare for injuries, but don't assume casualties.
 
 ## Generation notes
 
-- Source every spoken word from Scene 4 of screenplay V1.13.
+- Source every spoken word from Scene 4 of screenplay V1.14.
 - Performance tags are delivery guidance, not spoken dialogue.
 - Do not paraphrase, repeat, or add dialogue.
 - Keep the recording clean. Do not add radio effects.
