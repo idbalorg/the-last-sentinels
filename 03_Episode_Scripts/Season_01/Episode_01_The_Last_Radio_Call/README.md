@@ -1,41 +1,45 @@
 # Episode 1: The Last Radio Call
 
-**Screenplay draft – Version 1.4**
+**Current screenplay authority: Complete Screenplay Draft V1.13**  
+**Status:** Working read-through draft. Not production-locked.
 
-This folder contains the current scene-by-scene screenplay draft for Season 1, Episode 1.
+This folder contains the Episode One screenplay materials and supporting scene documents. The complete screenplay V1.13 is the sole dialogue and scene-direction authority until a newer version is explicitly approved and recorded.
 
 ## Master documents
 
-- [Episode One Storyboard V1.1](EPISODE_01_STORYBOARD_V1_1.md) (current production reference)
-- [Episode One Storyboard V1.0](../EPISODE_01_STORYBOARD_V1.md) (previous version, retained for history)
-
-- [Complete Screenplay V1.4](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md)
-- [Episode One Continuity Review V1.3](EPISODE_01_CONTINUITY_REVIEW_V1.md)
+- [Complete Screenplay V1.13](THE_LAST_SENTINELS_EPISODE_01_COMPLETE_SCREENPLAY_V1.md) — current dialogue authority.
+- [Episode One Storyboard V1.1](EPISODE_01_STORYBOARD_V1_1.md) — storyboard reference; check scene-level notes against current screenplay before production.
+- [Episode One Continuity Review V1.3](EPISODE_01_CONTINUITY_REVIEW_V1.md) — historical review document; not a substitute for the current screenplay or correction register.
+- [Episode One Consolidated Correction Plan V1.5](EPISODE_01_CONSOLIDATED_CORRECTION_PLAN_V1.md) — historical correction register with the latest production checkpoint appended.
 
 ## Scene files
 
-1. [SCENE 01 BEFORE THE BRIEFING](SCENE_01_BEFORE_THE_BRIEFING.md)
-2. [SCENE 02 THE INCOMING CALL](SCENE_02_THE_INCOMING_CALL.md)
-3. [SCENE 03 TWO DIFFERENT ACCOUNTS](SCENE_03_TWO_DIFFERENT_ACCOUNTS.md)
-4. [SCENE 04 WHAT WE KNOW](SCENE_04_WHAT_WE_KNOW.md)
-5. [SCENE 05 THE COMMANDERS DECISION](SCENE_05_THE_COMMANDERS_DECISION.md)
-6. [SCENE 06 READY TO MOVE](SCENE_06_READY_TO_MOVE.md)
-7. [SCENE 07 THE ROAD TO KORDAI](SCENE_07_THE_ROAD_TO_KORDAI.md)
-8. [SCENE 08 FORWARD BASE](SCENE_08_FORWARD_BASE.md)
-9. [SCENE 09 THE LAST KNOWN POINT](SCENE_09_THE_LAST_KNOWN_POINT.md)
-10. [SCENE 10 A VOICE IN THE STATIC](SCENE_10_A_VOICE_IN_THE_STATIC.md)
-11. [SCENE 11 THE CALL THAT SHOULD NOT EXIST](SCENE_11_THE_CALL_THAT_SHOULD_NOT_EXIST.md)
+The individual scene files are retained as supporting working documents. Their version alignment with V1.13 has not yet been fully verified. **Do not use an individual scene file as dialogue authority when it differs from the complete screenplay V1.13.**
 
-## Draft status
+1. [Scene 01 — Before the Briefing](SCENE_01_BEFORE_THE_BRIEFING.md)
+2. [Scene 02 — The Incoming Call](SCENE_02_THE_INCOMING_CALL.md)
+3. [Scene 03 — Two Different Accounts](SCENE_03_TWO_DIFFERENT_ACCOUNTS.md)
+4. [Scene 04 — What We Know](SCENE_04_WHAT_WE_KNOW.md)
+5. [Scene 05 — The Commander's Decision](SCENE_05_THE_COMMANDERS_DECISION.md)
+6. [Scene 06 — Ready to Move](SCENE_06_READY_TO_MOVE.md)
+7. [Scene 07 — The Road to Kordai](SCENE_07_THE_ROAD_TO_KORDAI.md)
+8. [Scene 08 — Forward Base](SCENE_08_FORWARD_BASE.md)
+9. [Scene 09 — The Last Known Point](SCENE_09_THE_LAST_KNOWN_POINT.md)
+10. [Scene 10 — A Voice in the Static](SCENE_10_A_VOICE_IN_THE_STATIC.md)
+11. [Scene 11 — The Call That Should Not Exist](SCENE_11_THE_CALL_THAT_SHOULD_NOT_EXIST.md)
 
-- All 11 individual scene files have been synchronised with the Complete Screenplay V1.4.
-- The individual files and master now share the same two-day timeline, deployment limits, journey timing, last-known-position description and radio chronology.
-- Scene 1 retains its editorial note: it was reconstructed from the approved scene direction and dialogue beats available in the conversation. Compare it with the original chat draft if exact line-for-line recovery is required.
-- The screenplay remains a working draft, not a production-locked script. Remaining decisions are listed in the continuity review.
+## Current continuity anchors
 
-## Continuity points
+- The Unity Relief Convoy is a civilian-led humanitarian relief convoy with an SDF escort.
+- It comprises four vehicles and eleven personnel.
+- Dabira Junction is the last confirmed position in the movement record, not a confirmed disappearance site.
+- The Day One / Day Two chronology and four distinct radio events must remain separate.
+- The six principal Sentinels remain loyal to one another.
+- Scene 9 contains the first playback of the separate warning audio through Tamuno's handheld communications unit. Scene 10 continues immediately without replaying it.
 
-- The convoy comprises four vehicles and eleven people. See the Missing Convoy Master Case File V1.3 for the full manifest.
-- The last confirmed position is Dabira Junction, approximately two hours by road from Kordai. It is not a confirmed disappearance site.
-- The Day One / Day Two clock timeline and four separate radio events are recorded in the Episode One Continuity Review V1.3.
-- The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records, not betrayal within the team.
+## Production control
+
+- Use Complete Screenplay V1.13 for all dialogue checks and read-through preparation.
+- Keep older screenplay versions for history; label them superseded when a newer version becomes the current authority.
+- Update this README and dependent scene documentation whenever the screenplay authority changes.
+- Do not mark Episode One production-locked until screenplay, storyboard, continuity records and approved audio have been reconciled.
