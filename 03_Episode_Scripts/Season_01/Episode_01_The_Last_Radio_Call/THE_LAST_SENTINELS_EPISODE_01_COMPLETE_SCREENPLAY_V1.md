@@ -2,7 +2,7 @@
 ## Season 1, Episode 1: The Last Radio Call
 ### Complete Screenplay Draft – Version 1.11
 
-**Status:** Revised working draft V1.11. This pass treats the gap between the 15:35 Dabira check-in and the 18:42 route-verification transmission as an unresolved investigative clue. It establishes the amended diversion branch as roughly one hour beyond Dabira without claiming the convoy's location at 18:42. Scene 9 now plays the warning through the tablet speaker, and Scene 10 continues without a cut or repeated playback. Timed read-through and full visual continuity review remain pending.
+**Status:** Revised working draft V1.12. This pass sharpens the time-gap clue, removes the unnecessary Kordai-Meruba distance explanation, and uses Tamuno's communications unit for the warning playback to match the approved transition images. Scene 10 removes a repeated discussion of whether the warning is connected to the amended route. Prepared for read-through review; not locked.
 
 ---
 
@@ -618,11 +618,11 @@ They shake hands.
 
 Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen corridor is displayed.
 
-**ADEBISI:** This is the original movement plan to Meruba. The planned road journey from Kordai is approximately 310 kilometres. The amended sheet points to a different route, but its supporting approval is missing.
+**ADEBISI:** This is the original movement plan to Meruba. The amended sheet points to a different route, but its supporting approval is missing.
 
-He traces the amended line across the map and marks a later branch roughly an hour beyond Dabira under normal road conditions.
+He traces the amended line across the map and marks the later diversion branch on the corridor map.
 
-**ADEBISI:** The diversion branch is about an hour beyond Dabira. It does not turn at this junction.
+**ADEBISI:** It does not turn at this junction.
 
 He points to Dabira Junction.
 
@@ -713,9 +713,9 @@ Musa looks towards the narrow secondary road.
 
 **ZAINAB:** That's not the amended route.
 
-**CHUKWUDI:** That branch is an hour from here. They checked in at 15:35.
+**CHUKWUDI:** They checked in at 15:35. That branch is an hour on. They should have been there by about half past four.
 
-**ZAINAB:** So where were they until 18:42?
+**ZAINAB:** Then why query it at 18:42?
 
 **IBRAHIM:** That's what we report.
 
@@ -769,7 +769,7 @@ A radio crackles.
 
 **CAPTAIN ADEBISI (V.O.):** It reached Kordai Base at 16:38. That tells us when it was received, not when it was recorded. We're forwarding it now.
 
-Tamuno checks his tablet. A new audio file appears. He opens it and plays it through the tablet's speaker. Everyone hears the fragment.
+Tamuno checks his communications unit. A new audio file appears. He opens it and plays it through the unit's speaker. Everyone hears the fragment.
 
 **UNKNOWN VOICE (V.O.):** ...don't use the main road...
 
@@ -781,7 +781,7 @@ The final words disappear beneath a burst of static. The team remains gathered a
 - The roadside junction should look ordinary and slightly isolated.
 - Do not show dramatic evidence such as abandoned vehicles, blood or destroyed property.
 - The civilian witness must be uncertain.
-- The warning fragment is first played at the end of this scene through Tamuno's tablet speaker so the whole team hears it. Scene 10 continues immediately, without a cut to black or a second playback.
+- The warning fragment is first played at the end of this scene through Tamuno's communications unit speaker so the whole team hears it. Scene 10 continues immediately, without a cut to black or a second playback.
 - The narrow secondary road at Dabira is not the amended diversion. The amended branch is roughly one hour farther along the corridor under normal conditions.
 
 ---
@@ -793,7 +793,7 @@ The final words disappear beneath a burst of static. The team remains gathered a
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
-The static fades from the tablet's speaker. The six Sentinels remain gathered around it.
+The static fades from the communications unit's speaker. The six Sentinels remain gathered around it.
 
 **CHUKWUDI:** The main road is their original route. Is someone telling them to take the diversion?
 
@@ -806,10 +806,6 @@ The static fades from the tablet's speaker. The six Sentinels remain gathered ar
 **CHUKWUDI:** So we don't know when it was recorded.
 
 **TAMUNO:** Correct.
-
-**ZAINAB:** We need to establish whether this warning is connected to the amended route.
-
-**MUSA:** Or whether they're separate events.
 
 **IBRAHIM:** Keep both possibilities open. Preserve the file as received and request its transfer history.
 
@@ -841,7 +837,7 @@ The Sentinels move towards their vehicles. Tamuno saves the recording and secure
 
 ### Production notes
 - Keep the recovered voice ambiguous. Do not reveal who is speaking.
-- The warning fragment is first played at the end of Scene 9 through the tablet speaker. Scene 10 continues the same moment and analyses the fragment; do not replay it or add headphone removal.
+- The warning fragment is first played at the end of Scene 9 through Tamuno's communications unit speaker. Scene 10 continues the same moment; do not replay it or add headphone removal.
 - The audio should sound like a damaged radio transmission.
 - Show Tamuno carefully preserving the recording rather than magically recovering everything.
 - The timestamp problem is an investigative clue, not proof of wrongdoing.
@@ -993,9 +989,13 @@ The camera moves towards the map. The convoy's last confirmed position remains h
 ## Revision record
 
 ### V1.11 — 30 December 2026
-- Establishes the planned Kordai-Meruba road journey as approximately 310 km and the amended diversion branch as roughly one hour beyond Dabira under normal conditions.
-- Replaces the unsupported claim that the convoy was approaching the branch at 18:42 with the unresolved question raised by the gap between the 15:35 check-in and 18:42 transmission.
-- Revises the Dabira dialogue so Chukwudi states the branch distance and check-in time, Zainab asks where the convoy was during the interval, and Ibrahim directs that the gap be reported.
-- Plays the undated warning through Tamuno's tablet speaker so the whole team hears it. Scene 10 continues immediately, without headphone removal, redundant dialogue or a second playback.
-- Retains Ibrahim's earlier question, “Did Kordai send a message?” and the later verification at Kordai.
-- No changes made to approved audio or storyboard images in this revision.
+- Established the planned Kordai-Meruba road journey and the amended diversion branch's position beyond Dabira.
+- Replaced the unsupported claim that the convoy was approaching the branch at 18:42 with an unresolved question about the gap between the 15:35 check-in and 18:42 transmission.
+- Kept the warning playback at the end of Scene 9 and removed its repeated playback from Scene 10.
+
+### V1.12 — 30 December 2026
+- Removed Adebisi's 310-kilometre journey explanation. The branch-distance estimate is now stated once, in Chukwudi's Scene 9 dialogue.
+- Reworked the timing clue: Chukwudi calculates that the convoy should have reached the branch by about 16:30; Zainab asks why the route query came at 18:42.
+- Changed the warning playback device from a tablet speaker to Tamuno's communications unit to match the approved transition images. No image regeneration requested.
+- Removed Zainab's repeated question about whether the warning is connected to the amended route and Musa's reply. Their function is now carried by the earlier Chukwudi-Zainab exchange.
+- No changes made to approved audio or storyboard images. This is a read-through candidate, not a locked screenplay.
