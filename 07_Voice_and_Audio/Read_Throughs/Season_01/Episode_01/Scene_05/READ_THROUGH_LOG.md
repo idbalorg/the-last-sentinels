@@ -2,14 +2,14 @@
 
 **Scene:** The Commander's Decision  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 uploaded and approved; Chunk 02 prepared and ready for generation.
+**Overall status:** Chunk 01 approved; Chunk 02 uploaded and duration-verified, awaiting user listening approval.
 
 ## Chunk status
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
 | 01 | `E01_S05_READTHROUGH_CHUNK_01_V01.mp3` | 0:45.79 | Uploaded, duration-verified and user-approved |
-| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | — | Prepared; ready for ElevenLabs generation |
+| 02 | `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` | 0:38.84 | Uploaded and duration-verified; awaiting user approval |
 
 ## Planned split
 
@@ -31,7 +31,7 @@
 2. Chunk 01 dialogue, voice assignments and README prepared and verified.
 3. Chunk 01 generated, uploaded, duration-verified and approved by the user.
 4. Chunk 02 dialogue, voice assignments and README prepared and verified against Complete Screenplay V1.14.
-5. Generate, upload, verify and listen-review Chunk 02.
+5. Chunk 02 generated, uploaded and duration-verified; user listening review and approval pending.
 6. Assemble the approved chunks into the complete Scene 5 read-through and upload it to this parent folder.
 7. Update this log and the Season One Continuity Tracker after each confirmed milestone.
 
@@ -50,4 +50,6 @@ Performance tags are production guidance, not spoken words. Preserve the exact s
 - Coverage: Ibrahim's “Good. Nobody goes beyond what is authorised.” through “Prepare to move.”
 - Four assigned voices: Ibrahim, SDF Duty Officer, Chukwudi and Musa.
 - Output filename: `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`.
-- Status: prepared and ready for generation; not yet generated or approved.
+- File size: 638,442 bytes.
+- MP3 duration: 38.84 seconds (1,487 MPEG-1 Layer III frames; 44.1 kHz, 128 kbps).
+- Status: uploaded and duration-verified; awaiting user listening approval.
