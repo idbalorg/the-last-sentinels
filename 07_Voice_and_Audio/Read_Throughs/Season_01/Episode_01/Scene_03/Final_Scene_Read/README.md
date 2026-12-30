@@ -2,7 +2,7 @@
 
 **Episode:** Episode 1 – The Last Radio Call  
 **Scene:** 3  
-**Status:** Awaiting assembly and upload
+**Status:** Final export uploaded; file presence verified on GitHub
 
 ## Approved source audio
 
@@ -15,9 +15,11 @@
 
 ## Final export
 
-- **Expected filename:** `E01_S03_COMPLETE_READTHROUGH_V01.MOV`
+- **Filename:** `E01_S03_COMPLETE_READTHROUGH_V01.MOV`
 - **Assembly order:** Chunk 1, followed by Chunk 2.
-- **Export status:** Pending.
-- **Review status:** Pending continuous-playback check.
+- **Upload status:** Uploaded to this folder and verified on GitHub.
+- **File size:** 3,317,606 bytes.
+- **Export duration:** Awaiting confirmation.
+- **Continuous-playback review:** Awaiting confirmation.
 
-After upload, verify the exported file, record its actual duration and file size, and update this README and the Scene 3 read-through log.
+The file is present and readable as a stored GitHub asset. Confirm the playback duration and whether the joined scene plays continuously without gaps, overlaps or abrupt cuts before marking the final read-through fully approved.
