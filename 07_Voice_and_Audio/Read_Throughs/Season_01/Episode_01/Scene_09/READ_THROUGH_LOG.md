@@ -2,14 +2,14 @@
 
 **Scene:** The Last Known Point  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Chunk 02 prepared for generation after the roadside man's voice approval on 30 December 2026.
+**Overall status:** Chunk 01 approved by the user. Chunk 02 generated, uploaded and technically verified; awaiting user listening approval.
 
 ## Chunk status
 
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
 | 01 | Arrival, Nura's patrol briefing and timing discussion through “That's what we report.” | `E01_S09_READTHROUGH_CHUNK_01_V01.mp3` | 33.149 sec | Uploaded; technical verification passed; approved by the user on 30 December 2026 |
-| 02 | Civilian witness, evidence assessment, authority decision and warning-file playback | `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` | — | Dialogue and voice assignments prepared; ready for generation; no audio uploaded yet |
+| 02 | Civilian witness, evidence assessment, authority decision and warning-file playback | `E01_S09_READTHROUGH_CHUNK_02_V01.mp3` | 64.836 sec | Uploaded; technical verification passed; awaiting user listening approval |
 
 ## Chunk 01 technical verification
 
@@ -22,6 +22,19 @@
 - User listening approval: approved by the user on 30 December 2026.
 
 [Open Chunk 01 MP3 on GitHub](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_09/Chunk_01/E01_S09_READTHROUGH_CHUNK_01_V01.mp3)
+
+## Chunk 02 technical verification
+
+- File size: 1,054,311 bytes
+- MPEG-1 Layer III frames: 2,482
+- Sample rate: 44.1 kHz
+- Bitrate: 128 kbps
+- Duration: 64.836 seconds
+- Git blob SHA: `b4bfb5596e5d0f74d8ce9eed21ff26376d728c21`
+- Complete frame stream parsed; zero skipped bytes and no trailing partial frame.
+- User listening approval: pending.
+
+[Open Chunk 02 MP3 on GitHub](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_09/Chunk_02/E01_S09_READTHROUGH_CHUNK_02_V01.mp3)
 
 ## Voice continuity
 
