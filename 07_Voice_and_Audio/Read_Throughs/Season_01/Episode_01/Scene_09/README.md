@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 9 — The Last Known Point  
 **Location/time:** Dabira Junction, Veyara-Darsen corridor; Day Two, 16:20–16:50  
-**Status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Chunk 02 is prepared for generation following user approval of the roadside man's voice on 30 December 2026.
+**Status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Chunk 02 generated, uploaded and technically verified; awaiting user listening approval.
 
 ## Scene purpose and continuity
 
@@ -26,7 +26,7 @@ Continuity controls:
 | Chunk | Coverage | Status |
 |---|---|---|
 | 01 | Arrival at Dabira through the patrol briefing and timing discussion, ending with Ibrahim's “That's what we report.” | Generated, uploaded, technically verified and user-approved (30 December 2026) |
-| 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Prepared for generation; roadside man's voice approved by user (30 December 2026) |
+| 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Uploaded and technically verified; awaiting user listening approval |
 
 ## Approved voice assignments
 
@@ -54,6 +54,20 @@ File: `E01_S09_READTHROUGH_CHUNK_01_V01.mp3`
 - Git blob SHA: `047e9b03355c7d5d3b82906263a4f8ad63eb307f`
 - Technical verification: passed; complete frame stream parsed without skipped bytes or trailing partial frame.
 - User listening approval: approved by the user on 30 December 2026.
+
+## Chunk 02 audio verification
+
+File: `E01_S09_READTHROUGH_CHUNK_02_V01.mp3`
+
+- [Open the uploaded MP3](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_09/Chunk_02/E01_S09_READTHROUGH_CHUNK_02_V01.mp3)
+- Size: 1,054,311 bytes
+- Duration: 64.836 seconds
+- MPEG-1 Layer III: 2,482 frames
+- Sample rate: 44.1 kHz
+- Bitrate: 128 kbps
+- Git blob SHA: `b4bfb5596e5d0f74d8ce9eed21ff26376d728c21`
+- Technical verification: passed; complete frame stream parsed with zero skipped bytes or trailing partial frame.
+- User listening approval: pending.
 
 ## Production rules
 
