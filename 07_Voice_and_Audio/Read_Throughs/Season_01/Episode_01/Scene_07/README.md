@@ -21,7 +21,7 @@ Vehicle 01 leads; Vehicle 02 follows. Keep the radio exchange between vehicles c
 |---|---|---|---|
 | 01 | Vehicle 01 communications check and road conversation, from Tamuno's “Lead vehicle, communications check” through Ibrahim's “Keep monitoring the route.” | `E01_S07_READTHROUGH_CHUNK_01_V01.mp3` | Approved; 28.369 sec |
 | 02 | Vehicle 02 conversation, from Tunde's “Any progress with that recording?” through Zainab's “Maybe you should listen to him more often.” | `E01_S07_READTHROUGH_CHUNK_02_V01.mp3` | Approved; 20.114 sec |
-| 03 | Roadside breakdown observation and Kordai arrival exchange, from Musa's “Vehicle ahead” through Ibrahim's “Good. Let's get there.” | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Uploaded; 17.789 sec; awaiting listening approval |
+| 03 | Roadside breakdown observation and Kordai arrival exchange, from Musa's “Vehicle ahead” through Ibrahim's “Good. Let's get there.” | `E01_S07_READTHROUGH_CHUNK_03_V01.mp3` | Approved; 17.789 sec |
 
 The scene's exterior descriptions, action and stage directions are not spoken. Do not add scene headings, narration or sound effects to the clean dialogue read-through.
 
@@ -63,3 +63,8 @@ The user listened to Chunk 02 and confirmed all checks passed on 30 December 202
 ## Chunk 03 preparation
 
 Chunk 03 was generated and uploaded. Technical verification passed: 301,567 bytes, 17.789 seconds, 681 MPEG-1 Layer III frames, 44.1 kHz, 128 kbps. Listening approval is pending. See [Chunk 03 README](Chunk_03/README.md).
+
+
+## Chunk 03 approval
+
+The user reviewed and approved Chunk 03 on 30 December 2026. All three Scene 7 read-through chunks are now approved. Scene 7 read-through is complete.
