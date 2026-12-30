@@ -715,7 +715,7 @@ Musa looks towards the narrow secondary road.
 
 **CHUKWUDI:** If they stayed on the main road after the 15:35 check-in, they would have reached it later.
 
-**IBRAHIM:** The timing could fit the 18:42 query. It doesn't tell us whether they took the turn.
+**IBRAHIM:** The timing could fit them reaching that branch when the 18:42 query came in. It doesn't tell us whether they took it.
 
 Tunde approaches a middle-aged MAN arranging bottled water at a roadside stall.
 
