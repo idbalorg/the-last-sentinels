@@ -3,8 +3,8 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 5 — The Commander's Decision  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Prepared and verified; ready for ElevenLabs generation  
-**Planned audio filename:** `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`
+**Status:** Generated, uploaded and duration-verified; awaiting user listening approval  
+**Audio filename:** `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`
 
 ## Coverage
 
@@ -60,6 +60,14 @@ Understood.
 **IBRAHIM**  
 [decisive, restrained, no raised voice]  
 Prepare to move.
+
+## Upload verification
+
+- GitHub file path: `E01_S05_READTHROUGH_CHUNK_02_V01.mp3` in this folder.
+- File size: 638,442 bytes.
+- MP3 frame duration: **38.84 seconds** (1,487 MPEG-1 Layer III frames; 44.1 kHz, 128 kbps; complete file parsed).
+- The MP3 was fetched successfully from GitHub main and its complete frame stream parsed.
+- Listening review and user approval are still pending. Do not assemble the complete Scene 5 read-through until the user approves this chunk.
 
 ## Generation checks
 
