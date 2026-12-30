@@ -473,3 +473,10 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - At 110–120 words per minute, the dialogue alone would run approximately **21:45–23:43**. At a brisk 130 words per minute, it would run about **20:04**. Pauses, action, transitions, radio/static holds and visual beats add time.
 - The 22–25-minute Episode One target remains plausible, but this is a planning estimate, not a final runtime. Confirm with a V1.14 timed read-through and rough CapCut assembly. Do not speed up delivery unnaturally to hit the target.
 - The existing Scene 1 and Scene 2 assembled read-throughs are historical/version-unverified assets and must not be used as definitive V1.14 runtime evidence.
+
+
+### 17.8 Storyboard README screenplay-authority alignment — 30 December 2026
+
+- Scene 8 storyboard README now identifies Complete Screenplay V1.14 as its current authority; its prior V1.13 references have been removed.
+- Scene 11 storyboard README now identifies Complete Screenplay V1.14 and contains one consolidated 19:05 comparison note. The duplicated comparison statement was removed.
+- The Scene 11 comparison remains a screenplay continuity beat; no additional storyboard image is required.
