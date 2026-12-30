@@ -288,7 +288,7 @@ Do not decide these by assumption:
 6. Whether any full-resolution image mismatch justifies targeted correction.
 7. Whether the all-eleven-survive outcome remains unchanged after wider Season One consequences are developed. Current working direction remains that all eleven are found alive.
 
-**End of revised working plan V1.2.** This document records the agreed correction direction. Screenplay, tracker and scene README updates must be completed and checked before Episode One is locked.
+**End of original working-plan content (V1.2).** The authoritative current status and decisions are in Section 11, V1.3. Screenplay, tracker and scene README updates must be completed and checked before Episode One is locked.
 
 
 ---
