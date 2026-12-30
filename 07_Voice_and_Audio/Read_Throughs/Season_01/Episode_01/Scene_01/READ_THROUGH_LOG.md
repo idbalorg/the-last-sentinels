@@ -6,7 +6,7 @@
 | Chunk 2, first take (V01) | ElevenLabs V4 Text to Dialogue | 00:23 | Approved by user | MP3 verified in Chunk_02 folder (392,682 bytes). User confirmed 23-second duration and said the voices and delivery sound right. |
 | Chunk 3, first take (V01) | ElevenLabs V4 Text to Dialogue | 00:22 | Approved by user | MP3 verified in Chunk_03 folder (382,233 bytes). User confirmed 22-second duration and said the voices and delivery sound good. |
 | Chunk 4, first take (V01) | ElevenLabs V4 Text to Dialogue | 00:18 | Approved by user | MP3 verified in Chunk_04 folder (318,285 bytes). User confirmed 18-second duration and approved the voices and delivery, including Ibrahim's final line. |
-| Complete Scene 1 | Pending | Pending | Not started | Assemble after all chunks are reviewed. |
+| Complete Scene 1 (V01) | ElevenLabs V4 chunks assembled in CapCut | 01:28 | Assembled; playback confirmed by user | User confirmed continuous playback with no noticeable gaps or overlaps. Final MOV uploaded and verified in Final_Scene_Read: E01_S01_COMPLETE_READTHROUGH_V01.MOV (2,709,350 bytes). |
 
 ## Recording and review rules
 
