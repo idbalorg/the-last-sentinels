@@ -12,7 +12,7 @@
 | 01 | `E01_S02_READTHROUGH_CHUNK_01_V01.mp3` | 35 sec | Uploaded and verified; approved by user |
 | 02 | `E01_S02_READTHROUGH_CHUNK_02_V01.mp3` | 16 sec | Approved by user |
 | 03 | `E01_S02_READTHROUGH_CHUNK_03_V01.mp3` | 22 sec | Approved by user |
-| 04 | `E01_S02_READTHROUGH_CHUNK_04_V01.mp3` | 15 sec | Uploaded; awaiting listening review |
+| 04 | `E01_S02_READTHROUGH_CHUNK_04_V01.mp3` | 15 sec | Approved by user |
 
 ## Continuity and audio notes
 
@@ -21,8 +21,8 @@
 - The Convoy Radio Operator in Chunk 02 is the first radio-treated voice in this scene. The intended effect is a believable military radio transmission while keeping every word intelligible.
 - Apply final radio filtering, restrained distortion/compression and low-level static as a separate post-production layer in CapCut. Do not apply radio treatment to Ibrahim's in-room line.
 - Chunk 03 contains only in-room dialogue. User confirmed all five speakers sounded good.
-- Chunk 04 contains only in-room dialogue. User reported the 15-second MP3 generated and uploaded; awaiting listening review.
+- Chunk 04 contains only in-room dialogue. User listened and approved the 15-second recording.
 
 ## Next step
 
-Listen to Chunk 04 and confirm whether the performances are approved. Then proceed to Scene 2 assembly. All four chunk MP3 files are now present in their respective GitHub folders.
+All four Scene 2 chunks are uploaded and approved. Next: assemble the four approved chunks into one continuous Scene 2 read-through, then upload the assembled file and update this log.
