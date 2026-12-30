@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 5 — The Commander's Decision  
 **Location/time:** SSOG Operations Room, Nambara; Day Two, 07:20  
-**Status:** Preparation in progress; Regional Commander voice casting must be resolved before audio generation.
+**Status:** Voice casting resolved; Scene 5 read-through preparation can proceed.
 
 ## Source and continuity
 
@@ -16,7 +16,7 @@ This scene establishes the limits of the Sentinels' authority:
 - The supporting approval for the amended logistics movement record remains missing.
 - Ibrahim explicitly instructs the team to preserve the document as received and stay within written authority.
 
-The Regional Commander is a separate voice role from Captain Adebisi and the SDF Duty Officer. Do not assign either existing voice to the Regional Commander without explicit approval.
+The Regional Commander is a separate voice role from Captain Adebisi and the SDF Duty Officer. The user approved this existing voice-library selection after listening to a test dialogue.
 
 ## Planned read-through split
 
@@ -34,7 +34,7 @@ Two chunks are planned, with the break at a natural dialogue beat:
 - Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
 - Chukwudi Okafor: `dc7m1W7nUwsQVc0mUx8I`
 - Musa Gambo: `QzgNa8Mw4kA1WeoR8I87`
-- Regional Commander (V.O.): **voice ID not yet approved or recorded in the casting register.**
+- Regional Commander (V.O.): `ideEOMYLgcyF9rr94ycz` (approved by user after listening review).
 
 ## Production rules
 
@@ -42,6 +42,7 @@ Two chunks are planned, with the break at a natural dialogue beat:
 - Tags are instructions, not spoken dialogue.
 - Keep the Regional Commander's delivery controlled, procedural and not openly hostile, as stated in the screenplay's production notes.
 - Do not use Captain Adebisi's voice ID for the Regional Commander. They are distinct roles.
+- Regional Commander voice selection: existing ElevenLabs library voice `ideEOMYLgcyF9rr94ycz`; no additional voice-design slot was used.
 - Prepare and verify each chunk README before generating its audio.
 - After upload, verify the MP3 file and duration. The user must listen and approve each chunk before the next chunk is treated as approved.
 - Assemble the approved chunks into a complete Scene 5 read-through, upload it to this parent folder, then update this log and the Season One Continuity Tracker.
