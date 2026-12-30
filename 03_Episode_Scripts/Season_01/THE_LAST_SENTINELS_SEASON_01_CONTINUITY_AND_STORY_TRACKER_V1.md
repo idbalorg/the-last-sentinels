@@ -567,5 +567,5 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 
 - `E01_S05_COMPLETE_READTHROUGH_V01.MOV` is present in the Scene 5 parent folder on GitHub main.
 - File size: 3,285,978 bytes. The MOV movie-header duration was parsed and verified at **84.684 seconds (1:24.684)**.
-- The user confirmed the assembled file was generated, reviewed and uploaded.
-- Status: uploaded and user-reviewed. Do not mark the assembled file approved until the user explicitly confirms final approval.
+- The user confirmed the assembled file was generated, reviewed, uploaded and approved.
+- Status: uploaded, duration-verified and user-approved. Scene 5 read-through production is complete.
