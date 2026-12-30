@@ -50,3 +50,14 @@ All three replacement interior images have now been generated, uploaded and appr
 - **Shot 7D — Vehicle 02 reaction insert:** `E01_S07_D_TUNDE_MISSED_CALL_VEHICLE_02_V01.jpeg`. Tunde is shown in the front passenger seat reacting to the missed call. Tamuno remains the driver; Zainab remains in the rear seat as continuity requires.
 
 The three replacement images are approved. Retain the approved exterior shots 7A, 7E and 7F. Do not regenerate the approved Scene 7 images unless a new, specific continuity issue is identified.
+
+## Additional Shot 7B upload — 30 December 2026
+
+A newer Vehicle 01 interior candidate has been uploaded:
+
+- **Candidate:** `E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`
+- **Path:** `04_Storyboard/Season_01/Episode_01_The_Last_Radio_Call/Scene_07/E01_S07_B_VEHICLE_01_INTERIOR_V03.PNG`
+- **Status:** Uploaded to the repository; visual review and approval are pending.
+- **Current approved reference:** `E01_S07_B_VEHICLE_01_CORRECT_SEATING_V02.PNG` remains the last documented approved Shot 7B image until V03 is inspected and explicitly approved.
+
+Do not treat V03 as approved or replace the approved reference in production until its seating, character identity, vehicle layout and continuity have been visually checked.
