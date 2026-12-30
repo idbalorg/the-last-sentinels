@@ -1,7 +1,7 @@
 # Episode 1, Scene 4 — Read-Through Log
 
 **Scene:** What We Know  
-**Screenplay source:** Complete Screenplay Draft V1.13  
+**Screenplay source:** Complete Screenplay V1.14  
 **Overall status:** Chunk 01 prepared
 
 ## Chunk status
