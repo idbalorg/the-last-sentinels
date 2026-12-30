@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 5 — The Commander's Decision  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Generated, uploaded and duration-verified; awaiting user listening approval  
+**Status:** Uploaded, duration-verified and approved by user  
 **Audio filename:** `E01_S05_READTHROUGH_CHUNK_02_V01.mp3`
 
 ## Coverage
@@ -67,7 +67,8 @@ Prepare to move.
 - File size: 638,442 bytes.
 - MP3 frame duration: **38.84 seconds** (1,487 MPEG-1 Layer III frames; 44.1 kHz, 128 kbps; complete file parsed).
 - The MP3 was fetched successfully from GitHub main and its complete frame stream parsed.
-- Listening review and user approval are still pending. Do not assemble the complete Scene 5 read-through until the user approves this chunk.
+- The user confirmed listening review and approval.
+- Chunk 02 is approved for use in the complete Scene 5 read-through.
 
 ## Generation checks
 
