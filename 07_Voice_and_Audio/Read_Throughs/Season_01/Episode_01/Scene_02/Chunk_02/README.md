@@ -3,7 +3,7 @@
 **Scene:** The Incoming Call  
 **Location:** SSOG Operations Room, Nambara  
 **Day/Time:** Day Two, 06:50  
-**Status:** PROMPT READY
+**Status:** GENERATED AND UPLOADED, AWAITING REVIEW
 
 ## Audio file
 
