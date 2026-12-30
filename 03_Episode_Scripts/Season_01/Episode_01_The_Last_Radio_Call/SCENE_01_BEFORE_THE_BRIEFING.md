@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 1 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 1: Before the Briefing
 **Location:** Sentinel Special Operations Group (SSOG) Operational Facility, near Nambara  
@@ -41,7 +43,7 @@ Musa accepts the cup without looking up from the equipment he is checking.
 
 Tunde smiles and moves on.
 
-At a nearby workstation, ZAINAB reviews a communications test log. She compares two entries, then looks towards Tamuno.
+At a nearby workstation, ZAINAB reviews a communications test log from the previous night. She compares two entries, then looks towards Tamuno.
 
 **ZAINAB:** Tamuno, did you change the test channel last night?
 
@@ -49,7 +51,7 @@ At a nearby workstation, ZAINAB reviews a communications test log. She compares 
 
 She turns the screen towards him.
 
-**ZAINAB:** The log shows a different channel on the second entry.
+**ZAINAB:** The second entry shows a different channel. The timestamp is from last night.
 
 Tamuno checks it. His expression becomes more focused.
 
@@ -71,7 +73,7 @@ Ibrahim stands.
 
 **IBRAHIM:** What's happened?
 
-**DUTY OFFICER:** A relief convoy missed its scheduled check-in at 06:00 this morning. There was also an emergency transmission at 18:42 yesterday evening. Regional command wants your team briefed.
+**DUTY OFFICER:** A relief convoy missed its scheduled check-in at 06:00 this morning. There was also an incomplete route-verification transmission at 18:42 yesterday evening. Regional command wants your team briefed.
 
 The room becomes quiet.
 
@@ -118,7 +120,7 @@ The team enters the operations room.
 - Keep the humour brief and natural. It should show trust, not make the team appear careless.
 - Give each principal character a distinct action: Chukwudi notices the schedule change; Tamuno checks the radio; Zainab identifies the log discrepancy; Tunde asks about the people aboard; Musa completes his equipment check; Ibrahim takes command.
 - The communications-log discrepancy is a small detail to carry forward. Do not imply sabotage or explain it yet.
-- The emergency transmission occurred on Day One evening. The convoy missed its next scheduled check-in on Day Two morning.
+- The incomplete route-verification transmission was received by the regional station on Day One evening. The convoy missed its next scheduled check-in on Day Two morning.
 - Use approved character master references and the fictional SDF uniform design. Keep the facility practical and believable.
 
 > Editorial note: The earlier Scene 1 was reconstructed from the approved scene direction and dialogue beats available in the conversation. This revision develops that reconstruction; it is not a recovered verbatim copy of the original chat draft.
