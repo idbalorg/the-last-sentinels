@@ -3,7 +3,7 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 8 — Forward Base  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Generated, uploaded and technically verified; awaiting user listening approval.  
+**Status:** Generated, uploaded, technically verified and approved by the user on 30 December 2026.  
 **Output filename:** `E01_S08_READTHROUGH_CHUNK_02_V01.mp3`
 
 ## Coverage
@@ -100,4 +100,4 @@ Complete Screenplay V1.14, Scene 8, from Tamuno's “Is the file here the origin
 - Duration: 50.756 seconds (1,943 MPEG-1 Layer III frames; 44.1 kHz; 128 kbps; mono).
 - All 829,031 bytes parsed into complete frames; no invalid gaps or trailing partial frame.
 - GitHub blob SHA: `bb5b8b2ba63987245f176055ddee5c4d5744865f`.
-- Technical file verification: passed. User listening approval: pending.
+- Technical file verification: passed. User listening approval: approved by the user on 30 December 2026.
