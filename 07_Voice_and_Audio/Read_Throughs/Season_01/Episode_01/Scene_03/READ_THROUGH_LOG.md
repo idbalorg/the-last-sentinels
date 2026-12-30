@@ -2,7 +2,7 @@
 
 **Scene:** Two Different Accounts  
 **Screenplay source:** Complete Screenplay Draft V1.13  
-**Overall status:** Scene 3 read-through complete; both chunks approved
+**Overall status:** Both source chunks approved; complete scene export uploaded, final playback confirmation pending
 
 ## Chunk status
 
@@ -10,6 +10,14 @@
 |---|---|---:|---|
 | 01 | `E01_S03_READTHROUGH_CHUNK_01_V01.mp3` | 39 sec | Uploaded and approved; no repeated phrases reported |
 | 02 | `E01_S03_READTHROUGH_CHUNK_02_V01.mp3` | 42 sec | Uploaded and approved after listening |
+
+## Complete scene export
+
+- **Filename:** `E01_S03_COMPLETE_READTHROUGH_V01.MOV`
+- **GitHub status:** Uploaded and verified present.
+- **File size:** 3,317,606 bytes.
+- **Export duration:** Awaiting user confirmation.
+- **Continuous-playback review:** Awaiting user confirmation.
 
 ## Voice continuity
 
