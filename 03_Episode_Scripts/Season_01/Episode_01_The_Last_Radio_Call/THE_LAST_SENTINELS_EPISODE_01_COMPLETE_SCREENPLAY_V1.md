@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.9
+### Complete Screenplay Draft – Version 1.10
 
-**Status:** Revised working draft V1.9. Scenes 2–5 and 8–11 retain the V1.8 revisions. Scenes 4 and 6 have received a focused pacing edit to remove repeated dialogue while preserving each scene's story function, character contributions and continuity. Timed read-through and full visual continuity review remain pending.
+**Status:** Revised working draft V1.10. This pass clarifies the later route-diversion point beyond Dabira Junction and aligns the 18:42 route query with that point. It also confirms the Scene 9 warning fragment as the first playback, removes its repeated playback from Scene 10, and revises Ibrahim's initial response to the 18:22 transmission. Timed read-through and full visual continuity review remain pending.
 
 ---
 
@@ -620,6 +620,10 @@ Adebisi leads the team into a modest operations room. A map of the Veyara-Darsen
 
 **ADEBISI:** This is the original movement plan to Meruba. The amended sheet points to a different route, but its supporting approval is missing.
 
+He traces the amended line across the map and marks a later branch farther along the corridor.
+
+**ADEBISI:** The diversion is beyond Dabira. The amended route does not turn at this junction.
+
 He points to Dabira Junction.
 
 **ADEBISI:** The regional station confirmed this as the convoy's last routine check-in.
@@ -707,11 +711,11 @@ Musa looks towards the narrow secondary road.
 
 **MUSA:** This road leads towards the smaller settlements.
 
-**ZAINAB:** The convoy's original route continues along the main highway.
+**ZAINAB:** It isn't the amended route. That branch is farther along the corridor.
 
-**CHUKWUDI:** If they followed the amended route, this could be relevant.
+**CHUKWUDI:** If they stayed on the main road after the 15:35 check-in, they would have reached it later.
 
-**IBRAHIM:** Could be. We don't know that they came this way.
+**IBRAHIM:** The timing could fit the 18:42 query. It doesn't tell us whether they took the turn.
 
 Tunde approaches a middle-aged MAN arranging bottled water at a roadside stall.
 
@@ -739,11 +743,11 @@ Tamuno checks the communications equipment.
 
 Musa studies the road.
 
-**MUSA:** That secondary road is worth checking.
+**MUSA:** That secondary road is still worth checking.
 
 Ibrahim studies it.
 
-**IBRAHIM:** Not under this approval. Record it as an unverified lead. We report before taking further action.
+**IBRAHIM:** Not under this approval. Record it as a separate, unverified lead. We report before taking further action.
 
 **CHUKWUDI:** We could lose the lead.
 
@@ -785,7 +789,7 @@ The team gathers around him. The voice is swallowed by static.
 - The roadside junction should look ordinary and slightly isolated.
 - Do not show dramatic evidence such as abandoned vehicles, blood or destroyed property.
 - The civilian witness must be uncertain.
-- The final radio message should be brief and unsettling.
+- The warning fragment is first played at the end of this scene. The narrow secondary road at Dabira is not the amended diversion; that branch lies farther along the corridor.
 
 ---
 
@@ -796,11 +800,7 @@ The team gathers around him. The voice is swallowed by static.
 
 ### EXT. ROADSIDE JUNCTION – CONTINUOUS
 
-The six Sentinels gather around Tamuno's communications tablet. The new recording plays through his headphones.
-
-**UNKNOWN VOICE (V.O.):** ...don't use the main road...
-
-The signal breaks.
+The six Sentinels remain gathered around Tamuno's communications tablet. The warning fragment has just finished playing. Tamuno removes one side of his headphones.
 
 **TAMUNO:** That's all we can make out.
 
@@ -846,6 +846,7 @@ The Sentinels move towards their vehicles. Tamuno saves the recording and secure
 
 ### Production notes
 - Keep the recovered voice ambiguous. Do not reveal who is speaking.
+- The warning fragment is first played at the end of Scene 9. Scene 10 analyses the same fragment; do not replay it.
 - The audio should sound like a damaged radio transmission.
 - Show Tamuno carefully preserving the recording rather than magically recovering everything.
 - The timestamp problem is an investigative clue, not proof of wrongdoing.
@@ -879,9 +880,9 @@ The signal breaks, then returns.
 
 The transmission ends.
 
-**IBRAHIM:** Kordai did not send a message.
+**IBRAHIM:** Did Kordai send a message?
 
-**MUSA:** Then who are they answering?
+**MUSA:** Not that we know of. So who are they answering?
 
 Ibrahim keys the inter-vehicle radio.
 
@@ -980,13 +981,25 @@ The camera moves towards the map. The convoy's last confirmed position remains h
 ## Episode continuity notes
 
 - Unity Relief Convoy V-D/17 departed Kordai Logistics Depot at 13:20 on Day One, travelling towards Meruba.
-- The route amendment was entered before departure. Its supporting approval is missing and its destination field is blank.
+- The route amendment was entered before departure. Its supporting approval is missing and its destination field is blank. Its marked diversion branches farther along the Veyara-Darsen corridor, beyond Dabira Junction; the narrow secondary road at Dabira is a separate road, not the amended diversion.
+- The convoy's 18:42 route-verification transmission is understood to have been made as it approached the later diversion point. This is the working explanation for the timing, not a GPS-confirmed location.
 - The convoy's incomplete route-verification transmission was received by the regional station at 18:42 on Day One. Kordai received its copy only after the convoy missed its next scheduled check-in at 06:00 on Day Two. The reason for the forwarding delay remains unresolved.
 - The six Sentinels leave Nambara at 07:30 on Day Two under limited authority to travel to Kordai and coordinate with the forward base. Vehicle 01 leads with Chukwudi driving, Ibrahim in the front passenger seat and Musa in the rear. Vehicle 02 follows with Tamuno driving, Tunde in the front passenger seat and Zainab in the rear.
 - A separate written approval allows a limited assessment of the last confirmed position. The local patrol has completed an initial check and is waiting at Dabira Junction when the Sentinels arrive.
-- The last confirmed position is Dabira Junction, a small roadside junction approximately two hours by road from Kordai. It is not the convoy's confirmed stopping point.
+- The last confirmed position is Dabira Junction, a small roadside junction approximately two hours by road from Kordai. It is not the convoy's confirmed stopping point. The narrow secondary road at Dabira is distinct from the amended route's later diversion point farther along the corridor.
 - A separate undated recording containing the fragment "don't use the main road" is received by Kordai Base at 16:38 and forwarded to the team at the junction at approximately 16:50. Its original recording time and source are unknown.
 - A separate live transmission arrives on the convoy's assigned channel at 18:22 while the team is returning to Kordai. Vehicle 01 receives it; Vehicle 02 also monitors and records it. The channel and call sign do not authenticate the sender. The caller's phrase 'We received your message' is unresolved; no outgoing message from Kordai or the Sentinels is established.
 - A final brief signal is received at 19:18 at the base. It contains no intelligible message and remains unclassified.
 - The six principal Sentinels remain loyal to one another. The mystery concerns external actors and institutional records.
 - Scene 1 develops an earlier reconstruction of the approved scene direction and dialogue beats. It is not a verbatim recovery of the original chat draft.
+
+---
+
+## Revision record
+
+### V1.10 — 30 December 2026
+- Clarified that the amended route branches farther along the Veyara-Darsen corridor, beyond Dabira Junction. The narrow secondary road at Dabira is a separate, unverified lead.
+- Connected the 18:42 route-verification query to the convoy's approach to the later diversion point. This is the working explanation for the timing, not a confirmed GPS location.
+- Confirmed that the warning fragment is first played at the end of Scene 9. Scene 10 now continues the analysis without replaying the same audio.
+- Changed Ibrahim's first reaction to the 18:22 transmission to a question: “Did Kordai send a message?” The later verification at Kordai remains.
+- No changes made to approved audio or storyboard images in this revision.
