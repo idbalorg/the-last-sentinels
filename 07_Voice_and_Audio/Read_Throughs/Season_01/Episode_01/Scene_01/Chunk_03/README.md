@@ -8,7 +8,8 @@
 
 - Filename: `E01_S01_READTHROUGH_CHUNK_03_V01.mp3`
 - Speakers: SDF Duty Officer, Chukwudi Okafor, Tunde Akin
-- Status: Prompt prepared; audio not yet generated or uploaded.
+- Status: V01 MP3 exists in this folder. The Scene 1 read-through log records Chunk 3 as generated, 22 seconds and approved by the user.
+- Earlier preparation-only status was stale. Source screenplay version is not conclusively recorded; V1.14 alignment remains unverified.
 
 ## Dialogue
 
