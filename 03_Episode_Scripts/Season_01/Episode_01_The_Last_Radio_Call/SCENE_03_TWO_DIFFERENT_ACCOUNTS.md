@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 3 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 3: Two Different Accounts
 **Location:** SSOG Operational Facility, Nambara  
@@ -9,106 +11,56 @@
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The raw audio waveform fills Tamuno's screen. He replays a section, adjusting the playback speed.
+Tamuno replays the isolated section. A second voice emerges, faint but distinct.
 
-**CONVOY RADIO OPERATOR (V.O.):** ...we received the amended movement sheet before departure. Confirming the route with Kordai Control...
-
-The recording cuts. A second voice comes through, faint and distorted.
-
-**UNKNOWN VOICE (V.O.):** Instruction already approved. Proceed as directed.
+**UNKNOWN SECOND VOICE (V.O.):** Instruction already approved. Proceed as directed.
 
 The recording ends.
 
-Tamuno listens again, this time without looking at the screen. He writes down the words before replaying the clip.
+**TAMUNO:** That's the second speaker. I can't identify the voice or trace where it came from.
 
-**TAMUNO:** There's a second speaker.
+**ZAINAB:** The convoy was asking for confirmation. Someone answered as if the amendment had already been cleared.
 
-**IBRAHIM:** What did you find?
+Chukwudi opens the movement record.
 
-**TAMUNO:** The version we heard earlier was incomplete. There's another section buried under the interference.
+**CHUKWUDI:** The summary lists an amended route entered before departure. It attributes the entry to regional logistics authorisation.
 
-He plays it again.
+**IBRAHIM:** Is the approval attached?
 
-**CHUKWUDI:** Who is that?
+**CHUKWUDI:** No. The amended route is plotted, but the destination field is blank and the supporting approval is missing.
 
-**TAMUNO:** I can't identify the voice from this recording.
+**TUNDE:** They questioned the route, got told to proceed, and now nobody can find them.
 
-**ZAINAB:** But the convoy operator was trying to confirm the instruction.
+**ZAINAB:** We still don't know whether they followed the amendment.
 
-**CHUKWUDI:** And someone told them it had already been approved.
+**IBRAHIM:** Keep that distinction clear. What else?
 
-**IBRAHIM:** Can you establish where that instruction came from?
+**TAMUNO:** I need the original transmission file and station logs before I can say more about the second voice.
 
-**TAMUNO:** Not from this audio alone. I need the original transmission file, the station logs and the movement record. A voice on a recording isn't enough to identify its source.
+**ZAINAB:** That test-log entry from last night: it falls in the same evening as the convoy's call.
 
-Chukwudi opens the movement summary.
+**TAMUNO:** But we can't connect it to the convoy recording from the timestamp alone.
 
-**CHUKWUDI:** The convoy was cleared for the Veyara-Darsen corridor. Departure from Kordai was recorded. Four vehicles. The summary refers to an amended route, but the supporting approval is missing.
+**ZAINAB:** Agreed. I want its source and channel assignment checked.
 
-**ZAINAB:** Check the authorisation section.
-
-Chukwudi scrolls.
-
-**CHUKWUDI:** There's an entry here. The route amendment was entered before departure, but the supporting approval is missing.
-
-**IBRAHIM:** By whom?
-
-**CHUKWUDI:** The record attributes the amendment to regional logistics authorisation. But the destination field is blank, and the supporting approval isn't attached.
-
-**MUSA:** A change of route without a destination?
-
-**CHUKWUDI:** That's what the record says.
-
-**TUNDE:** So they left Kordai, questioned a route change, and now nobody can reach them.
-
-**ZAINAB:** We don't know that they followed the instruction.
-
-**TUNDE:** Fair enough. But somebody knew they were supposed to change direction.
-
-**IBRAHIM:** Put the transmission and the movement record side by side.
-
-They compare the two screens.
-
-**ZAINAB:** The operator is asking Kordai Control to confirm the amended route before proceeding.
-
-**CHUKWUDI:** But the movement summary treats the amendment as approved, even though the supporting authorisation is missing.
-
-**TAMUNO:** And the voice on the recording says the same thing.
-
-**MUSA:** Then we need to know who gave the instruction.
-
-**IBRAHIM:** Agreed. But we also need to know why the convoy hasn't checked in.
+**IBRAHIM:** Keep the two records separate until we can establish a link. Preserve both.
 
 He turns to the Duty Officer.
 
-**IBRAHIM:** Has anyone made contact with the escort vehicle?
+**IBRAHIM:** Has anyone made contact with any of the four vehicles?
 
-**DUTY OFFICER:** No confirmed contact, sir.
+**DUTY OFFICER:** No, sir.
 
-**IBRAHIM:** Any distress call from the other vehicles?
+**IBRAHIM:** Then our immediate task is to locate the convoy and establish the condition of everyone aboard. Chukwudi, request the complete movement trail. Zainab, request the station logs. Tamuno, preserve the original audio and document every copy.
 
-**DUTY OFFICER:** Nothing.
-
-**IBRAHIM:** How far is the last confirmed position from Kordai?
-
-**DUTY OFFICER:** Dabira Junction, approximately two hours by road from Kordai under normal conditions.
-
-**CHUKWUDI:** We should request the full movement authorisation trail before we leave.
-
-**ZAINAB:** And the communication logs from both stations.
-
-**TAMUNO:** I'll need the original files, not copies of the summaries.
-
-**IBRAHIM:** Make the requests. We move with what we can verify.
-
-**IBRAHIM:** Until we establish otherwise, we treat this as a missing convoy with possible danger to civilians.
+**CHUKWUDI:** Understood.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 3
 
 ### Production notes
-- Keep technical screens readable but not overloaded.
-- The recovered voice should remain unidentified.
-- Let tension come from pauses and expressions, not exaggerated reactions.
-- Focus on the mismatch between the audio and the official record.
+- Keep the second voice unidentified.
+- Make the missing destination and approval visible as separate omissions.
+- The communications-test entry is suspicious but not yet connected to the convoy.
+- Do not turn the scene into a technical lecture. Let the missing information carry the tension.
