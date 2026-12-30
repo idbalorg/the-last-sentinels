@@ -1,6 +1,8 @@
 # THE LAST SENTINELS
 **Season 1, Episode 1: The Last Radio Call**
-### Individual Scene Draft – Version 1.4
+### Individual Scene Copy – Aligned to Complete Screenplay V1.14
+
+**Source of truth:** Complete Screenplay V1.14. This file reproduces the current Scene 5 text for scene-level access. Make dialogue changes in the complete screenplay first, then refresh this copy.
 
 ## Scene 5: The Commander's Decision
 **Location:** SSOG Operational Facility, Nambara  
@@ -9,104 +11,66 @@
 
 ### INT. SSOG OPERATIONS ROOM – MORNING
 
-The team remains around the operations table. The convoy's last known position is highlighted on the main display.
-
 The Duty Officer returns.
 
-**DUTY OFFICER:** Sir, regional command is on the line.
+**DUTY OFFICER:** Regional Command is on the line, sir.
 
 **IBRAHIM:** Put them through.
 
-**REGIONAL COMMANDER (V.O.):** Captain Danjuma, I've received your request.
+**REGIONAL COMMANDER (V.O.):** Captain Danjuma. Your request has been received. Your unit is not authorised to deploy independently on the strength of an unverified recording. Remain at the facility.
 
-**IBRAHIM:** Yes, sir. We need the complete movement record and confirmation of who prepared and approved the route amendment.
+**IBRAHIM:** Understood, sir. But a civilian relief convoy is overdue. We have an incomplete transmission questioning its route and no confirmed contact since.
 
-**REGIONAL COMMANDER (V.O.):** The records are being reviewed. There are procedures to follow.
-
-**IBRAHIM:** Understood, sir. But the convoy is overdue, and we have an incomplete distress transmission.
-
-**REGIONAL COMMANDER (V.O.):** Your unit is not authorised to deploy independently on the strength of an unverified recording. Remain at the facility and wait for further instructions.
-
-Ibrahim pauses.
-
-**IBRAHIM:** Sir, with respect, we have a missing civilian convoy and no confirmed contact. Waiting without making any assessment could cost us valuable time.
-
-**REGIONAL COMMANDER (V.O.):** I'm aware of the situation, Captain. You have your instructions.
+**REGIONAL COMMANDER (V.O.):** The records are being reviewed. You have your instructions.
 
 The line goes silent.
 
-**TUNDE:** So, we're waiting?
+**TUNDE:** So we wait?
 
-**IBRAHIM:** We will follow the order. We can still prepare, preserve the evidence and request a limited assessment through the proper channel.
+**IBRAHIM:** We prepare. We preserve the evidence and request limited authority through the proper channel.
 
-He gives the team tasks.
+He turns to the Duty Officer.
 
-**IBRAHIM:** Chukwudi, prepare the available information into a situation report. Separate confirmed facts from outstanding questions.
+**IBRAHIM:** Request permission to travel to Kordai, coordinate with the forward base and prepare for an initial assessment. No field action beyond that without separate approval.
 
-**CHUKWUDI:** Understood.
+The Duty Officer sends the request.
 
-**IBRAHIM:** Zainab, continue tracing the communications history. I want to know what we can establish about the route amendment.
+**CHUKWUDI:** If approval comes, I'll record the exact limits and outstanding documents.
 
-**ZAINAB:** I'll work with the available station records.
+**IBRAHIM:** Good. Nobody goes beyond what is authorised.
 
-**IBRAHIM:** Tamuno, preserve the original transmission and document everything you recover. Don't alter the source file.
+A notification appears on the command terminal.
 
-**TAMUNO:** Already on it.
+**DUTY OFFICER:** Regional Command has amended its instruction. Your team may travel to Kordai and coordinate with the forward base. You are not authorised to proceed beyond Kordai without separate approval.
 
-**IBRAHIM:** Tunde, check our medical readiness. We don't know what condition the convoy members may be in.
+Ibrahim reads the message.
 
-**TUNDE:** I'll make sure we're prepared.
+**IBRAHIM:** Acknowledge it. Chukwudi, record the wording.
 
-**IBRAHIM:** Musa, review the available terrain information and identify anything we should be aware of around the last confirmed position.
+**CHUKWUDI:** Done.
 
-**MUSA:** I'll take a look.
+A second notification arrives.
 
-**CHUKWUDI:** Sir, what happens if the authorisation doesn't come?
+**DUTY OFFICER:** The regional logistics movement record has also come through. The supporting approval is still missing.
 
-**IBRAHIM:** Then I'll request it again. Through the proper channel.
+Ibrahim studies the document.
 
-**CHUKWUDI:** And if we lose more time?
+**IBRAHIM:** Add that to the outstanding evidence. Preserve the copy exactly as received.
 
-**IBRAHIM:** We document every request and every response. I want a clear record of what we knew and when we knew it.
+He addresses the team.
 
-The Duty Officer returns with a new message on the command terminal.
+**IBRAHIM:** We have permission to reach Kordai, not to pursue every possibility. We follow the written authority and report before taking any further action.
 
-**DUTY OFFICER:** Sir, regional command has amended its instruction. Your team is authorised to travel to Kordai, coordinate with the forward base and prepare for a limited initial assessment. Do not proceed beyond Kordai without separate approval.
+**MUSA:** Understood.
 
-Ibrahim reads the message carefully.
-
-**IBRAHIM:** Acknowledge receipt. Chukwudi, record the authorisation and its limits.
-
-**CHUKWUDI:** Understood, sir.
-
-**IBRAHIM:** We have permission to reach Kordai, not permission to do whatever we think is necessary. We stay within the written limits. Nobody turns an assumption into a fact.
-
-The Duty Officer returns to the display.
-
-**DUTY OFFICER:** Sir, we've received something.
-
-A notification reads: **NEW MESSAGE: REGIONAL LOGISTICS RECORD RECEIVED.**
-
-The document shows a movement authorisation entry, but the supporting attachment is missing.
-
-**IBRAHIM:** Who sent this?
-
-**DUTY OFFICER:** Regional logistics, sir.
-
-**IBRAHIM:** And the missing attachment?
-
-**DUTY OFFICER:** Not included.
-
-**IBRAHIM:** Add it to the outstanding items.
-
-He studies the document.
+**IBRAHIM:** Prepare to move.
 
 **CUT TO BLACK.**
 
 ### END OF SCENE 5
 
 ### Production notes
-- The regional commander should sound controlled and authoritative, not openly hostile.
-- Ibrahim must show restraint. He is not a reckless commander.
-- The team's preparation should feel professional and coordinated.
-- The missing attachment is a clue. Do not explain it yet.
+- The regional commander is controlled and procedural, not openly hostile.
+- Show Ibrahim's restraint and accountability.
+- The limited authority must matter later at Dabira when the team identifies the secondary road.
+- Do not repeat individual task assignments already clear from the team's preparation.
