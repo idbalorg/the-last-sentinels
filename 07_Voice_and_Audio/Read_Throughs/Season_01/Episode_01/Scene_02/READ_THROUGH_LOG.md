@@ -9,7 +9,7 @@
 
 | Chunk | Output file | Duration | Status |
 |---|---|---:|---|
-| 01 | `E01_S02_READTHROUGH_CHUNK_01_V01.mp3` | 35 sec | Approved by user |
+| 01 | `E01_S02_READTHROUGH_CHUNK_01_V01.mp3` | 35 sec | Uploaded and verified; approved by user |
 | 02 | `E01_S02_READTHROUGH_CHUNK_02_V01.mp3` | 16 sec | Approved by user |
 | 03 | `E01_S02_READTHROUGH_CHUNK_03_V01.mp3` | 22 sec | Approved by user |
 | 04 | `E01_S02_READTHROUGH_CHUNK_04_V01.mp3` | 15 sec | Uploaded; awaiting listening review |
@@ -25,4 +25,4 @@
 
 ## Next step
 
-Listen to Chunk 04 and confirm whether the performances are approved. Then proceed to Scene 2 assembly, while resolving the missing Chunk 01 MP3 upload.
+Listen to Chunk 04 and confirm whether the performances are approved. Then proceed to Scene 2 assembly. All four chunk MP3 files are now present in their respective GitHub folders.
