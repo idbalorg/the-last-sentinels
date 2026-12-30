@@ -487,3 +487,10 @@ Replace only these three images. Shots A, E and F remain approved and should be 
 - Episode One folder README now identifies Complete Screenplay V1.14 as the sole dialogue and scene-direction authority.
 - It records that individual Scene 1–11 files are refreshed supporting copies and that Scene 1–2 V01 audio remains historical pending current-version verification.
 - Older V1.13 authority references in this README were replaced. Storyboard V1.2 remains a historical storyboard file and must be checked against V1.14 where relevant.
+
+
+### 17.10 Scene 4 Chunk 01 generation checkpoint — 30 December 2026
+
+- Scene 4 Chunk 01 remains prepared, not generated. Its tagged dialogue contains the first eight dialogue turns of Scene 4 and matches Complete Screenplay V1.14 exactly.
+- The chunk README and Scene 4 read-through log now cite Complete Screenplay V1.14. Approved voice IDs and concise inline performance tags are retained.
+- Output filename remains `E01_S04_READTHROUGH_CHUNK_01_V01.mp3`. Generate and review this chunk before preparing Chunk 02.
