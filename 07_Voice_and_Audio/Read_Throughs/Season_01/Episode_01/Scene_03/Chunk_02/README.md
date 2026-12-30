@@ -3,7 +3,7 @@
 **Scene:** Two Different Accounts  
 **Screenplay source:** Complete Screenplay Draft V1.13  
 **Output filename:** `E01_S03_READTHROUGH_CHUNK_02_V01.mp3`  
-**Status:** Prepared for generation
+**Status:** Uploaded and approved after listening
 
 ## Voice assignments
 
@@ -51,4 +51,5 @@ Understood.
 - Do not paraphrase, repeat, or add any dialogue.
 - Keep the recording clean. Do not add radio effects.
 - Before export, check that each line is spoken once and that no unrequested dialogue appears.
-- After generation, upload the MP3 to this folder. We will verify the file, record its duration, and review it before preparing the next chunk.
+- **Uploaded duration:** 42 seconds (user-reported)
+- **Review:** User listened and approved. No repetition issue reported.
