@@ -2,7 +2,7 @@
 
 **Episode:** Episode 1 – The Last Radio Call  
 **Scene:** 3  
-**Status:** Final export uploaded; file presence verified on GitHub
+**Status:** Final export uploaded; duration confirmed
 
 ## Approved source audio
 
@@ -19,7 +19,7 @@
 - **Assembly order:** Chunk 1, followed by Chunk 2.
 - **Upload status:** Uploaded to this folder and verified on GitHub.
 - **File size:** 3,317,606 bytes.
-- **Export duration:** Awaiting confirmation.
+- **Export duration:** 1 minute 20 seconds, confirmed by the user.
 - **Continuous-playback review:** Awaiting confirmation.
 
-The file is present and readable as a stored GitHub asset. Confirm the playback duration and whether the joined scene plays continuously without gaps, overlaps or abrupt cuts before marking the final read-through fully approved.
+The export duration is one second shorter than the combined rounded source durations. Confirm that the joined scene plays continuously without gaps, overlaps or abrupt cuts before marking the final read-through fully approved.
