@@ -2,14 +2,14 @@
 
 **Scene:** What We Know  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 approved; Chunk 02 uploaded, awaiting listening review
+**Overall status:** Both chunks approved; Scene 4 read-through complete
 
 ## Chunk status
 
 | Chunk | Output filename | Duration | Status |
 |---|---|---:|---|
 | 01 | `E01_S04_READTHROUGH_CHUNK_01_V01.mp3` | 0:40.36 | Uploaded and approved by user |
-| 02 | `E01_S04_READTHROUGH_CHUNK_02_V01.mp3` | 0:46.03 | Uploaded; awaiting listening review |
+| 02 | `E01_S04_READTHROUGH_CHUNK_02_V01.mp3` | 0:46.03 | Uploaded and approved by user |
 
 ## Voice continuity
 
@@ -51,3 +51,12 @@ Chunk 02 contains the remaining seven dialogue turns of Scene 4, from Zainab's u
 - `E01_S04_READTHROUGH_CHUNK_02_V01.mp3` is present in the Chunk 02 GitHub folder on the main branch.
 - File size: 753,381 bytes. Duration calculated from MP3 frame headers: approximately 46.03 seconds (1,762 frames; full file parsed).
 - Listening review remains pending user confirmation. Chunk 02 is uploaded, not yet approved.
+
+
+## Chunk 02 listening approval — 30 December 2026
+
+The user confirmed that Chunk 02 was checked and approved. Dialogue accuracy, repetition, speaker transitions and voice delivery passed review. Duration remains approximately 46.03 seconds.
+
+## Scene 4 completion
+
+Both Scene 4 read-through chunks are uploaded and user-approved. Combined recorded duration: approximately 1 minute 26.39 seconds. Scene 4 read-through is complete.
