@@ -436,3 +436,16 @@ Changes made:
 ### Production gate
 
 No new audio generation should begin from an unverified or outdated scene document. For each next chunk, use the complete screenplay V1.13, compare the exact dialogue, confirm voice IDs and tags, then generate. After upload, verify the file on GitHub, record duration and review outcome, and update the README and scene log. A scene is complete only after its approved chunks have been assembled and the user has reviewed the complete export.
+
+
+### 12.1 Scene 7 visual inspection result — 30 December 2026
+
+**Status: CONFIRMED — THREE TARGETED IMAGE REPLACEMENTS REQUIRED**
+
+The existing Scene 7 interior images were inspected directly against the screenplay and established seating:
+
+- **Shot B — Ibrahim/Chukwudi:** both characters are shown on the rear bench. Chukwudi must be driving and Ibrahim must be in the front passenger seat. Replace Shot B.
+- **Shot C — Tamuno/Tunde:** both characters are shown on the rear bench. Tamuno must be driving and Tunde must be in the front passenger seat. Replace Shot C.
+- **Shot D — Musa/Zainab:** both characters are shown together in one vehicle, although they travel in separate vehicles. Replace Shot D with separate coverage or a correctly seated single-vehicle composition.
+
+The mismatch is visual, not a screenplay problem. Keep the screenplay seating unchanged. Preserve approved exterior shots A, E and F. Do not regenerate those images. Review all three replacements together before approving the Scene 7 sequence.
