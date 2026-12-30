@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 9 — The Last Known Point  
 **Location/time:** Dabira Junction, Veyara-Darsen corridor; Day Two, 16:20–16:50  
-**Status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026. Chunk 02 generated, uploaded and technically verified; awaiting user listening approval.
+**Status:** Both chunks generated, uploaded, technically verified and approved by the user on 30 December 2026. Scene 9 read-through complete.
 
 ## Scene purpose and continuity
 
@@ -26,7 +26,7 @@ Continuity controls:
 | Chunk | Coverage | Status |
 |---|---|---|
 | 01 | Arrival at Dabira through the patrol briefing and timing discussion, ending with Ibrahim's “That's what we report.” | Generated, uploaded, technically verified and user-approved (30 December 2026) |
-| 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Uploaded and technically verified; awaiting user listening approval |
+| 02 | Civilian witness, evidence assessment, authority decision, Adebisi's call and the warning fragment | Generated, uploaded, technically verified and user-approved (30 December 2026) |
 
 ## Approved voice assignments
 
@@ -67,7 +67,7 @@ File: `E01_S09_READTHROUGH_CHUNK_02_V01.mp3`
 - Bitrate: 128 kbps
 - Git blob SHA: `b4bfb5596e5d0f74d8ce9eed21ff26376d728c21`
 - Technical verification: passed; complete frame stream parsed with zero skipped bytes or trailing partial frame.
-- User listening approval: pending.
+- User listening approval: approved by the user on 30 December 2026.
 
 ## Production rules
 
