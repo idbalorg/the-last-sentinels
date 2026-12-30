@@ -1,7 +1,7 @@
 # THE LAST SENTINELS
 ## Episode One Consolidated Correction Plan V1.5
 
-**Status:** CANONICAL CONSOLIDATED CORRECTION PLAN — SCREENPLAY V1.12 PREPARED AS READ-THROUGH CANDIDATE; CASE FILE AND TRACKER ALIGNED TO ROUTE LOGIC; SCENE READMEs NOT SYNCED TO V1.12; VISUAL/BLOCKING ITEMS OPEN  
+**Status:** HISTORICAL CONSOLIDATED CORRECTION REGISTER — see Section 12 for the latest V1.13 production-control checkpoint. Earlier status statements below are retained as history and are superseded where Section 12 records a newer decision or completed update.  
 **Prepared:** 30 December 2026 | Consolidated after independent review and follow-up decisions  
 **Scope:** Episode One story, screenplay, storyboard, visual continuity and production documentation.
 
@@ -431,7 +431,7 @@ Changes made:
 5. Compare approved Scene 1 and Scene 2 audio/dialogue with V1.13. Record material differences; do not regenerate unless a mismatch affects story, continuity or comprehension.
 6. Confirm the current source screenplay version for every approved scene audio log.
 7. Resolve remaining Scene 11 vehicle-radio relay and report-room continuity checks without reopening approved images unless a real contradiction is demonstrated.
-8. Continue timing scenes before deciding whether the episode runtime target should change. Do not pad or cut solely to hit a number.
+8. Continue timing scenes against the agreed runtime guide: Episode One approximately 22–25 minutes; Episodes Two onward generally 15–20 minutes. Do not reopen the target without a clear creative reason, and do not pad or cut solely to hit a number.
 
 ### Production gate
 
