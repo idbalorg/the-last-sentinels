@@ -1,6 +1,6 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 2.0  
+**Version:** 2.1  
 **Status:** Active working record  
 **Last updated:** 30 December 2026
 
@@ -83,7 +83,7 @@ These three roles require fresh voice designs. The prompts below are starting po
 ### Staff Sergeant Nura Adamu
 - **Role:** Local patrol leader at Dabira Junction
 - **ElevenLabs voice ID:** `kZxC5lZrvw9RLywfoCVj`
-- **Status:** Candidate generated; awaiting listening approval
+- **Status:** Approved by user after listening review
 - **Voice design prompt:**
 
 > A Nigerian male voice in his late thirties, with natural Nigerian English pronunciation and a subtle North-Western Nigerian influence. Medium pitch, clear but slightly weathered resonance, steady and practical delivery. He is a local SDF patrol leader who knows the area and reports facts without exaggeration. Professional and respectful when briefing a senior officer, but grounded and conversational rather than formal or commanding. Use concise phrasing, natural Nigerian speech rhythm and measured pacing. Distinguish him from the older, more formal SDF Duty Officer: Nura should sound more field-based, slightly lighter and more direct. Avoid deep bass, theatrical authority, exaggerated Hausa accent, news-presenter delivery or caricature.
@@ -114,7 +114,7 @@ These three roles require fresh voice designs. The prompts below are starting po
 
 | Character / voice role | Role | Status |
 |---|---|---|
-| Staff Sergeant Nura Adamu | Local patrol leader | Candidate generated; awaiting listening approval |
+| Staff Sergeant Nura Adamu | Local patrol leader | Approved by user after listening review |
 | Roadside man | Civilian witness | Voice design prepared; ID pending |
 | Unknown voice – Dabira warning | Unidentified speaker in separate warning audio | Reuse existing radio VO; no new voice design |
 | Unknown voice – 18:42 route-verification second speaker | Unidentified second speaker in route-verification transmission | Voice design prepared; ID pending |
