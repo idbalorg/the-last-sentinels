@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## Season 1, Episode 1: The Last Radio Call
-### Complete Screenplay Draft – Version 1.12
+### Complete Screenplay Draft – Version 1.13
 
-**Status:** Revised working draft V1.12. This pass sharpens the time-gap clue, removes the unnecessary Kordai-Meruba distance explanation, and uses Tamuno's communications unit for the warning playback to match the approved transition images. Scene 10 removes a repeated discussion of whether the warning is connected to the amended route. Prepared for read-through review; not locked.
+**Status:** Revised working draft V1.13. This pass incorporates the Scene 3 continuity and dialogue corrections: the communications-test log is referenced as an item already identified in Scene 1, the escort-vehicle question now covers all four convoy vehicles, repeated movement-record summary lines are removed, and the 18:42 transmission's second speaker is treated as a separate voice from the Dabira warning. Prepared for read-through review; not locked.
 
 ---
 
@@ -229,10 +229,6 @@ Chukwudi opens the movement record.
 
 **CHUKWUDI:** No. The destination field is blank, and the supporting approval is missing.
 
-**MUSA:** So the record says approved, but doesn't show where they were being sent or who approved it.
-
-**CHUKWUDI:** That's what we can establish from this copy.
-
 **TUNDE:** They questioned the route, got told to proceed, and now nobody can find them.
 
 **ZAINAB:** We still don't know whether they followed the amendment.
@@ -241,9 +237,9 @@ Chukwudi opens the movement record.
 
 **TAMUNO:** I need the original transmission file and station logs before I can say more about the second voice.
 
-**ZAINAB:** I found something else in last night's communications test log. An entry on a different channel, timestamped during the same evening. It isn't part of Tamuno's test.
+**ZAINAB:** That test-log entry from last night: it falls in the same evening as the convoy's call.
 
-**TAMUNO:** I didn't make that entry. But we can't connect it to the convoy recording from the timestamp alone.
+**TAMUNO:** But we can't connect it to the convoy recording from the timestamp alone.
 
 **ZAINAB:** Agreed. I want its source and channel assignment checked.
 
@@ -251,7 +247,7 @@ Chukwudi opens the movement record.
 
 He turns to the Duty Officer.
 
-**IBRAHIM:** Has anyone confirmed contact with the escort vehicle?
+**IBRAHIM:** Has anyone made contact with any of the four vehicles?
 
 **DUTY OFFICER:** No, sir.
 
