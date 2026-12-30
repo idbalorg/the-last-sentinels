@@ -3,8 +3,10 @@
 **Episode:** 1 — The Last Radio Call  
 **Scene:** 5 — The Commander's Decision  
 **Screenplay authority:** Complete Screenplay V1.14  
-**Status:** Prepared; ready for ElevenLabs generation  
-**Planned audio filename:** `E01_S05_READTHROUGH_CHUNK_01_V01.mp3`
+**Status:** Uploaded, duration-verified and approved by user  
+**Audio filename:** `E01_S05_READTHROUGH_CHUNK_01_V01.mp3`  
+**GitHub file size:** 749,619 bytes  
+**MP3 frame duration:** 45.79 seconds (1,753 MPEG-1 Layer III frames; 44.1 kHz, 128 kbps)
 
 ## Coverage
 
@@ -62,14 +64,14 @@ Request permission to travel to Kordai, coordinate with the forward base and pre
 [precise, practical, composed]  
 If approval comes, I'll record the exact limits and outstanding documents.
 
-## Generation checks
+## Generation and review result
 
-- Use the five voice IDs listed above. Do not substitute voices.
-- The Regional Commander must sound senior, controlled and procedural, distinct from Captain Adebisi and the SDF Duty Officer.
-- Keep the Regional Commander's two turns measured and authoritative, not hostile or theatrical.
-- Keep the dialogue wording and order unchanged. Do not add spoken stage directions.
-- Export as MP3 using the exact filename above.
-- After upload, verify that the file opens and record its actual duration. The user must listen and approve it before Chunk 02 is prepared as the next generation.
+- All five assigned voice IDs were used.
+- MP3 is present in the correct GitHub Chunk 01 folder on the main branch.
+- The uploaded file was fetched successfully and its complete MP3 frame stream was parsed.
+- The user confirmed the chunk was listened to, checked and approved.
+- Approved for use in the complete Scene 5 read-through.
+- No dialogue or voice changes are pending for this chunk.
 
 ## Continuity boundary
 
