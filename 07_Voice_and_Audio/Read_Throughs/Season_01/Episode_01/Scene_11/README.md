@@ -1,0 +1,31 @@
+# Scene 11 — The Call That Should Not Exist
+
+**Episode:** The Last Radio Call  
+**Screenplay authority:** Complete Screenplay V1.14  
+**Scene timing:** Day Two, 17:05–19:18  
+**Status:** Read-through preparation
+
+## Continuity
+- Preserve the Scene 11 storyboard README as visual authority: all seven shots are approved; known visual limitations on Shots 11.1, 11.3 and 11.4 are accepted. Do not retry failed corrections.
+- Vehicle 01 leads on the return to Kordai: Chukwudi drives, Ibrahim sits front passenger, Musa sits rear.
+- Vehicle 02 follows: Tamuno drives, Tunde sits front passenger, Zainab sits rear.
+- The 18:22 live transmission is separate from the 18:42 route-verification file and the undated Dabira warning. Vehicle 01 receives it; Vehicle 02 independently captures it.
+- The caller's use of the convoy call sign and assigned channel does not authenticate the sender or location.
+- “We received your message” remains unresolved. No outgoing message from Kordai or the Sentinels is established.
+- At Kordai, compare both vehicle recordings with the preserved base reception file before enhancement or export.
+- The 19:18 brief signal is a separate event with no intelligible words. Do not invent a spoken line for it.
+- Preserve all four communication events as distinct original files: 18:42 route-verification recording, undated Dabira warning, live 18:22 transmission and 19:18 brief signal.
+- Keep all six Sentinels loyal to one another. Do not imply the caller is genuine or identify the sender.
+
+## Read-through plan
+- **Chunk 01:** Return journey live transmission at 18:22, Vehicle 02 confirmation and Vehicle 01's decision not to respond.
+- **Chunk 02:** Arrival at Kordai, comparison and preservation of the three original reception files, and the 19:18 brief signal.
+- Keep screenplay dialogue exact. Performance tags are delivery instructions and must not be spoken.
+- No narration, sound effects, scene headings or stage directions in the clean dialogue read-through.
+
+## Voice status
+All established character voices use the approved IDs in the voice casting record. The **purported convoy caller in Scene 11 requires a distinct new voice design**. Do not reuse the Dabira warning voice or the pending 18:42 route-verification second-speaker voice. Chunk 01 generation is on hold until the caller voice is selected and approved.
+
+## Approval
+- Chunk 01: pending voice casting and user listening approval.
+- Chunk 02: not yet prepared.
