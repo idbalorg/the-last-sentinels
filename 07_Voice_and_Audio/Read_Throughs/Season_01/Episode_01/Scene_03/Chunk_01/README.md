@@ -5,7 +5,7 @@
 **Current comparison source:** Complete Screenplay V1.14  
 **Original output filename:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`  
 **Original status:** Approved after listening  
-**Current-script alignment:** Corrected line recorded in targeted pickup; user-approved 31 December 2026. Integration into a revised scene export remains pending.
+**Current-script alignment:** The corrected V1.14 line has been integrated into a revised Chunk 01 export and complete Scene 3 export. Both revised MOV files were uploaded, reviewed and user-approved on 31 December 2026. GitHub presence and file sizes are verified; technical duration/container metadata has not yet been certified.
 
 ## Voice assignments
 
@@ -64,7 +64,27 @@ The targeted pickup was generated, uploaded and approved by the user on 31 Decem
 
 No. The amended route is plotted, but the destination field is blank and the supporting approval is missing.
 
-## Targeted pickup asset\n\n- **Filename:** `E01_S03_READTHROUGH_PICKUP_01_V01.mp3`\n- **GitHub:** [Open pickup](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_03/Chunk_01/E01_S03_READTHROUGH_PICKUP_01_V01.mp3)\n- **File size:** 135,219 bytes.\n- **Git blob SHA:** `9c1c67d376420c5b7e05a0ee00eb9f7fa4c32edf`.\n- **Upload:** Verified in the Scene 3 Chunk 01 folder.\n- **User review:** Approved on 31 December 2026.\n- **Technical duration/frame verification:** Not yet certified.\n- **Integration:** Pickup still needs to be spliced into a revised Chunk 01 / Scene 3 read-through export and reviewed in context.\n\n## Original upload and review
+## Targeted pickup asset\n\n- **Filename:** `E01_S03_READTHROUGH_PICKUP_01_V01.mp3`\n- **GitHub:** [Open pickup](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_03/Chunk_01/E01_S03_READTHROUGH_PICKUP_01_V01.mp3)\n- **File size:** 135,219 bytes.\n- **Git blob SHA:** `9c1c67d376420c5b7e05a0ee00eb9f7fa4c32edf`.\n- **Upload:** Verified in the Scene 3 Chunk 01 folder.\n- **User review:** Approved on 31 December 2026.\n- **Technical duration/frame verification:** Not yet certified.\n- **Integration:** Pickup still needs to be spliced into a revised Chunk 01 / Scene 3 read-through export and reviewed in context.\n\n## Revised V1.14-aligned export — 31 December 2026
+
+The user confirmed that the pickup was integrated into the revised Chunk 01 and that the revised exports were generated, uploaded, reviewed and approved.
+
+- **Revised Chunk 01:** `E01_S03_READTHROUGH_CHUNK_01_V02.MOV`
+- **GitHub:** [Open revised Chunk 01 MOV](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_03/Chunk_01/E01_S03_READTHROUGH_CHUNK_01_V02.MOV)
+- **GitHub file size:** 1,925,076 bytes.
+- **Git blob SHA:** `17fc2e3e6528f0b8b977e1ef4460d5cb9c33dea9`.
+- **Review status:** User-reviewed and approved on 31 December 2026.
+- **Technical duration/container verification:** Pending.
+
+- **Revised complete scene:** `E01_S03_COMPLETE_READTHROUGH_V02.MOV`
+- **GitHub:** [Open revised complete Scene 3 MOV](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_03/E01_S03_COMPLETE_READTHROUGH_V02.MOV)
+- **GitHub file size:** 3,261,498 bytes.
+- **Git blob SHA:** `b861aea382f2205e11c5a53ddb39587a2892eaa5`.
+- **Review status:** User-reviewed and approved on 31 December 2026.
+- **Technical duration/container verification:** Pending.
+
+The revised Chunk 01 export is a MOV, not the MP3 filename originally proposed. The repository record reflects the actual uploaded format. The original MP3 V01, targeted pickup MP3 and original complete-scene V01 MOV remain preserved.
+
+## Original upload and review
 
 - **Uploaded file:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`
 - **Reported duration:** 39 seconds.
@@ -77,4 +97,4 @@ No. The amended route is plotted, but the destination field is blank and the sup
 - Do not add radio static, filtering or distortion to the clean pickup.
 - Preserve all existing V01 files.
 - Do not replace or overwrite the historical V01 MP3.
-- After the pickup is approved, integrate it into a revised Chunk 01 / Scene 3 export, then review the corrected line in context. Keep the original V01 files unchanged.
+- The pickup has been integrated into the revised Chunk 01 MOV and complete Scene 3 MOV. The user reviewed and approved both revised exports on 31 December 2026. Complete technical duration/container verification before treating the exports as technically certified. Keep the original V01 files unchanged.
