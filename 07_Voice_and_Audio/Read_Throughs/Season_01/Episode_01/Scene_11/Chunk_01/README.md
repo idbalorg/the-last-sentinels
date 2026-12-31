@@ -11,7 +11,7 @@
 - Tamuno Briggs — `0eRpiH2DPOV603UHAMpI`
 - Tunde Akin — `30xpJ8laPFoCQYBHMyt1`
 - Zainab Bello — `RKURfuL1ZTzCFuytQfFw`
-- Unknown purported convoy caller — **new, distinct voice design required; ID pending.** Do not reuse the Dabira warning voice or the 18:42 route-verification second speaker.
+- Unknown purported convoy caller — approved ElevenLabs voice ID `wUocr5fvMuNKbK5NxA8O` ([voice profile](https://elevenlabs.io/voices/wUocr5fvMuNKbK5NxA8O)). Do not reuse the Dabira warning voice or the 18:42 route-verification second speaker.
 
 ## Dialogue and delivery
 
@@ -73,11 +73,11 @@ Understood.
 
 ## Generation checks
 - Preserve every dialogue line exactly as written in the screenplay. Tags are not spoken.
-- Keep the caller's voice distinct from the Dabira warning and the 18:42 route-verification second speaker.
+- Use the approved caller voice ID `wUocr5fvMuNKbK5NxA8O`; keep it distinct from the Dabira warning and the 18:42 route-verification second speaker.
 - The radio effect is post-production treatment. Keep a clean caller voice master.
 - Do not add an outgoing response to the caller.
 - Do not add narration, sound effects or stage directions to the generated dialogue.
-- Do not generate until the user has selected and approved the new caller voice.
+- Caller voice selection and approval are complete. Verify the dialogue against screenplay V1.14 before generation.
 
 ## Status
-**Prepared; generation pending caller voice casting.**
+**Prepared; caller voice approved. Final dialogue verification and audio generation pending.**
