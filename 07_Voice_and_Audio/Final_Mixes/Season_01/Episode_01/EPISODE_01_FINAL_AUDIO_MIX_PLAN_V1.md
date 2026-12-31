@@ -86,11 +86,11 @@ The user downloaded and listened to all three assets and approved them for use o
 
 | Asset | Source | Licence | Intended use | Status / notes |
 |---|---|---|---|---|
-| Electric kettle — `household-electric-kettle-154594` | https://pixabay.com/sound-effects/household-electric-kettle-154594/ | Pixabay Content License; check the applicable licence terms before publication | Scene 1 practical kettle sound / switch-off detail | Listening approved. Source recording is 55 seconds; trim a short natural section for the scene. Preserve the original file. |
+| Electric kettle — `household-electric-kettle-154594` | https://pixabay.com/sound-effects/household-electric-kettle-154594/ | Pixabay Content License; check the applicable licence terms before publication | Scene 1 practical kettle sound / switch-off detail | Listening approved. Source recording is 55 seconds; user trimmed the working clip to approximately 36 seconds (roughly 2–38 seconds of the source), retaining the natural boil, switch-off click and fade. User replayed and approved the trimmed result. Preserve the original file. |
 | Indoor footsteps — `household-indoor-footsteps-6385` | https://pixabay.com/sound-effects/household-indoor-footsteps-6385/ | Pixabay Content License; check the applicable licence terms before publication | Scene 1 corridor footsteps | Listening approved. Exact edit and placement pending. Preserve the original file. |
 | Car pass-by — `film-special-effects-car-pass-by-192000` | https://pixabay.com/sound-effects/film-special-effects-car-pass-by-192000/ | Pixabay Content License; check the applicable licence terms before publication | Scene 1 distant exterior vehicle movement | Listening approved. Confirm final level and placement against dialogue during the mix. Preserve the original file. |
 
-**Scene 1 asset review:** All three candidates approved by the user after listening. This does not mean they have been placed in the mix or that the mix has been approved. Trim/edit decisions and CapCut placement are still pending.
+**Scene 1 asset review:** All three candidates approved by the user after listening. This does not mean they have been placed in the mix or that the mix has been approved. The kettle working clip has been trimmed and replayed successfully. Footsteps and car-pass-by placement/edit decisions remain pending.
 
 For each additional asset, record:
 - Asset filename
