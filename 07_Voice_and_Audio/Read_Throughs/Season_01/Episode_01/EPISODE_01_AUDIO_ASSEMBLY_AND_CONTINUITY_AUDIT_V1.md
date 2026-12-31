@@ -1,0 +1,103 @@
+# THE LAST SENTINELS
+## Episode 1 Audio Assembly and Continuity Audit
+
+**Episode:** The Last Radio Call  
+**Audit version:** 1.0  
+**Audit date:** 31 December 2026  
+**Controlling screenplay:** Complete Screenplay V1.14  
+**Status:** Inventory and continuity audit in progress. No episode-wide master has been assembled or certified.
+
+## 1. Purpose and scope
+
+This audit consolidates the approved scene read-through records, identifies source-version mismatches, checks the episode chronology and radio-evidence sequence, and defines the safe assembly order.
+
+The existing recordings are timed read-throughs, not final episode voice tracks. They must remain separate from any later final dialogue, sound-design and music mix.
+
+## 2. Scene audio inventory
+
+| Scene | Approved audio assets | Existing complete scene export | Screenplay alignment |
+|---|---|---|---|
+| 1 — Before the Briefing | Four V01 MP3 chunks, all user-approved | `E01_S01_COMPLETE_READTHROUGH_V01.MOV`, 01:28; user confirmed continuous playback | **Hold.** Original source version is not conclusively recorded. Existing take is an approved historical read, not certified against V1.14. V1.14 contains a clarified distinction that the test-log timestamp is from the previous night. |
+| 2 — The Incoming Call | Four V01 MP3 chunks, all user-approved | `E01_S02_COMPLETE_READTHROUGH_V01.MOV`, 01:28 | **Hold.** Source is V1.9. The scene was substantially revised in V1.14. Preserve the approved historical takes; do not treat them as current-script coverage. |
+| 3 — Two Different Accounts | Two V01 MP3 chunks, both user-approved | `E01_S03_COMPLETE_READTHROUGH_V01.MOV`, 01:20 | **Hold for a targeted correction check.** Source is V1.13. Chunk 01 omits the V1.14 wording “The amended route is plotted, but” from Chukwudi's line about the missing destination and supporting approval. Compare the remaining lines before deciding whether a small pickup or a new chunk is needed. |
+| 4 — What We Know | Two V01 MP3 chunks, both user-approved | `E01_S04_COMPLETE_READTHROUGH_V01.MOV`, uploaded and user-approved | Ready for timed-read assembly after export duration is recorded. |
+| 5 — The Commander's Decision | Two V01 MP3 chunks, both user-approved | `E01_S05_COMPLETE_READTHROUGH_V01.MOV`, 84.684 sec; user-approved | Ready. Source and voice assignments documented against V1.14. |
+| 6 — Ready to Move | One V01 MP3 chunk, full scene, user-approved; 49.084 sec | No separate scene-level export required by the one-chunk workflow | Ready. |
+| 7 — The Road to Kordai | Three V01 MP3 chunks, all user-approved; 28.369 + 20.114 + 17.789 sec | No complete scene export recorded | Ready for scene-level assembly. |
+| 8 — Forward Base | Two V01 MP3 chunks, both user-approved; 52.846 + 50.756 sec | No complete scene export recorded | Ready for scene-level assembly. |
+| 9 — The Last Known Point | Two V01 MP3 chunks, both user-approved; 33.149 + 64.836 sec | No complete scene export recorded | Ready for scene-level assembly. |
+| 10 — A Voice in the Static | One V01 MP3 chunk, user-approved; 55.249 sec | No separate scene-level export recorded | Ready. |
+| 11 — The Call That Should Not Exist | Two V01 MP3 chunks, both user-approved | No complete scene export recorded | Dialogue approval complete. Chunk 01 and Chunk 02 technical duration/integrity records should be completed before final timed-read assembly; Chunk 02 duration has not yet been certified in the available audit record. |
+
+**Important distinction:** User approval of an audio take confirms the listening review. It does not by itself certify that an older take matches the current V1.14 screenplay. Existing files must be preserved; corrections must use new versioned takes.
+
+## 3. Assembly readiness
+
+### Ready without dialogue changes
+Scenes 4–11 are approved for timed-read assembly, subject to the technical verification noted above for Scene 11 and the missing scene-level exports.
+
+### Requires current-script comparison or correction
+- **Scene 1:** Compare the four approved chunks against V1.14. The existing source version is unknown. The V1.14 wording clarifies that the second test-log entry is timestamped from the previous night. Do not assume the historical recording contains this clarification.
+- **Scene 2:** The approved takes are explicitly from V1.9. V1.14 is substantially revised. A new V1.14 read-through is required before the episode-wide assembly can be called a current-script read.
+- **Scene 3:** Compare V1.13 audio with V1.14. At minimum, Chunk 01 contains a wording difference in Chukwudi's line about the amended route being plotted and the missing destination/approval. Check whether a targeted pickup can correct the gap cleanly; do not regenerate the whole scene by default.
+
+## 4. Chronology and continuity checks
+
+The V1.3 continuity review file is stale because it identifies Complete Screenplay V1.4 as its source. The following current V1.14 references should control the audio and edit:
+
+1. **Day One, 13:20:** Unity Relief Convoy V-D/17 departs Kordai.
+2. **Day One, 15:35:** Last routine check-in recorded at Dabira Junction.
+3. **Day One, 18:42:** Route-verification transmission received by the regional station. It is a separate event from every later recording.
+4. **Day Two, 06:00:** Scheduled convoy check-in missed.
+5. **Day Two, 06:20:** Regional Command alerts SSOG.
+6. **Day Two, 06:45–07:30:** Scenes 1–6 cover the briefing, evidence review, authority decision and preparation to move. Preserve the scene-specific times in V1.14.
+7. **Day Two, 07:30–13:30:** Scene 7, Nambara to Kordai.
+8. **Day Two, 13:30–14:15:** Scene 8, Kordai Forward Operations Base.
+9. **Day Two, 14:20–16:20:** Travel to Dabira.
+10. **Day Two, 16:20–16:50:** Scene 9, Dabira Junction assessment. The separate warning file is received by Kordai at 16:38 and forwarded to the team at approximately 16:50. The original recording timestamp and source remain unknown.
+11. **Day Two, 16:50–17:05:** Scene 10 continues immediately from the static at the end of Scene 9. Do not replay the warning.
+12. **Day Two, 17:05–19:05:** Scene 11 return journey and arrival at Kordai. The live transmission occurs at 18:22 while the team is still returning.
+13. **Day Two, 19:18:** A separate brief signal is received at Kordai. It contains no intelligible words and has no voice identification.
+
+### Radio evidence must remain four separate events
+
+1. **18:42 Day One route-verification recording:** The original convoy transmission and unidentified second voice.
+2. **Undated Dabira warning file:** Kordai receipt at 16:38 Day Two; team receives it around 16:50. Do not present receipt time as recording time.
+3. **18:22 Day Two live transmission:** Received independently by Vehicle 01 and Vehicle 02. The call sign and assigned channel do not authenticate the sender or prove location.
+4. **19:18 Day Two brief signal:** No intelligible speech. Do not invent a line for the signal.
+
+At Kordai, preserve and compare both vehicle recordings with the original base reception file before enhancement or export. Preserve original files, reception logs and transfer history.
+
+## 5. Continuity safeguards for the edit
+
+- Keep the six Sentinels loyal to one another. Do not create suspicion between team members.
+- Vehicle 01 leads: Chukwudi drives, Ibrahim sits front passenger, Musa sits rear.
+- Vehicle 02 follows: Tamuno drives, Tunde sits front passenger, Zainab sits rear.
+- Dabira Junction is the last recorded position in the movement record, not proof that the convoy stopped there or disappeared there.
+- Keep the amended route branch distinct from the narrow secondary road at Dabira.
+- The unidentified caller is not confirmed as a genuine convoy member. Do not reveal identity or location.
+- The 19:18 signal has no intelligible dialogue.
+- Keep clean read-through dialogue separate from radio processing, sound effects, ambience and music.
+- Do not add scene headings, narration or stage directions to the dialogue read-through.
+- Use the approved character voice IDs. Do not infer the Communications Operator's ElevenLabs ID from the role name; the user-approved render is accepted, but its exact ID remains undocumented.
+
+## 6. Recommended assembly sequence
+
+1. Resolve the Scene 1–3 V1.14 alignment before labelling an episode-wide file as current-script aligned.
+2. Complete technical verification for Scene 11 Chunk 01 and Chunk 02, including actual duration and MP3 frame integrity.
+3. Assemble the approved chunks into scene-level continuous read-through exports for Scenes 6–11, preserving the existing chunk files.
+4. Record exact scene export durations and verify uninterrupted playback.
+5. Place scene exports in screenplay order, Scenes 1–11, with no added transitions that change the timing or imply missing story events.
+6. Export a clearly labelled **Episode 1 Complete Timed Read-Through V01** only after the V1.14 alignment issues are resolved.
+7. Review the full episode for dialogue accuracy, repeated or missing lines, speaker transitions, timing, and continuity.
+8. Keep this timed read-through separate from the later final episode sound mix.
+
+## 7. Current audit decision
+
+**Episode 1 scene read-through production:** All eleven scenes have user-approved dialogue recordings.  
+**Episode-wide current-script assembly:** **Not yet cleared.** Scenes 1–3 require V1.14 alignment work. Scene 11 technical duration verification is also outstanding in the available records.  
+**Final audio mix:** Not started.  
+**Next production action:** Audit Scene 1 against V1.14, then Scene 2, then Scene 3. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
+
+---
+End of Episode 1 Audio Assembly and Continuity Audit V1.0.
