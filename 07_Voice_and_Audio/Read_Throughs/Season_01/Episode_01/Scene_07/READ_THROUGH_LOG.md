@@ -2,7 +2,7 @@
 
 **Scene:** The Road to Kordai  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** In progress; Chunk 01 generated, uploaded, technically verified and approved. Chunk 02 is next.
+**Overall status:** COMPLETE. All three chunks and the complete scene export are uploaded and approved by the user.
 
 ## Chunk status
 
@@ -61,3 +61,15 @@ Chunk 03 MP3 uploaded and technically verified: 301,567 bytes, 17.789 sec, 681 M
 ## Scene 7 completion
 
 All three read-through chunks have been technically verified and approved by the user. Scene 7 read-through is complete as of 30 December 2026.
+
+
+## Complete scene export verification
+
+- GitHub file: `E01_S07_COMPLETE_READTHROUGH_V01.MOV`.
+- File size: 2,750,111 bytes.
+- MOV movie-header duration: 66.340 seconds.
+- GitHub blob SHA: `20b1c2ccd3727eb20a79317107ab9d499b104a74`.
+- GitHub presence and file metadata: verified.
+- User confirmed upload and listening approval on 31 December 2026.
+- Original Chunk 01–03 MP3 files remain preserved.
+- Scene 7 read-through: **COMPLETE AND APPROVED**.
