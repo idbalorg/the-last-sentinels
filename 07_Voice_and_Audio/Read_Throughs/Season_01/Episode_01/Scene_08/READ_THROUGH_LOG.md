@@ -58,3 +58,13 @@ Complete Screenplay V1.14, Scene 8. The screenplay remains the authority for dia
 - All 829,031 bytes parsed into complete frames; no invalid gaps or trailing partial frame.
 - GitHub blob SHA: `bb5b8b2ba63987245f176055ddee5c4d5744865f`.
 - Technical file verification: passed. User listening approval: approved by the user on 30 December 2026.
+
+
+## Complete scene export
+
+- File: `E01_S08_COMPLETE_READTHROUGH_V01.MOV`
+- File size: 3,833,744 bytes.
+- Duration: 103.654 seconds (MOV `mvhd`; timescale 1,000).
+- GitHub blob SHA: `eb2a3bf259fb59ac9cac0b4496b8377b6a08af0c`.
+- Repository presence and MOV header verified. User confirmed upload; user approval is recorded. No claim of independent full playback/listening inspection.
+- Scene status: complete scene export uploaded and documented; source chunks retained.
