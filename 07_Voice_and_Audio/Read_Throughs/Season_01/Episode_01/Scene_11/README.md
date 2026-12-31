@@ -26,6 +26,21 @@
 ## Voice status
 All established character voices use the approved IDs in the voice casting record. The **purported convoy caller in Scene 11 has an approved distinct voice**: ElevenLabs ID `wUocr5fvMuNKbK5NxA8O` ([voice profile](https://elevenlabs.io/voices/wUocr5fvMuNKbK5NxA8O)). Do not reuse the Dabira warning voice or the pending 18:42 route-verification second-speaker voice. Both chunks are complete and approved. The exact ElevenLabs ID used for the unnamed Communications Operator in Chunk 02 was not recorded; do not infer a casting ID.
 
+## Technical audio verification — 31 December 2026
+
+Both approved MP3s were retrieved from GitHub, decoded and parsed through the complete MPEG frame streams.
+
+| Chunk | GitHub file size | Format | Frames | Verified duration |
+|---|---:|---|---:|---:|
+| 01 | 786,817 bytes | MPEG-1 Layer III, 44.1 kHz, 128 kbps, mono | 1,842 | 48.117551 sec |
+| 02 | 1,094,017 bytes | MPEG-1 Layer III, 44.1 kHz, 128 kbps, mono | 2,577 | 67.317551 sec |
+
+- Both files have an ID3v2.4 metadata tag of 16,927 bytes.
+- Both frame streams are contiguous, with no skipped bytes or trailing partial frame.
+- Combined read-through audio duration: **115.435102 seconds** (1 minute 55.435 seconds), excluding any edit gaps or transitions.
+- Chunk 01 blob SHA: `3221f14c93b6b28b1310dc634b8196c3701cab46`.
+- Chunk 02 blob SHA: `454e68346fcfa445472be7faa35af91c6b35342e`.
+
 ## Approval
 - Chunk 01: generated, uploaded, listened to and approved by the user on 31 December 2026.
-- Chunk 02: generated, uploaded, reviewed and approved by the user on 31 December 2026. GitHub object: 1,112,252 bytes; blob SHA `454e68346fcfa445472be7faa35af91c6b35342e`. Full MPEG frame integrity and duration have not been certified.
+- Chunk 02: generated, uploaded, reviewed and approved by the user on 31 December 2026. GitHub object: 1,094,017 bytes; blob SHA `454e68346fcfa445472be7faa35af91c6b35342e`. Full MPEG frame integrity and duration verified as recorded above.
