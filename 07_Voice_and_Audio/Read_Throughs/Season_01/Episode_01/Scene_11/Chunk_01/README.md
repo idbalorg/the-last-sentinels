@@ -79,5 +79,13 @@ Understood.
 - Do not add narration, sound effects or stage directions to the generated dialogue.
 - Caller voice selection and approval are complete. Verify the dialogue against screenplay V1.14 before generation.
 
+## Audio record
+- **Audio file:** `E01_S11_READTHROUGH_CHUNK_01_V01.mp3`
+- **GitHub status:** Uploaded and retrievable from the repository.
+- **File size:** 799,932 bytes.
+- **Git blob SHA:** `3221f14c93b6b28b1310dc634b8196c3701cab46`
+- **User review:** Generated, listened to, uploaded and explicitly approved by the user on 31 December 2026.
+- **Technical verification:** GitHub file retrieval and stored object size verified. Duration and full MPEG frame integrity were not certified in this check.
+
 ## Status
-**Prepared; caller voice approved. Final dialogue verification and audio generation pending.**
+**Approved by user.** Caller voice, audio generation and listening approval are complete. The clean read-through chunk is closed.
