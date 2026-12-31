@@ -29,4 +29,9 @@ The current Complete Screenplay V1.14 was compared with the four chunk records. 
 
 **Chunk 02 listening confirmation, 31 December 2026:** The user re-checked the approved V01 recording and confirmed that Chunk 02 is solid, including Zainab's V1.14 line: “The second entry shows a different channel. The timestamp is from last night.” The earlier mismatch assessment is superseded. No pickup or regeneration is required. Preserve the approved V01 MP3 and assembled MOV.
 
-Chunk 01's exact submitted/generated wording is not preserved in its README, so the full scene cannot yet be certified word-for-word from the available documentation alone.
+**Chunk 01 listening confirmation, 31 December 2026:** The user checked the approved V01 audio against the eight opening dialogue lines in Complete Screenplay V1.14 and confirmed that all eight are present. No pickup or regeneration is required. With Chunk 02 also confirmed by the user and Chunks 03–04 textually aligned through their README dialogue, the four approved chunks are confirmed against V1.14 for dialogue coverage and wording. Preserve all V01 assets.
+
+
+## Final Chunk 01 confirmation — 31 December 2026
+
+User confirmed all eight V1.14 dialogue lines are present in Chunk 01. V01 retained; no pickup required.
