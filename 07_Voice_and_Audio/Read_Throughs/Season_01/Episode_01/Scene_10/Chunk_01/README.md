@@ -4,7 +4,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Coverage:** Immediate continuation after the warning fragment in Scene 9 through Ibrahim's instruction to return to Kordai.  
 **Output filename:** `E01_S10_READTHROUGH_CHUNK_01_V01.mp3`  
-**Status:** Prepared; awaiting generation and upload.
+**Status:** Generated, uploaded, technically verified and approved by the user on 31 December 2026.
 
 ## Voice assignments
 
@@ -77,14 +77,26 @@ Performance tags are delivery instructions, not spoken words. Keep the screenpla
 - Use the approved character voices listed above. Keep radio processing out of the clean read-through; add it later to a duplicate in post-production.
 - Do not include screenplay action lines, including the static fading, radio crackle, Ibrahim looking at the team, packing up, saving the recording, or the cut to black.
 
+## Uploaded audio verification
+
+- GitHub file: [E01_S10_READTHROUGH_CHUNK_01_V01.mp3](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_10/Chunk_01/E01_S10_READTHROUGH_CHUNK_01_V01.mp3)
+- File size: 900,920 bytes
+- Duration: 55.249 seconds
+- MPEG-1 Layer III frames: 2,115
+- Sample rate: 44.1 kHz
+- Bitrate: 128 kbps
+- Git blob SHA: `0ecfc724abdb023b0d5e6dfd49bce6cee075e6dc`
+- Technical verification: passed; complete frame stream parsed with zero skipped bytes and no trailing partial frame.
+- User listening approval: approved by the user on 31 December 2026.
+
 ## Generation and approval checklist
 
-- [ ] Generate the dialogue using the voice assignments above.
-- [ ] Check the submitted dialogue against Complete Screenplay V1.14.
-- [ ] Check speaker transitions, repetitions and extra words.
-- [ ] Upload `E01_S10_READTHROUGH_CHUNK_01_V01.mp3` to this folder.
-- [ ] Verify the uploaded file, byte size, MPEG frame stream, sample rate, bitrate and actual duration.
-- [ ] Obtain user listening approval before closing Chunk 01.
-- [ ] After approval, update this README, the Scene 10 README and read-through log.
+- [x] Generate the dialogue using the voice assignments above.
+- [x] Check the submitted dialogue against Complete Screenplay V1.14.
+- [x] Check speaker transitions, repetitions and extra words.
+- [x] Upload `E01_S10_READTHROUGH_CHUNK_01_V01.mp3` to this folder.
+- [x] Verify the uploaded file, byte size, MPEG frame stream, sample rate, bitrate and actual duration.
+- [x] Obtain user listening approval; approved by the user on 31 December 2026.
+- [x] Update this README, the Scene 10 README and read-through log.
 
 **Source:** Complete Screenplay V1.14, Scene 10. The screenplay remains authoritative.
