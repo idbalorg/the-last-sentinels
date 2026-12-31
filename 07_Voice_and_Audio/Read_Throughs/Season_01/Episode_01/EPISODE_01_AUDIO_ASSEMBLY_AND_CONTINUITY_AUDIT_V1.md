@@ -95,7 +95,7 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 ## 7. Current audit decision
 
 **Episode 1 scene read-through production:** All eleven scenes have user-approved dialogue recordings.  
-**Episode-wide current-script assembly:** **Not yet cleared.** Scenes 1–3 require V1.14 alignment work. Scene 11 technical duration verification is also outstanding in the available records.  
+**Episode-wide current-script assembly:** **Not yet cleared.** Scene 3 requires V1.14 alignment work. Scene 11 technical duration/integrity verification is also outstanding in the available records.  
 **Final audio mix:** Not started.  
 **Next production action:** Scenes 1 and 2 are cleared against V1.14; preserve all approved V01 files and do not create pickups for either scene. Resolve the Scene 3 wording gap, then complete the outstanding Scene 11 technical duration/integrity checks. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
 
