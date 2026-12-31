@@ -2,8 +2,8 @@
 ## Episode 1 Audio Assembly and Continuity Audit
 
 **Episode:** The Last Radio Call  
-**Audit version:** 1.3  
-**Audit date:** 31 December 2026 (updated after full-episode listening approval)  
+**Audit version:** 1.4  
+**Audit date:** 31 December 2026 (updated after final-mix plan V2 was created)  
 **Controlling screenplay:** Complete Screenplay V1.14  
 **Status:** All 11 scene read-throughs and the episode-wide timed read-through are user-approved. The episode master is present in the repository. User reports total playback duration of 15:18; container duration has not been independently parsed.
 
@@ -112,8 +112,8 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 **V1.14 dialogue alignment:** Cleared for all eleven scenes; no pickups currently required.  
 **Scene-level masters:** Complete exports exist for Scenes 1–5 and 7–9, plus Scene 11. Scenes 6 and 10 are single-chunk scenes and are represented directly by their approved MP3s in the episode assembly.  
 **Episode-wide timed read-through:** Uploaded, repository presence and blob SHA confirmed, and user-approved after listening on 31 December 2026. User-reported playback duration: 15:18. MOV header duration has not been independently parsed.  
-**Final audio mix:** Planning document created and verified: [Episode 1 Final Audio Mix Plan V1](../../../../Final_Mixes/Season_01/Episode_01/EPISODE_01_FINAL_AUDIO_MIX_PLAN_V1.md). No effects or music assets are approved yet; no mix export has been created.  
-**Next production action:** Stage A, collect a small set of essential, licence-cleared sound assets. Preserve the approved timed read-through unchanged as the reference master.
+**Final audio mix:** Planning document V2 created and verified: [Episode 1 Final Audio Mix Plan V2](../../../../Final_Mixes/Season_01/Episode_01/EPISODE_01_FINAL_AUDIO_MIX_PLAN_V2.md). V1 is preserved unchanged for version history. Stage A is underway. Three Scene 1 candidates (kettle, footsteps and vehicle pass-by) have been listened to, but the pass-by is excluded from Scene 1. The kettle source and 36-second working edit are approved; a shorter placement excerpt remains pending. Footsteps are approved for listening, with final suitability and level still pending. A vehicle engine-start candidate is approved for listening but has not yet been imported; its exact source URL and filename still need to be recorded. No sound effects have been finally placed in the mix, no music has been approved, and no mix export has been created.  
+**Next production action:** Import the approved Scene 1 engine-start candidate into a separate CapCut audio track. Preserve the approved timed read-through unchanged as the reference master.
 
 ---
-End of Episode 1 Audio Assembly and Continuity Audit V1.3.
+End of Episode 1 Audio Assembly and Continuity Audit V1.4.
