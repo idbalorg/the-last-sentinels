@@ -5,7 +5,7 @@
 **Current comparison source:** Complete Screenplay V1.14  
 **Original output filename:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`  
 **Original status:** Approved after listening  
-**Current-script alignment:** One confirmed wording mismatch; targeted pickup recommended
+**Current-script alignment:** Corrected line recorded in targeted pickup; user-approved 31 December 2026. Integration into a revised scene export remains pending.
 
 ## Voice assignments
 
@@ -54,9 +54,9 @@ The current screenplay changes Chukwudi's second line in this chunk.
 
 The other dialogue documented above has no additional mismatch identified in this comparison.
 
-## Targeted pickup recommendation
+## Targeted pickup record
 
-Record only the corrected Chukwudi line using his existing approved voice ID `dc7m1W7nUwsQVc0mUx8I`. Do not regenerate the full chunk. Keep the existing V01 MP3 unchanged as the approved historical V1.13 take. A new pickup asset must receive a new versioned filename and be reviewed before it is used to create a V1.14-aligned scene export.
+The targeted pickup was generated, uploaded and approved by the user on 31 December 2026. It records only the corrected Chukwudi line using his existing approved voice ID `dc7m1W7nUwsQVc0mUx8I`. The full original chunk was not regenerated. The original V01 MP3 remains unchanged as the approved historical V1.13 take.
 
 **Proposed pickup dialogue:**
 
@@ -64,7 +64,7 @@ Record only the corrected Chukwudi line using his existing approved voice ID `dc
 
 No. The amended route is plotted, but the destination field is blank and the supporting approval is missing.
 
-## Original upload and review
+## Targeted pickup asset\n\n- **Filename:** `E01_S03_READTHROUGH_PICKUP_01_V01.mp3`\n- **GitHub:** [Open pickup](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_03/Chunk_01/E01_S03_READTHROUGH_PICKUP_01_V01.mp3)\n- **File size:** 135,219 bytes.\n- **Git blob SHA:** `9c1c67d376420c5b7e05a0ee00eb9f7fa4c32edf`.\n- **Upload:** Verified in the Scene 3 Chunk 01 folder.\n- **User review:** Approved on 31 December 2026.\n- **Technical duration/frame verification:** Not yet certified.\n- **Integration:** Pickup still needs to be spliced into a revised Chunk 01 / Scene 3 read-through export and reviewed in context.\n\n## Original upload and review
 
 - **Uploaded file:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`
 - **Reported duration:** 39 seconds.
@@ -77,4 +77,4 @@ No. The amended route is plotted, but the destination field is blank and the sup
 - Do not add radio static, filtering or distortion to the clean pickup.
 - Preserve all existing V01 files.
 - Do not replace or overwrite the historical V01 MP3.
-- After the pickup is generated and uploaded, verify the file and duration, then update this README and the Scene 3 read-through log.
+- After the pickup is approved, integrate it into a revised Chunk 01 / Scene 3 export, then review the corrected line in context. Keep the original V01 files unchanged.
