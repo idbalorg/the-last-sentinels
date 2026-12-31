@@ -38,10 +38,10 @@ The other dialogue documented for Chunk 01 has no additional mismatch identified
 
 ## Revised exports — 31 December 2026
 
-- **Revised Chunk 01:** `E01_S03_READTHROUGH_CHUNK_01_V02.MOV` in `Chunk_01/`; GitHub file size 1,925,076 bytes; blob SHA `17fc2e3e6528f0b8b977e1ef4460d5cb9c33dea9`.
-- **Revised complete scene:** `E01_S03_COMPLETE_READTHROUGH_V02.MOV` in the Scene 03 root; GitHub file size 3,261,498 bytes; blob SHA `b861aea382f2205e11c5a53ddb39587a2892eaa5`.
+- **Revised Chunk 01:** `E01_S03_READTHROUGH_CHUNK_01_V02.MOV` in `Chunk_01/`; GitHub file size 1,925,076 bytes; duration 41.913 sec; blob SHA `17fc2e3e6528f0b8b977e1ef4460d5cb9c33dea9`.
+- **Revised complete scene:** `E01_S03_COMPLETE_READTHROUGH_V02.MOV` in the Scene 03 root; GitHub file size 3,261,498 bytes; duration 84.010 sec; blob SHA `b861aea382f2205e11c5a53ddb39587a2892eaa5`.
 - **Review:** User generated, uploaded, reviewed and approved both revised exports on 31 December 2026.
-- **Technical verification:** GitHub file presence, stored sizes and MOV duration/container metadata verified.
+- **Technical verification:** GitHub file presence and stored sizes verified. Both MOV files were retrieved and their `ftyp`, `mdat`, `moov` and `mvhd` metadata parsed successfully; durations recorded above.
 - **Format note:** Revised Chunk 01 was uploaded as MOV, not MP3. The log records the actual repository asset; no file has been renamed or overwritten.
 
 ## Complete original scene export
