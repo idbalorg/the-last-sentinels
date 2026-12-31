@@ -2,13 +2,26 @@
 
 **Scene:** A Voice in the Static  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Chunk 01 prepared; awaiting generation and user listening approval.
+**Overall status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 31 December 2026.
 
 ## Chunk status
 
 | Chunk | Coverage | Output filename | Duration | Status |
 |---|---|---|---:|---|
-| 01 | Warning discussion, recording limitations, preservation, channel monitoring and return-to-base decision | `E01_S10_READTHROUGH_CHUNK_01_V01.mp3` | Pending | Prepared; not yet generated |
+| 01 | Warning discussion, recording limitations, preservation, channel monitoring and return-to-base decision | `E01_S10_READTHROUGH_CHUNK_01_V01.mp3` | 55.249 sec | Uploaded; technical verification passed; approved by the user on 31 December 2026 |
+
+## Chunk 01 technical verification
+
+- File size: 900,920 bytes
+- MPEG-1 Layer III frames: 2,115
+- Sample rate: 44.1 kHz
+- Bitrate: 128 kbps
+- Duration: 55.249 seconds
+- Git blob SHA: `0ecfc724abdb023b0d5e6dfd49bce6cee075e6dc`
+- Complete frame stream parsed; 0 skipped bytes and 0 trailing bytes.
+- User listening approval: approved by the user on 31 December 2026.
+
+[Open Chunk 01 MP3 on GitHub](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_10/Chunk_01/E01_S10_READTHROUGH_CHUNK_01_V01.mp3)
 
 ## Voice continuity
 
