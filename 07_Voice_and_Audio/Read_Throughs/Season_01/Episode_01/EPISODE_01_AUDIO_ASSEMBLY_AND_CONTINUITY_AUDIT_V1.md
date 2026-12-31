@@ -2,10 +2,10 @@
 ## Episode 1 Audio Assembly and Continuity Audit
 
 **Episode:** The Last Radio Call  
-**Audit version:** 1.1  
-**Audit date:** 31 December 2026 (updated after Scene 11 export approval)  
+**Audit version:** 1.2  
+**Audit date:** 31 December 2026 (updated after Episode 1 timed read-through upload)  
 **Controlling screenplay:** Complete Screenplay V1.14  
-**Status:** Scene inventory reconciled against the repository. All 11 scene read-throughs are approved and aligned with V1.14 for dialogue coverage/wording. Episode-wide timed read-through not yet assembled or certified.
+**Status:** All 11 scene read-throughs are approved and aligned with V1.14 for dialogue coverage/wording. Episode-wide timed read-through uploaded to the episode root and confirmed in the repository. User reports total playback duration of 15:18; container duration has not been independently parsed.
 
 ## 1. Purpose and scope
 
@@ -95,14 +95,25 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 7. Review the full episode for dialogue accuracy, repeated or missing lines, speaker transitions, timing, and continuity.
 8. Keep this timed read-through separate from the later final episode sound mix.
 
-## 7. Current audit decision
+## 7. Episode-wide timed read-through
+
+**Master file:** `E01_COMPLETE_TIMED_READTHROUGH_V01.MOV`  
+**Repository path:** `07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/E01_COMPLETE_TIMED_READTHROUGH_V01.MOV`  
+**GitHub file size:** 20,145,007 bytes  
+**Git blob SHA:** `e4a3f39ada1c4240c3f6da9a37b3b9621cf8de75`  
+**User-reported playback duration:** 15:18  
+**Upload status:** Present in the Episode 1 root folder and confirmed through the GitHub directory listing on 31 December 2026.  
+**Technical duration verification:** MOV header duration has not been independently parsed. The 15:18 duration is recorded as user-reported, not as an independently measured metadata value.  
+**Review status:** Upload confirmed. Full-episode listening/continuity approval remains pending unless separately confirmed by the user.
+
+## 8. Current audit decision
 
 **Episode 1 scene read-through production:** All eleven scenes have user-approved dialogue recordings.  
 **V1.14 dialogue alignment:** Cleared for all eleven scenes; no pickups currently required.  
-**Scene-level masters:** Complete exports exist for Scenes 1–5 and 7–9, plus Scene 11. Scenes 6 and 10 are single-chunk scenes and should use their approved MP3s directly.  
-**Episode-wide timed read-through:** Not yet assembled.  
+**Scene-level masters:** Complete exports exist for Scenes 1–5 and 7–9, plus Scene 11. Scenes 6 and 10 are single-chunk scenes and are represented directly by their approved MP3s in the episode assembly.  
+**Episode-wide timed read-through:** Uploaded and confirmed in the repository as `E01_COMPLETE_TIMED_READTHROUGH_V01.MOV`; user reports 15:18.  
 **Final audio mix:** Not started.  
-**Next production action:** Assemble the eleven approved scene masters in screenplay order into Episode 1 Complete Timed Read-Through V01. Use Scene 3 V02. Keep the original chunk assets and all superseded approved versions. Verify full playback, record the actual duration and upload the episode master before marking it complete.
+**Next production action:** Complete a full uninterrupted listening review of the episode master. Check dialogue accuracy, missing/repeated lines, speaker transitions, scene joins and chronology. Record approval or any specific correction before beginning the final audio mix.
 
 ---
-End of Episode 1 Audio Assembly and Continuity Audit V1.1.
+End of Episode 1 Audio Assembly and Continuity Audit V1.2.
