@@ -81,3 +81,15 @@ File: `E01_S09_READTHROUGH_CHUNK_02_V01.mp3`
 ## Source
 
 Complete Screenplay V1.14, Scene 9. The complete screenplay remains the authority for dialogue and scene direction.
+
+
+## Complete scene export
+
+- File: `E01_S09_COMPLETE_READTHROUGH_V01.MOV`
+- Location: Scene 09 folder root.
+- GitHub-reported file size: 3,693,373 bytes.
+- MOV movie-header duration: 98.035 seconds (1 minute 38.035 seconds; timescale 1,000).
+- GitHub blob SHA: `c683e061770aaa235b1c8d5308c87055423134a3`.
+- Repository presence, exact byte count and MOV `mvhd` duration verified.
+- User confirmed upload. User listening/review approval has not yet been explicitly confirmed; technical verification does not establish playback quality.
+- Both original MP3 chunks remain preserved in their Chunk folders.
