@@ -5,7 +5,7 @@
 **Current comparison source:** Complete Screenplay V1.14  
 **Original output filename:** `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`  
 **Original status:** Approved after listening  
-**Current-script alignment:** The corrected V1.14 line has been integrated into a revised Chunk 01 export and complete Scene 3 export. Both revised MOV files were uploaded, reviewed and user-approved on 31 December 2026. GitHub presence and file sizes are verified; technical duration/container metadata has not yet been certified.
+**Current-script alignment:** The corrected V1.14 line has been integrated into a revised Chunk 01 export and complete Scene 3 export. Both revised MOV files were uploaded, reviewed and user-approved on 31 December 2026. GitHub presence, file sizes and MOV duration metadata are verified.
 
 ## Voice assignments
 
@@ -70,17 +70,19 @@ The user confirmed that the pickup was integrated into the revised Chunk 01 and 
 
 - **Revised Chunk 01:** `E01_S03_READTHROUGH_CHUNK_01_V02.MOV`
 - **GitHub:** [Open revised Chunk 01 MOV](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_03/Chunk_01/E01_S03_READTHROUGH_CHUNK_01_V02.MOV)
-- **GitHub file size:** 1,925,076 bytes.
+- **GitHub file size:** 1,925,076 bytes (decoded file length: 1,957,161 bytes).
 - **Git blob SHA:** `17fc2e3e6528f0b8b977e1ef4460d5cb9c33dea9`.
+- **Duration:** 41.913 seconds (MOV `mvhd` timescale 1,000; duration 41,913 ticks).
 - **Review status:** User-reviewed and approved on 31 December 2026.
-- **Technical duration/container verification:** Pending.
+- **Technical check:** MOV file retrieved from GitHub; `ftyp`, `mdat`, `moov` and `mvhd` metadata parsed successfully. This verifies the container metadata and reported duration, not a separate subjective audio quality review.
 
 - **Revised complete scene:** `E01_S03_COMPLETE_READTHROUGH_V02.MOV`
 - **GitHub:** [Open revised complete Scene 3 MOV](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_03/E01_S03_COMPLETE_READTHROUGH_V02.MOV)
-- **GitHub file size:** 3,261,498 bytes.
+- **GitHub file size:** 3,261,498 bytes (decoded file length: 3,315,856 bytes).
 - **Git blob SHA:** `b861aea382f2205e11c5a53ddb39587a2892eaa5`.
+- **Duration:** 84.010 seconds (MOV `mvhd` timescale 1,000; duration 84,010 ticks).
 - **Review status:** User-reviewed and approved on 31 December 2026.
-- **Technical duration/container verification:** Pending.
+- **Technical check:** MOV file retrieved from GitHub; `ftyp`, `mdat`, `moov` and `mvhd` metadata parsed successfully. This verifies the container metadata and reported duration, not a separate subjective audio quality review.
 
 The revised Chunk 01 export is a MOV, not the MP3 filename originally proposed. The repository record reflects the actual uploaded format. The original MP3 V01, targeted pickup MP3 and original complete-scene V01 MOV remain preserved.
 
@@ -97,4 +99,4 @@ The revised Chunk 01 export is a MOV, not the MP3 filename originally proposed. 
 - Do not add radio static, filtering or distortion to the clean pickup.
 - Preserve all existing V01 files.
 - Do not replace or overwrite the historical V01 MP3.
-- The pickup has been integrated into the revised Chunk 01 MOV and complete Scene 3 MOV. The user reviewed and approved both revised exports on 31 December 2026. Complete technical duration/container verification before treating the exports as technically certified. Keep the original V01 files unchanged.
+- The pickup has been integrated into the revised Chunk 01 MOV and complete Scene 3 MOV. The user reviewed and approved both revised exports on 31 December 2026. Container metadata and durations have now been verified for both revised MOV exports. Keep the original V01 files unchanged.
