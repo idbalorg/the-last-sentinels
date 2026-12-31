@@ -18,7 +18,7 @@ Use the approved IDs and prompts in the [ElevenLabs Voice Casting Record](../../
 
 - Chunks 1–4: The Scene 1 read-through log records all four V01 chunks as generated, reviewed and approved by the user. The four chunks were assembled in CapCut into the 01:28 complete read-through, with continuous playback confirmed by the user.
 - The individual chunk READMEs contained stale preparation-only statuses. The chunk records have now been reconciled with the read-through log.
-- **V1.14 alignment audit:** All four chunk boundaries and documented dialogue scopes map in order to Complete Screenplay V1.14. Chunk 03 and Chunk 04 READMEs preserve their exact dialogue, which matches V1.14. Chunk 01 and Chunk 02 READMEs preserve only dialogue coverage, not exact submitted/generated text. In Chunk 02, the approved V01 audio omits Zainab's V1.14 clarification: “The second entry shows a different channel. The timestamp is from last night.” The user confirmed the line is absent on 31 December 2026. This is a confirmed mismatch. A targeted Zainab pickup is required; preserve all V01 assets and do not regenerate the full chunk by default. Scene 1 cannot be certified as word-for-word V1.14-aligned until the pickup is inserted and reviewed.
+- **V1.14 alignment audit:** All four chunk boundaries and documented dialogue scopes map in order to Complete Screenplay V1.14. Chunk 03 and Chunk 04 READMEs preserve their exact dialogue, which matches V1.14. Chunk 01 and Chunk 02 READMEs preserve only dialogue coverage, not exact submitted/generated text. In Chunk 02, the user re-checked the approved V01 audio on 31 December 2026 and confirmed it is solid, including Zainab's V1.14 clarification: “The second entry shows a different channel. The timestamp is from last night.” No mismatch or pickup is required for Chunk 02. Chunk 01's exact wording remains undocumented, so retain the qualification on full-scene word-for-word certification.
 
 ## Review rule
 
@@ -35,7 +35,7 @@ The approved V01 files remain unchanged. The source screenplay version for the a
 ## V1.14 dialogue alignment audit — 31 December 2026
 
 - Chunk 01: Eight-turn boundary and documented coverage align with V1.14; exact audio wording not independently transcribed.
-- Chunk 02: The approved V01 audio omits Zainab's V1.14 timestamp clarification. User confirmed absence on 31 December 2026. Targeted pickup required.
+- Chunk 02: User re-checked the approved V01 audio and confirmed it is solid, including the V1.14 timestamp clarification. No pickup required.
 - Chunk 03: Exact dialogue in the README matches V1.14.
 - Chunk 04: Exact dialogue in the README matches V1.14.
-- **Result:** One confirmed dialogue omission in Chunk 02. Preserve the original V01 assets. Prepare a targeted pickup rather than regenerating the full chunk by default. Scene 1 remains on hold for V1.14 alignment until the pickup is inserted and reviewed.
+- **Result:** No confirmed mismatch in Chunk 02. Preserve all approved V01 assets. Chunk 01 exact wording remains undocumented, so full-scene word-for-word certification is still limited by that documentation gap.
