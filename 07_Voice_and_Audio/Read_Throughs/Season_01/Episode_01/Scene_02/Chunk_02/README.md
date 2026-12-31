@@ -24,9 +24,18 @@ Ibrahim requests playback of the recording. The convoy radio operator reports th
 - Record the generated duration and review outcome in this README after approval.
 
 ## Source
-Screenplay: Episode 1, Version 1.9.
 
+Screenplay: Episode 1, Version 1.9.
 
 ## Version audit — 30 December 2026
 
-This approved V01 recording is a historical read-through sourced from Episode 1 screenplay V1.9. It is not certified against the current Complete Screenplay V1.14. Preserve this take unchanged; use a new versioned file for any V1.14 read-through.
+This approved V01 recording is a historical read-through sourced from Episode 1 screenplay V1.9. Preserve the original V01 asset unchanged.
+
+## V1.14 dialogue confirmation — 31 December 2026
+
+The user listened to and confirmed that all three dialogue turns are present exactly as written in Complete Screenplay V1.14:
+1. Ibrahim: “Play the recording.”
+2. Convoy Radio Operator (V.O.): “Kordai Control, Unity Relief Convoy V-D/17. Our movement sheet shows an amended route instruction. We need confirmation before we proceed—”
+3. Convoy Radio Operator (V.O.): “The amended route does not match the plan we were briefed on. Please confirm—”
+
+No omission or wording change was reported. The approved V01 audio aligns with V1.14 for this chunk. Preserve V01 unchanged; no pickup or regeneration is required.
