@@ -83,9 +83,9 @@ Record everything. Preserve the original.
 ## Audio record
 - **Audio file:** `E01_S11_READTHROUGH_CHUNK_02_V01.mp3`.
 - **GitHub file:** [E01_S11_READTHROUGH_CHUNK_02_V01.mp3](E01_S11_READTHROUGH_CHUNK_02_V01.mp3)
-- **File size:** 1,112,252 bytes.
+- **File size:** 1,094,017 bytes.
 - **Git blob SHA:** `454e68346fcfa445472be7faa35af91c6b35342e`.
-- **Repository verification:** Retrieved successfully from GitHub; stored object size and blob SHA recorded. Full MPEG frame integrity and duration have not been certified.
+- **Technical verification:** Retrieved from GitHub and fully parsed. MPEG-1 Layer III; 44.1 kHz; 128 kbps; mono; 2,577 frames; 2,968,704 decoded audio samples; duration 67.317551 seconds (67.318 sec rounded). ID3v2.4 tag: 16,927 bytes. All frames are contiguous; no skipped bytes or trailing partial frame. GitHub object size: 1,094,017 bytes. Blob SHA verified.
 - **Generation status:** Generated and uploaded.
 - **Listening approval:** User confirmed reviewed and approved on 31 December 2026.
 - **Voice note:** Exact ElevenLabs ID used for the unnamed Communications Operator was not recorded; leave unassigned in the casting record unless confirmed separately.
