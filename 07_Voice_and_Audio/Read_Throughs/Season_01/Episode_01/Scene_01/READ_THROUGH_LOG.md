@@ -21,3 +21,10 @@
 ## Version alignment audit — 30 December 2026
 
 The four V01 chunks and assembled MOV remain approved historical read-through assets. The original source screenplay version was not conclusively recorded in the log. The older individual Scene 1 draft V1.4 differs from Complete Screenplay V1.14 in some dialogue and detail. The audio has not been independently checked against V1.14, so do not label these takes as confirmed V1.14 reads. Preserve all existing files; any new read should use a new version number.
+
+
+## V1.14 dialogue alignment audit — 31 December 2026
+
+The current Complete Screenplay V1.14 was compared with the four chunk records. Chunk boundaries and documented dialogue scopes align in sequence. Chunk 03 and Chunk 04 preserve exact dialogue in their READMEs and match V1.14. Chunk 01 and Chunk 02 do not preserve the exact submitted/generated text, so the recordings cannot be certified word-for-word from documentation alone.
+
+**Targeted check outstanding:** Listen to Chunk 02 and confirm Zainab's line is spoken as: “The second entry shows a different channel. The timestamp is from last night.” This is the key V1.14 clarification. No confirmed mismatch has been identified, and no regeneration is authorised or currently recommended. All approved V01 files remain unchanged.
