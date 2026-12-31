@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 9 — The Last Known Point  
 **Location/time:** Dabira Junction, Veyara-Darsen corridor; Day Two, 16:20–16:50  
-**Status:** Both chunks generated, uploaded, technically verified and approved by the user on 30 December 2026. Scene 9 read-through complete.
+**Status:** Both chunks and the complete scene export generated, uploaded, technically verified and approved by the user. Scene 9 read-through complete and closed (31 December 2026).
 
 ## Scene purpose and continuity
 
@@ -90,6 +90,6 @@ Complete Screenplay V1.14, Scene 9. The complete screenplay remains the authorit
 - GitHub-reported file size: 3,693,373 bytes.
 - MOV movie-header duration: 98.035 seconds (1 minute 38.035 seconds; timescale 1,000).
 - GitHub blob SHA: `c683e061770aaa235b1c8d5308c87055423134a3`.
-- Repository presence, exact byte count and MOV `mvhd` duration verified.
-- User confirmed upload. User listening/review approval has not yet been explicitly confirmed; technical verification does not establish playback quality.
+- Repository presence, exact byte count and MOV `mvhd` duration verified. User listening/review approval: approved 31 December 2026.
+- User confirmed upload and explicitly approved the complete scene export on 31 December 2026.
 - Both original MP3 chunks remain preserved in their Chunk folders.
