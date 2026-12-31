@@ -39,7 +39,7 @@ Scenes 4–11 are approved for timed-read assembly, subject to the technical ver
 ### Requires current-script comparison or correction
 - **Scene 1:** Chunk 02 was re-checked by the user and confirmed solid, including Zainab's V1.14 timestamp clarification. No pickup is required. Chunk 03 and Chunk 04 dialogue are textually aligned with V1.14 based on their READMEs. Chunk 01's eight lines were confirmed by the user on 31 December 2026. Along with Chunk 02's listening confirmation and the exact README dialogue for Chunks 03–04, Scene 1 is confirmed against V1.14 for dialogue coverage and wording.
 - **Scene 2:** The user confirmed Chunk 01 contains all six opening V1.14 dialogue turns and Chunk 02 contains all three radio-playback dialogue turns exactly as written. Chunks 03–04 have exact documented dialogue matching V1.14. Scene 2 is cleared against V1.14 for dialogue coverage and wording. Preserve all approved V01 takes; no pickup or regeneration is required.
-- **Scene 3:** The V1.14 comparison identified one wording difference in Chunk 01. The targeted Chukwudi pickup was generated, uploaded and user-approved. The user subsequently confirmed that it was integrated into revised Chunk 01 and complete Scene 3 MOV exports, both uploaded, reviewed and approved on 31 December 2026. Preserve the original V01 files and pickup MP3 unchanged. Technical duration/container verification for the revised MOV exports remains outstanding.
+- **Scene 3:** The V1.14 comparison identified one wording difference in Chunk 01. The targeted Chukwudi pickup was generated, uploaded and user-approved. The user subsequently confirmed that it was integrated into revised Chunk 01 and complete Scene 3 MOV exports, both uploaded, reviewed and approved on 31 December 2026. Preserve the original V01 files and pickup MP3 unchanged. The revised MOV duration/container metadata is verified.
 
 ## 4. Chronology and continuity checks
 
@@ -83,7 +83,7 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 
 ## 6. Recommended assembly sequence
 
-1. Scene 1 and Scene 2 V1.14 dialogue checks are complete. Scene 3's V1.14 correction has been integrated into revised Chunk 01 and complete-scene MOV exports, both user-reviewed and approved. Complete technical duration/container verification for those revised MOVs before labelling an episode-wide file as current-script aligned.
+1. Scene 1 and Scene 2 V1.14 dialogue checks are complete. Scene 3's V1.14 correction has been integrated into revised Chunk 01 and complete-scene MOV exports, both user-reviewed and approved. The revised MOV duration/container metadata is verified; complete the outstanding Scene 11 technical checks before labelling an episode-wide file as current-script aligned.
 2. Complete technical verification for Scene 11 Chunk 01 and Chunk 02, including actual duration and MP3 frame integrity.
 3. Assemble the approved chunks into scene-level continuous read-through exports for Scenes 6–11, preserving the existing chunk files.
 4. Record exact scene export durations and verify uninterrupted playback.
