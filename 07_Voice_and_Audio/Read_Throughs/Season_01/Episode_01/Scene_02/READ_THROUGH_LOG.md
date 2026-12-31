@@ -10,10 +10,10 @@
 
 | Chunk | Output file | Duration | Status |
 |---|---|---:|---|
-| 01 | `E01_S02_READTHROUGH_CHUNK_01_V01.mp3` | 35 sec | Uploaded and verified; approved by user |
-| 02 | `E01_S02_READTHROUGH_CHUNK_02_V01.mp3` | 16 sec | Approved by user |
-| 03 | `E01_S02_READTHROUGH_CHUNK_03_V01.mp3` | 22 sec | Approved by user |
-| 04 | `E01_S02_READTHROUGH_CHUNK_04_V01.mp3` | 15 sec | Approved by user |
+| 01 | `E01_S02_READTHROUGH_CHUNK_01_V01.mp3` | 35 sec | Uploaded, verified and approved; user confirmed all six V1.14 dialogue turns are present |
+| 02 | `E01_S02_READTHROUGH_CHUNK_02_V01.mp3` | 16 sec | Approved; user confirmed all three V1.14 dialogue turns are present |
+| 03 | `E01_S02_READTHROUGH_CHUNK_03_V01.mp3` | 22 sec | Approved; documented dialogue matches V1.14 |
+| 04 | `E01_S02_READTHROUGH_CHUNK_04_V01.mp3` | 15 sec | Approved; documented dialogue matches V1.14 |
 
 ## Continuity and audio notes
 
@@ -34,15 +34,11 @@
 
 All four source chunks and the assembled Scene 2 read-through are uploaded. The assembled file is present in the repository.
 
+## Version alignment audit — 31 December 2026
 
-## Version alignment audit — 30 December 2026
+The four V01 chunks were originally generated from screenplay V1.9. On 31 December 2026, the user completed a listening check against Complete Screenplay V1.14:
+- **Chunk 01:** User confirmed all six opening confirmed-facts dialogue turns are present as written in V1.14.
+- **Chunk 02:** User confirmed all three dialogue turns are present as written in V1.14, including both convoy radio operator transmissions.
+- **Chunks 03 and 04:** The exact dialogue preserved in their chunk READMEs matches V1.14.
 
-The four V01 chunks and assembled MOV remain approved historical read-through assets. Their chunk READMEs identify Episode 1 screenplay V1.9 as the source. The current controlling Complete Screenplay is V1.14, and Scene 2 has since been substantially rewritten. These recordings are therefore not certified as reads of V1.14. Preserve the approved V01 files unchanged. Any current-script read-through must use new versioned takes and the exact Scene 2 dialogue from Complete Screenplay V1.14.
-
-
-## V1.14 alignment check — 31 December 2026
-
-- **Chunk 01:** User confirmed that all six dialogue turns in the opening confirmed-facts briefing are present as written in V1.14. No pickup required.
-- **Chunk 02:** Exact wording check remains pending. The chunk README records the dialogue scope but does not preserve the complete generated text.
-- **Chunks 03 and 04:** Their documented dialogue matches the corresponding V1.14 dialogue. Preserve the approved V01 files.
-- **Scene status:** Do not regenerate the scene by default. Complete the Chunk 02 listening check before deciding whether any correction is needed.
+**Decision:** Scene 2 is confirmed against V1.14 for dialogue coverage and wording. Preserve all four approved V01 chunks and the assembled MOV unchanged. No pickup or regeneration is required. Scene 2's V1.14 dialogue alignment check is complete.
