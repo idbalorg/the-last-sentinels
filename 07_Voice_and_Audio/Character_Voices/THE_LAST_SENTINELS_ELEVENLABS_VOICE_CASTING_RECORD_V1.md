@@ -1,8 +1,8 @@
 # THE LAST SENTINELS
 ## ElevenLabs Character Voice Casting Record
-**Version:** 2.2  
+**Version:** 2.3  
 **Status:** Active working record  
-**Last updated:** 30 December 2026
+**Last updated:** 31 December 2026
 
 This document is the single source of truth for ElevenLabs character voice casting. Only the voice designs listed here are current. Earlier assignments for characters not yet recast are superseded and must not be reused.
 
@@ -78,7 +78,7 @@ This document is the single source of truth for ElevenLabs character voice casti
 
 ## Additional voice designs for Episode One
 
-These three roles require fresh voice designs. The prompts below are starting points for ElevenLabs Voice Design. Generate clean, unprocessed voices first. Do not add radio/static effects in the voice design itself.
+The following supporting and unidentified roles have separate voice requirements. Generate clean, unprocessed voices first. Do not add radio/static effects in the voice design itself.
 
 ### Staff Sergeant Nura Adamu
 - **Role:** Local patrol leader at Dabira Junction
@@ -102,6 +102,15 @@ These three roles require fresh voice designs. The prompts below are starting po
 - **Status:** Reuse approved radio VO; tune delivery with concise inline performance tags.
 - **Performance direction:** Low, urgent and controlled. Tense and cautious, with a clear sense of warning. Use deliberate pacing and slight pauses. Preserve the existing voice identity. Generate a clean take and apply radio filtering and restrained static to a duplicate in post-production.
 
+
+### Unknown voice – purported convoy caller (Scene 11)
+- **Role:** Unidentified caller claiming to be Unity Relief Convoy V-D/17 on the live 18:22 transmission.
+- **ElevenLabs voice ID:** `wUocr5fvMuNKbK5NxA8O`
+- **Voice profile:** https://elevenlabs.io/voices/wUocr5fvMuNKbK5NxA8O
+- **Status:** Approved by user on 31 December 2026.
+- **Continuity:** This voice belongs only to the purported caller in Scene 11. Keep it distinct from the unidentified speaker in the 18:42 route-verification recording and the reused radio VO for the undated Dabira warning. The caller's use of the convoy call sign and assigned channel does not authenticate the sender or location.
+- **Performance direction:** Controlled and professional, with subtle underlying tension. Clear Nigerian English, measured pacing and precise articulation. It should sound like a civilian relief-convoy communications operator, not a military commander. Keep the source voice clean; apply radio filtering and static separately in post-production.
+
 ### Unknown voice – 18:42 route-verification second speaker
 - **Role:** Unidentified second speaker heard in the incomplete route-verification transmission; speaks the opening line of Scene 3.
 - **ElevenLabs voice ID:** Pending user generation
@@ -110,12 +119,13 @@ These three roles require fresh voice designs. The prompts below are starting po
 
 > An adult Nigerian man, approximately 35–50 years old, with a mid-low speaking pitch and a steady, naturally resonant voice. He speaks clear Nigerian English with a broadly neutral accent; the Nigerian identity should be audible in the natural speech rhythm and pronunciation, but no single regional accent should dominate. His manner is official, composed and matter-of-fact, like an experienced communications or operations officer who is accustomed to issuing instructions and expects them to be followed. Keep the delivery level, controlled and economical, with precise consonants, even pacing and minimal emotional colour. He should sound confident without sounding aggressive, threatening, pompous or theatrical. Avoid a deep movie-trailer voice, exaggerated authority, excessive bass, gravelly texture, breathiness, vocal fry, a strong regional caricature, British or American inflection, robotic flatness, or a recognisable match to any of the established Sentinel character voices. The voice must remain clean and intelligible on its own; do not build radio static, distortion, filtering or telephone effects into the voice design. Those effects, if needed, will be added separately in post-production.
 
-**Continuity note:** Keep the 18:42 route-verification second speaker separate from the Dabira warning speaker and the purported convoy caller in Scene 11. The Dabira warning reuses the existing radio VO; the 18:42 second speaker requires this new voice design. Do not merge these identities unless the story later establishes a connection.
+**Continuity note:** Keep the 18:42 route-verification second speaker separate from the Dabira warning speaker and the purported convoy caller in Scene 11. The Dabira warning reuses the existing radio VO; the 18:42 second speaker still requires a separate voice design. The Scene 11 caller uses approved voice ID `wUocr5fvMuNKbK5NxA8O`. Do not merge these identities unless the story later establishes a connection.
 
 | Character / voice role | Role | Status |
 |---|---|---|
 | Staff Sergeant Nura Adamu | Local patrol leader | Approved by user after listening review |
 | Roadside man | Civilian witness | Approved by user after listening review |
+| Unknown voice – purported convoy caller (Scene 11) | Unidentified live-transmission caller | Approved; `wUocr5fvMuNKbK5NxA8O` |
 | Unknown voice – Dabira warning | Unidentified speaker in separate warning audio | Reuse existing radio VO; no new voice design |
 | Unknown voice – 18:42 route-verification second speaker | Unidentified second speaker in route-verification transmission | Voice design prepared; ID pending |
 
