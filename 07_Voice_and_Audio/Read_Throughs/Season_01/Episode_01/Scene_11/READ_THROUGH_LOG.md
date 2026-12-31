@@ -6,7 +6,7 @@
 | Chunk | Coverage | Audio file | Technical verification | User listening approval | Status |
 |---|---|---|---|---|---|
 | 01 | Return journey and 18:22 live transmission | [E01_S11_READTHROUGH_CHUNK_01_V01.mp3](Chunk_01/E01_S11_READTHROUGH_CHUNK_01_V01.mp3) | GitHub file retrieved; 799,932 bytes; blob SHA `3221f14c93b6b28b1310dc634b8196c3701cab46` | Approved by user, 31 Dec 2026 | Complete |
-| 02 | Kordai review and 19:18 brief signal | Not prepared | Pending | Pending | Not started |
+| 02 | Kordai review and 19:18 brief signal | Not generated | Pending | Pending | Dialogue prepared; Communications Operator voice assignment pending |
 
 ## Continuity checks
 - Vehicle 01 and Vehicle 02 maintain their established seating and order.
