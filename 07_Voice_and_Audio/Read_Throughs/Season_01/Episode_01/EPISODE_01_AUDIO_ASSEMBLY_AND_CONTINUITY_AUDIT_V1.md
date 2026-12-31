@@ -2,10 +2,10 @@
 ## Episode 1 Audio Assembly and Continuity Audit
 
 **Episode:** The Last Radio Call  
-**Audit version:** 1.0  
-**Audit date:** 31 December 2026  
+**Audit version:** 1.1  
+**Audit date:** 31 December 2026 (updated after Scene 11 export approval)  
 **Controlling screenplay:** Complete Screenplay V1.14  
-**Status:** Inventory and continuity audit in progress. No episode-wide master has been assembled or certified.
+**Status:** Scene inventory reconciled against the repository. All 11 scene read-throughs are approved and aligned with V1.14 for dialogue coverage/wording. Episode-wide timed read-through not yet assembled or certified.
 
 ## 1. Purpose and scope
 
@@ -20,23 +20,26 @@ The existing recordings are timed read-throughs, not final episode voice tracks.
 | 1 — Before the Briefing | Four V01 MP3 chunks, all user-approved | `E01_S01_COMPLETE_READTHROUGH_V01.MOV`, 01:28; user confirmed continuous playback | **No confirmed Chunk 02 mismatch.** On 31 December 2026, the user re-checked the approved V01 audio and confirmed Chunk 02 is solid, including Zainab's V1.14 clarification that the second entry shows a different channel and its timestamp is from the previous night. No pickup or regeneration is required. Preserve the original V01 MP3 and assembled MOV. On 31 December 2026, the user confirmed that Chunk 01 contains all eight dialogue lines from V1.14. Together with the user's earlier confirmation of Chunk 02 and the exact dialogue records for Chunks 03–04, Scene 1 is confirmed against V1.14 for dialogue coverage and wording. Preserve all approved V01 assets; no pickup is required. |
 | 2 — The Incoming Call | Four V01 MP3 chunks, all user-approved | `E01_S02_COMPLETE_READTHROUGH_V01.MOV`, 01:28 | **Confirmed against V1.14.** User confirmed Chunk 01 contains all six opening dialogue turns and Chunk 02 contains all three radio-playback dialogue turns exactly as written in V1.14. Chunks 03–04 documented dialogue matches V1.14. Preserve all four approved V01 chunks and the assembled MOV; no pickup or regeneration is required. |
 | 3 — Two Different Accounts | Two original V01 MP3 chunks, targeted pickup MP3, revised Chunk 01 V02 MOV and revised complete Scene 3 V02 MOV; user-approved | `E01_S03_COMPLETE_READTHROUGH_V02.MOV` (revised export; 84.010 sec). Original V01 MOV preserved. | **V1.14 correction integrated and user-approved.** The user confirmed that the corrected Chukwudi line was integrated into `E01_S03_READTHROUGH_CHUNK_01_V02.MOV` and the complete `E01_S03_COMPLETE_READTHROUGH_V02.MOV`. Both revised MOV files are present in the expected GitHub folders and were reviewed and approved by the user on 31 December 2026. GitHub sizes: Chunk 01 MOV 1,925,076 bytes (41.913 sec); complete Scene 3 MOV 3,261,498 bytes (84.010 sec). Both MOV files were retrieved from GitHub and their `ftyp`, `mdat`, `moov` and `mvhd` container/duration metadata parsed successfully. Preserve all original V01 files and the pickup MP3 unchanged. |
-| 4 — What We Know | Two V01 MP3 chunks, both user-approved | `E01_S04_COMPLETE_READTHROUGH_V01.MOV`, uploaded and user-approved | Ready for timed-read assembly after export duration is recorded. |
-| 5 — The Commander's Decision | Two V01 MP3 chunks, both user-approved | `E01_S05_COMPLETE_READTHROUGH_V01.MOV`, 84.684 sec; user-approved | Ready. Source and voice assignments documented against V1.14. |
-| 6 — Ready to Move | One V01 MP3 chunk, full scene, user-approved; 49.084 sec | No separate scene-level export required by the one-chunk workflow | Ready. |
-| 7 — The Road to Kordai | Three V01 MP3 chunks, all user-approved; 28.369 + 20.114 + 17.789 sec | No complete scene export recorded | Ready for scene-level assembly. |
-| 8 — Forward Base | Two V01 MP3 chunks, both user-approved; 52.846 + 50.756 sec | No complete scene export recorded | Ready for scene-level assembly. |
-| 9 — The Last Known Point | Two V01 MP3 chunks, both user-approved; 33.149 + 64.836 sec | No complete scene export recorded | Ready for scene-level assembly. |
-| 10 — A Voice in the Static | One V01 MP3 chunk, user-approved; 55.249 sec | No separate scene-level export recorded | Ready. |
-| 11 — The Call That Should Not Exist | Two V01 MP3 chunks, both user-approved | No complete scene export recorded | **Technical verification complete.** Chunk 01: 48.117551 sec, 1,842 contiguous MPEG-1 Layer III frames. Chunk 02: 67.317551 sec, 2,577 contiguous MPEG-1 Layer III frames. Both are 44.1 kHz, 128 kbps, mono; no skipped bytes or trailing partial frame. Combined audio duration: 115.435102 sec (1:55.435). |
+| 4 — What We Know | Two approved V01 MP3 chunks; 40.36 + 46.03 sec | `E01_S04_COMPLETE_READTHROUGH_V01.MOV`, 3,349,344 bytes; user-approved | Scene export exists and is approved. Source-chunk sum is 86.39 sec; MOV header duration not independently recorded. |
+| 5 — The Commander's Decision | Two approved V01 MP3 chunks; 45.79 + 38.84 sec | `E01_S05_COMPLETE_READTHROUGH_V01.MOV`, 84.684 sec; user-approved | Complete scene export duration verified. |
+| 6 — Ready to Move | One approved V01 MP3 chunk; 49.084 sec | Use the approved MP3 directly; no separate scene export needed | Full-scene single chunk; no joining required. |
+| 7 — The Road to Kordai | Three approved V01 MP3 chunks; 28.369 + 20.114 + 17.789 sec | `E01_S07_COMPLETE_READTHROUGH_V01.MOV`, 2,750,111 bytes; 66.340 sec; user-approved | Complete scene export uploaded, verified and approved. |
+| 8 — Forward Base | Two approved V01 MP3 chunks; 52.846 + 50.756 sec | `E01_S08_COMPLETE_READTHROUGH_V01.MOV`, 3,833,744 bytes; 103.654 sec; user-approved | Complete scene export uploaded, verified and approved. |
+| 9 — The Last Known Point | Two approved V01 MP3 chunks; 33.149 + 64.836 sec | `E01_S09_COMPLETE_READTHROUGH_V01.MOV`, 3,693,373 bytes; 98.035 sec; user-approved | Complete scene export uploaded, verified and approved. |
+| 10 — A Voice in the Static | One approved V01 MP3 chunk; 55.249 sec | Use the approved MP3 directly; no separate scene export needed | Full-scene single chunk. User explicitly agreed to skip a redundant MOV/MP4 export. |
+| 11 — The Call That Should Not Exist | Two approved V01 MP3 chunks; 48.117551 + 67.317551 sec | `E01_S11_COMPLETE_READTHROUGH_V01.MOV`, 4,197,947 bytes; user-approved | Complete scene export uploaded and repository object confirmed. MOV header duration not independently confirmed; source-audio sum 115.435102 sec. |
 
 **Important distinction:** User approval of an audio take confirms the listening review. It does not by itself certify that an older take matches the current V1.14 screenplay. Existing files must be preserved; corrections must use new versioned takes.
 
 ## 3. Assembly readiness
 
-### Ready without dialogue changes
-Scenes 4–11 are approved for timed-read assembly. Scene 11 technical verification is complete; scene-level exports are still needed where not already recorded.
+### Cleared against the current screenplay
+Scenes 1–11 have approved dialogue read-throughs and are cleared against Complete Screenplay V1.14 for dialogue coverage and wording. Scene 3's V1.14 correction is integrated into the user-approved revised exports. Scenes 4–11 are recorded against V1.14 in their scene documentation.
 
-### Requires current-script comparison or correction
+### No outstanding dialogue pickups
+No scene currently requires a dialogue pickup or regeneration for V1.14 alignment. Preserve all approved originals and revised versions.
+
+### Assembly notes
 - **Scene 1:** Chunk 02 was re-checked by the user and confirmed solid, including Zainab's V1.14 timestamp clarification. No pickup is required. Chunk 03 and Chunk 04 dialogue are textually aligned with V1.14 based on their READMEs. Chunk 01's eight lines were confirmed by the user on 31 December 2026. Along with Chunk 02's listening confirmation and the exact README dialogue for Chunks 03–04, Scene 1 is confirmed against V1.14 for dialogue coverage and wording.
 - **Scene 2:** The user confirmed Chunk 01 contains all six opening V1.14 dialogue turns and Chunk 02 contains all three radio-playback dialogue turns exactly as written. Chunks 03–04 have exact documented dialogue matching V1.14. Scene 2 is cleared against V1.14 for dialogue coverage and wording. Preserve all approved V01 takes; no pickup or regeneration is required.
 - **Scene 3:** The V1.14 comparison identified one wording difference in Chunk 01. The targeted Chukwudi pickup was generated, uploaded and user-approved. The user subsequently confirmed that it was integrated into revised Chunk 01 and complete Scene 3 MOV exports, both uploaded, reviewed and approved on 31 December 2026. Preserve the original V01 files and pickup MP3 unchanged. The revised MOV duration/container metadata is verified.
@@ -95,9 +98,11 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 ## 7. Current audit decision
 
 **Episode 1 scene read-through production:** All eleven scenes have user-approved dialogue recordings.  
-**Episode-wide current-script assembly:** **Not yet cleared.** Scene 3's V1.14 correction is integrated and user-approved, and the revised MOV container/duration metadata has been verified. Scene 11 technical duration/integrity verification is complete; no further file-level verification is outstanding for that scene.  
+**V1.14 dialogue alignment:** Cleared for all eleven scenes; no pickups currently required.  
+**Scene-level masters:** Complete exports exist for Scenes 1–5 and 7–9, plus Scene 11. Scenes 6 and 10 are single-chunk scenes and should use their approved MP3s directly.  
+**Episode-wide timed read-through:** Not yet assembled.  
 **Final audio mix:** Not started.  
-**Next production action:** Scenes 1 and 2 are cleared against V1.14; preserve all approved V01 files and do not create pickups for either scene. Scene 3's corrected V1.14 line is integrated into revised Chunk 01 and complete Scene 3 MOV exports, both uploaded, reviewed and user-approved on 31 December 2026; their MOV container/duration metadata has been verified (41.913 sec and 84.010 sec). Scene 11's two approved MP3s are technically verified. The next production step is to assemble the approved chunks into scene-level continuous read-through exports for Scenes 6–11, preserving the original chunk files. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
+**Next production action:** Assemble the eleven approved scene masters in screenplay order into Episode 1 Complete Timed Read-Through V01. Use Scene 3 V02. Keep the original chunk assets and all superseded approved versions. Verify full playback, record the actual duration and upload the episode master before marking it complete.
 
 ---
-End of Episode 1 Audio Assembly and Continuity Audit V1.0.
+End of Episode 1 Audio Assembly and Continuity Audit V1.1.
