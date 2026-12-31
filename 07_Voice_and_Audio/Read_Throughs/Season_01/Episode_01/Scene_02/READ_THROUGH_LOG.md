@@ -3,7 +3,8 @@
 **Scene:** The Incoming Call  
 **Location:** SSOG Operations Room, Nambara  
 **Time:** Day Two, 06:50  
-**Source screenplay:** Version 1.9
+**Original source screenplay recorded at generation:** Version 1.9  
+**Current alignment check:** Complete Screenplay V1.14
 
 ## Chunk status
 
@@ -31,9 +32,17 @@
 - **Source audio duration:** 1 minute 28 seconds across the four approved chunks.
 - **GitHub file:** [E01_S02_COMPLETE_READTHROUGH_V01.MOV](Final_Scene_Read/E01_S02_COMPLETE_READTHROUGH_V01.MOV)
 
-All four source chunks and the assembled Scene 2 read-through are now uploaded. The assembled file is present in the repository.
+All four source chunks and the assembled Scene 2 read-through are uploaded. The assembled file is present in the repository.
 
 
 ## Version alignment audit — 30 December 2026
 
 The four V01 chunks and assembled MOV remain approved historical read-through assets. Their chunk READMEs identify Episode 1 screenplay V1.9 as the source. The current controlling Complete Screenplay is V1.14, and Scene 2 has since been substantially rewritten. These recordings are therefore not certified as reads of V1.14. Preserve the approved V01 files unchanged. Any current-script read-through must use new versioned takes and the exact Scene 2 dialogue from Complete Screenplay V1.14.
+
+
+## V1.14 alignment check — 31 December 2026
+
+- **Chunk 01:** User confirmed that all six dialogue turns in the opening confirmed-facts briefing are present as written in V1.14. No pickup required.
+- **Chunk 02:** Exact wording check remains pending. The chunk README records the dialogue scope but does not preserve the complete generated text.
+- **Chunks 03 and 04:** Their documented dialogue matches the corresponding V1.14 dialogue. Preserve the approved V01 files.
+- **Scene status:** Do not regenerate the scene by default. Complete the Chunk 02 listening check before deciding whether any correction is needed.
