@@ -2,7 +2,7 @@
 
 **Screenplay authority:** Complete Screenplay V1.14  
 **Location/time:** Dabira Junction, Veyara-Darsen corridor; Day Two, 16:50–17:05  
-**Status:** Chunk 01 prepared; awaiting generation and user listening approval.
+**Status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 31 December 2026.
 
 ## Scene purpose and continuity
 
@@ -25,7 +25,7 @@ Continuity controls:
 
 | Chunk | Coverage | Status |
 |---|---|---|
-| 01 | Discussion of the warning, limits of the recording, preservation instructions, Adebisi's channel-monitoring instruction and return-to-base decision | Prepared; awaiting generation and user listening approval |
+| 01 | Discussion of the warning, limits of the recording, preservation instructions, Adebisi's channel-monitoring instruction and return-to-base decision | Generated, uploaded, technically verified and user-approved (31 December 2026) |
 
 ## Approved voice assignments
 
@@ -35,6 +35,18 @@ Continuity controls:
 - Tunde Akin: `30xpJ8laPFoCQYBHMyt1`
 - Tamuno Briggs: `0eRpiH2DPOV603UHAMpI`
 - Captain Adebisi: `rM18b6qcrnwCUkOad7FU`
+
+## Chunk 01 audio verification
+
+- [Open the uploaded MP3](https://github.com/idbalorg/the-last-sentinels/blob/main/07_Voice_and_Audio/Read_Throughs/Season_01/Episode_01/Scene_10/Chunk_01/E01_S10_READTHROUGH_CHUNK_01_V01.mp3)
+- File size: 900,920 bytes
+- Duration: 55.249 seconds
+- MPEG-1 Layer III frames: 2,115
+- Sample rate: 44.1 kHz
+- Bitrate: 128 kbps
+- Git blob SHA: `0ecfc724abdb023b0d5e6dfd49bce6cee075e6dc`
+- Technical verification: passed; complete frame stream parsed with zero skipped bytes and no trailing partial frame.
+- User listening approval: approved by the user on 31 December 2026.
 
 ## Production rules
 
