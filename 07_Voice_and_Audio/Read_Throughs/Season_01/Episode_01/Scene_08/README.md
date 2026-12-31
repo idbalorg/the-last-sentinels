@@ -65,3 +65,15 @@ Complete Screenplay V1.14, Scene 8. The complete screenplay remains the authorit
 - All 829,031 bytes parsed into complete frames; no invalid gaps or trailing partial frame.
 - GitHub blob SHA: `bb5b8b2ba63987245f176055ddee5c4d5744865f`.
 - Technical file verification: passed. User listening approval: approved by the user on 30 December 2026.
+
+
+## Complete scene export
+
+- File: `E01_S08_COMPLETE_READTHROUGH_V01.MOV`
+- Location: Scene 08 folder root.
+- GitHub-reported file size: 3,833,744 bytes.
+- MOV movie-header duration: 103.654 seconds (1 minute 43.654 seconds; timescale 1,000).
+- GitHub blob SHA: `eb2a3bf259fb59ac9cac0b4496b8377b6a08af0c`.
+- File was found in the expected repository path. The MOV header was parsed successfully.
+- User confirmed the export was uploaded. User listening approval is recorded as confirmed by the user; this verification checks repository presence and file metadata, not subjective playback quality.
+- Scene 8 complete read-through export: uploaded and documented. Both original MP3 chunks remain preserved in their Chunk folders.
