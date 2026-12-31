@@ -74,3 +74,14 @@
 ## Source
 
 Complete Screenplay V1.14, Scene 9. The screenplay remains the authority for dialogue and scene direction.
+
+
+## Complete scene export
+
+- File: `E01_S09_COMPLETE_READTHROUGH_V01.MOV`
+- File size: 3,693,373 bytes.
+- Duration: 98.035 seconds (MOV `mvhd`; timescale 1,000).
+- GitHub blob SHA: `c683e061770aaa235b1c8d5308c87055423134a3`.
+- Uploaded file presence and MOV header verified.
+- User confirmed upload. User listening/review approval remains pending explicit confirmation.
+- Source MP3 chunks retained unchanged.
