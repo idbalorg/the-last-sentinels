@@ -3,7 +3,7 @@
 **Episode:** The Last Radio Call  
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene timing:** Day Two, 17:05–19:18  
-**Status:** Chunk 01 approved; Chunk 02 not yet prepared
+**Status:** All chunks approved; Scene 11 read-through complete
 
 ## Continuity
 - Preserve the Scene 11 storyboard README as visual authority: all seven shots are approved; known visual limitations on Shots 11.1, 11.3 and 11.4 are accepted. Do not retry failed corrections.
@@ -19,13 +19,13 @@
 
 ## Read-through plan
 - **Chunk 01:** Return journey live transmission at 18:22, Vehicle 02 confirmation and Vehicle 01's decision not to respond. Generated, uploaded and approved by the user on 31 December 2026.
-- **Chunk 02:** Arrival at Kordai, comparison and preservation of the three original reception files, and the 19:18 brief signal. Dialogue prepared against Screenplay V1.14; Communications Operator voice assignment pending.
+- **Chunk 02:** Arrival at Kordai, comparison and preservation of the three original reception files, and the 19:18 brief signal. Generated, uploaded, reviewed and approved by the user on 31 December 2026.
 - Keep screenplay dialogue exact. Performance tags are delivery instructions and must not be spoken.
 - No narration, sound effects, scene headings or stage directions in the clean dialogue read-through.
 
 ## Voice status
-All established character voices use the approved IDs in the voice casting record. The **purported convoy caller in Scene 11 has an approved distinct voice**: ElevenLabs ID `wUocr5fvMuNKbK5NxA8O` ([voice profile](https://elevenlabs.io/voices/wUocr5fvMuNKbK5NxA8O)). Do not reuse the Dabira warning voice or the pending 18:42 route-verification second-speaker voice. Chunk 01 is complete and approved. Chunk 02 remains outstanding.
+All established character voices use the approved IDs in the voice casting record. The **purported convoy caller in Scene 11 has an approved distinct voice**: ElevenLabs ID `wUocr5fvMuNKbK5NxA8O` ([voice profile](https://elevenlabs.io/voices/wUocr5fvMuNKbK5NxA8O)). Do not reuse the Dabira warning voice or the pending 18:42 route-verification second-speaker voice. Both chunks are complete and approved. The exact ElevenLabs ID used for the unnamed Communications Operator in Chunk 02 was not recorded; do not infer a casting ID.
 
 ## Approval
 - Chunk 01: generated, uploaded, listened to and approved by the user on 31 December 2026.
-- Chunk 02: dialogue and delivery prepared; awaiting Communications Operator voice assignment and generation.
+- Chunk 02: generated, uploaded, reviewed and approved by the user on 31 December 2026. GitHub object: 1,112,252 bytes; blob SHA `454e68346fcfa445472be7faa35af91c6b35342e`. Full MPEG frame integrity and duration have not been certified.
