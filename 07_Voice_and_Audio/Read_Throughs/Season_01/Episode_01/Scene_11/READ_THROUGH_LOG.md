@@ -5,7 +5,7 @@
 
 | Chunk | Coverage | Audio file | Technical verification | User listening approval | Status |
 |---|---|---|---|---|---|
-| 01 | Return journey and 18:22 live transmission | Not generated | Pending | Pending | Caller voice approved; awaiting generation |
+| 01 | Return journey and 18:22 live transmission | [E01_S11_READTHROUGH_CHUNK_01_V01.mp3](Chunk_01/E01_S11_READTHROUGH_CHUNK_01_V01.mp3) | GitHub file retrieved; 799,932 bytes; blob SHA `3221f14c93b6b28b1310dc634b8196c3701cab46` | Approved by user, 31 Dec 2026 | Complete |
 | 02 | Kordai review and 19:18 brief signal | Not prepared | Pending | Pending | Not started |
 
 ## Continuity checks
@@ -15,5 +15,8 @@
 - The 18:42 route-verification recording and undated Dabira warning remain separate events.
 - The 19:18 signal contains no intelligible speech and receives no invented voice line.
 
-## Approval rule
+## Approval record
+- Chunk 01: User confirmed that the audio was generated, listened to, uploaded and approved on 31 December 2026. The repository object is retrievable. File size and blob SHA are recorded in the Chunk 01 README.
+- Chunk 02: Not prepared.
+
 A chunk is marked approved only after the user confirms listening approval. Technical file verification does not replace listening approval.
