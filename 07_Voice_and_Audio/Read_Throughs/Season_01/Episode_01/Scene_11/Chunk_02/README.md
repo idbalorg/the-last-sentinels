@@ -10,7 +10,7 @@
 - Zainab Bello — `RKURfuL1ZTzCFuytQfFw`
 - Ibrahim Danjuma — `yP3RlBtqaQVte5ll6BD4`
 - Chukwudi Okafor — `dc7m1W7nUwsQVc0mUx8I`
-- Communications Operator — voice assignment pending user confirmation. Do not assume this is the SDF Duty Officer or Captain Adebisi.
+- Communications Operator — the voice used in the user-approved render. The exact ElevenLabs voice ID was not recorded in the repository; do not infer or retrospectively assign an ID.
 
 ## Dialogue and delivery
 
@@ -73,7 +73,7 @@ Record everything. Preserve the original.
 ## Generation checks
 - Preserve every spoken line exactly as written in Complete Screenplay V1.14. Performance tags are delivery instructions, not spoken dialogue.
 - Use the approved voice IDs listed above for established characters.
-- Resolve the Communications Operator voice before generation. The role is unnamed in the screenplay; do not create a new character identity or voice design without approval.
+- The Communications Operator line is present in the user-approved render. Preserve the role as an unnamed operator; do not infer a character identity from the voice.
 - The 19:18 signal is a separate, very brief event with no intelligible words. Do not generate a voice line, message, or additional dialogue for the signal itself.
 - Do not add narration, sound effects, scene headings or stage directions to the clean read-through.
 - Do not add any dialogue after Ibrahim's final instruction.
@@ -81,6 +81,11 @@ Record everything. Preserve the original.
 - At Kordai, the two vehicle recordings are compared with the preserved base reception file before any enhancement or export.
 
 ## Audio record
-- **Audio file:** Not yet generated.
-- **Generation status:** Pending Communications Operator voice assignment and user confirmation.
-- **Listening approval:** Pending.
+- **Audio file:** `E01_S11_READTHROUGH_CHUNK_02_V01.mp3`.
+- **GitHub file:** [E01_S11_READTHROUGH_CHUNK_02_V01.mp3](E01_S11_READTHROUGH_CHUNK_02_V01.mp3)
+- **File size:** 1,112,252 bytes.
+- **Git blob SHA:** `454e68346fcfa445472be7faa35af91c6b35342e`.
+- **Repository verification:** Retrieved successfully from GitHub; stored object size and blob SHA recorded. Full MPEG frame integrity and duration have not been certified.
+- **Generation status:** Generated and uploaded.
+- **Listening approval:** User confirmed reviewed and approved on 31 December 2026.
+- **Voice note:** Exact ElevenLabs ID used for the unnamed Communications Operator was not recorded; leave unassigned in the casting record unless confirmed separately.
