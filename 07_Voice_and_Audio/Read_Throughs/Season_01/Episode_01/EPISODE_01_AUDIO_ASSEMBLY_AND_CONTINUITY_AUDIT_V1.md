@@ -2,10 +2,10 @@
 ## Episode 1 Audio Assembly and Continuity Audit
 
 **Episode:** The Last Radio Call  
-**Audit version:** 1.2  
-**Audit date:** 31 December 2026 (updated after Episode 1 timed read-through upload)  
+**Audit version:** 1.3  
+**Audit date:** 31 December 2026 (updated after full-episode listening approval)  
 **Controlling screenplay:** Complete Screenplay V1.14  
-**Status:** All 11 scene read-throughs are approved and aligned with V1.14 for dialogue coverage/wording. Episode-wide timed read-through uploaded to the episode root and confirmed in the repository. User reports total playback duration of 15:18; container duration has not been independently parsed.
+**Status:** All 11 scene read-throughs and the episode-wide timed read-through are user-approved. The episode master is present in the repository. User reports total playback duration of 15:18; container duration has not been independently parsed.
 
 ## 1. Purpose and scope
 
@@ -104,7 +104,7 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 **User-reported playback duration:** 15:18  
 **Upload status:** Present in the Episode 1 root folder and confirmed through the GitHub directory listing on 31 December 2026.  
 **Technical duration verification:** MOV header duration has not been independently parsed. The 15:18 duration is recorded as user-reported, not as an independently measured metadata value.  
-**Review status:** Upload confirmed. Full-episode listening/continuity approval remains pending unless separately confirmed by the user.
+**Review status:** User explicitly confirmed full-episode review and approval on 31 December 2026. This records the user's listening approval; it does not claim an independent audio-content inspection by the assistant.
 
 ## 8. Current audit decision
 
@@ -116,4 +116,4 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 **Next production action:** Complete a full uninterrupted listening review of the episode master. Check dialogue accuracy, missing/repeated lines, speaker transitions, scene joins and chronology. Record approval or any specific correction before beginning the final audio mix.
 
 ---
-End of Episode 1 Audio Assembly and Continuity Audit V1.2.
+End of Episode 1 Audio Assembly and Continuity Audit V1.3.
