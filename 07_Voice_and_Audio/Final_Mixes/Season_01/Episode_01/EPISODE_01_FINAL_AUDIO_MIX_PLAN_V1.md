@@ -80,7 +80,19 @@ Use legally cleared, reusable assets. Record each downloaded asset's source, lic
 
 ## 7. Asset register
 
-No sound-effect or music assets are registered as approved at the start of this plan. Add each asset before use with:
+### Scene 1 — approved listening candidates
+
+The user downloaded and listened to all three assets and approved them for use on 31 December 2026. Approval is based on listening review; exact edit points and final placement remain pending.
+
+| Asset | Source | Licence | Intended use | Status / notes |
+|---|---|---|---|---|
+| Electric kettle — `household-electric-kettle-154594` | https://pixabay.com/sound-effects/household-electric-kettle-154594/ | Pixabay Content License; check the applicable licence terms before publication | Scene 1 practical kettle sound / switch-off detail | Listening approved. Source recording is 55 seconds; trim a short natural section for the scene. Preserve the original file. |
+| Indoor footsteps — `household-indoor-footsteps-6385` | https://pixabay.com/sound-effects/household-indoor-footsteps-6385/ | Pixabay Content License; check the applicable licence terms before publication | Scene 1 corridor footsteps | Listening approved. Exact edit and placement pending. Preserve the original file. |
+| Car pass-by — `film-special-effects-car-pass-by-192000` | https://pixabay.com/sound-effects/film-special-effects-car-pass-by-192000/ | Pixabay Content License; check the applicable licence terms before publication | Scene 1 distant exterior vehicle movement | Listening approved. Confirm final level and placement against dialogue during the mix. Preserve the original file. |
+
+**Scene 1 asset review:** All three candidates approved by the user after listening. This does not mean they have been placed in the mix or that the mix has been approved. Trim/edit decisions and CapCut placement are still pending.
+
+For each additional asset, record:
 - Asset filename
 - Intended scene/cue
 - Source URL or library
@@ -100,4 +112,4 @@ No sound-effect or music assets are registered as approved at the start of this 
 
 ## 9. Current decision
 
-The approved 15:18 timed read-through remains the locked reference. Final audio mixing has not begun. No sound effects or music have yet been approved for use. Start with Stage A and collect a small, purposeful set of assets rather than downloading a large library.
+The approved 15:18 timed read-through remains the locked reference. Final audio mixing has not begun. Three Scene 1 sound-effect candidates have passed the user's listening review and are approved for use: kettle, indoor footsteps and car pass-by. The kettle recording is 55 seconds and must be trimmed to a suitable excerpt. No assets have yet been placed in the CapCut mix, and no music has been approved. Continue Stage A one scene at a time.
