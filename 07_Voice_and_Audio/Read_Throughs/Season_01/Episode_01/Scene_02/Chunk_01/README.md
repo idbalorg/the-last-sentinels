@@ -33,4 +33,9 @@ Screenplay: Episode 1, Version 1.9.
 
 ## Version audit — 30 December 2026
 
-This approved V01 recording is a historical read-through sourced from Episode 1 screenplay V1.9. It is not certified against the current Complete Screenplay V1.14. Preserve this take unchanged; use a new versioned file for any V1.14 read-through.
+This approved V01 recording was originally documented as sourced from Episode 1 screenplay V1.9. On 31 December 2026, the user checked it against the six opening dialogue turns in Complete Screenplay V1.14 and confirmed that all six are present. This chunk's reviewed dialogue therefore aligns with V1.14. Preserve V01 unchanged; no pickup or regeneration is required.
+
+
+## V1.14 dialogue confirmation — 31 December 2026
+
+User confirmed that the approved V01 audio contains all six opening dialogue turns as written in Complete Screenplay V1.14. No mismatch or pickup is required.
