@@ -111,9 +111,9 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 **Episode 1 scene read-through production:** All eleven scenes have user-approved dialogue recordings.  
 **V1.14 dialogue alignment:** Cleared for all eleven scenes; no pickups currently required.  
 **Scene-level masters:** Complete exports exist for Scenes 1–5 and 7–9, plus Scene 11. Scenes 6 and 10 are single-chunk scenes and are represented directly by their approved MP3s in the episode assembly.  
-**Episode-wide timed read-through:** Uploaded and confirmed in the repository as `E01_COMPLETE_TIMED_READTHROUGH_V01.MOV`; user reports 15:18.  
+**Episode-wide timed read-through:** Uploaded, repository presence and blob SHA confirmed, and user-approved after listening on 31 December 2026. User-reported playback duration: 15:18. MOV header duration has not been independently parsed.  
 **Final audio mix:** Not started.  
-**Next production action:** Complete a full uninterrupted listening review of the episode master. Check dialogue accuracy, missing/repeated lines, speaker transitions, scene joins and chronology. Record approval or any specific correction before beginning the final audio mix.
+**Next production action:** Begin planning the final audio mix as a separate production stage. Preserve this approved timed read-through unchanged as the reference master.
 
 ---
 End of Episode 1 Audio Assembly and Continuity Audit V1.3.
