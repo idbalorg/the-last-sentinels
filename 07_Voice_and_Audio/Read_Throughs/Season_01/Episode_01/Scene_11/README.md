@@ -3,7 +3,7 @@
 **Episode:** The Last Radio Call  
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene timing:** Day Two, 17:05–19:18  
-**Status:** All chunks approved; Scene 11 read-through complete
+**Status:** Both chunks and complete scene export approved; Scene 11 read-through complete
 
 ## Continuity
 - Preserve the Scene 11 storyboard README as visual authority: all seven shots are approved; known visual limitations on Shots 11.1, 11.3 and 11.4 are accepted. Do not retry failed corrections.
@@ -44,3 +44,14 @@ Both approved MP3s were retrieved from GitHub, decoded and parsed through the co
 ## Approval
 - Chunk 01: generated, uploaded, listened to and approved by the user on 31 December 2026.
 - Chunk 02: generated, uploaded, reviewed and approved by the user on 31 December 2026. GitHub object: 1,094,017 bytes; blob SHA `454e68346fcfa445472be7faa35af91c6b35342e`. Full MPEG frame integrity and duration verified as recorded above.
+
+
+## Complete scene export — 31 December 2026
+
+- **File:** [E01_S11_COMPLETE_READTHROUGH_V01.MOV](E01_S11_COMPLETE_READTHROUGH_V01.MOV)
+- **GitHub file size:** 4,197,947 bytes.
+- **Git blob SHA:** `6fca39883299b0730bbe3be2dada8b11b9e58497`.
+- **Approval:** User confirmed upload and approval on 31 December 2026.
+- The export combines approved Chunk 01 followed by approved Chunk 02. The two original MP3s remain preserved in their respective chunk folders.
+- Source-audio duration before edit gaps or transitions: 115.435102 seconds (1 minute 55.435 seconds).
+- The export's movie-header duration was not independently confirmed during this verification; the repository presence, file size and blob SHA were confirmed.
