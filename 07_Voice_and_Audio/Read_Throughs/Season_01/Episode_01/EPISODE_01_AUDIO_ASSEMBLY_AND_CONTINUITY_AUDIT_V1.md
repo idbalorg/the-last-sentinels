@@ -19,7 +19,7 @@ The existing recordings are timed read-throughs, not final episode voice tracks.
 |---|---|---|---|
 | 1 — Before the Briefing | Four V01 MP3 chunks, all user-approved | `E01_S01_COMPLETE_READTHROUGH_V01.MOV`, 01:28; user confirmed continuous playback | **No confirmed Chunk 02 mismatch.** On 31 December 2026, the user re-checked the approved V01 audio and confirmed Chunk 02 is solid, including Zainab's V1.14 clarification that the second entry shows a different channel and its timestamp is from the previous night. No pickup or regeneration is required. Preserve the original V01 MP3 and assembled MOV. On 31 December 2026, the user confirmed that Chunk 01 contains all eight dialogue lines from V1.14. Together with the user's earlier confirmation of Chunk 02 and the exact dialogue records for Chunks 03–04, Scene 1 is confirmed against V1.14 for dialogue coverage and wording. Preserve all approved V01 assets; no pickup is required. |
 | 2 — The Incoming Call | Four V01 MP3 chunks, all user-approved | `E01_S02_COMPLETE_READTHROUGH_V01.MOV`, 01:28 | **Confirmed against V1.14.** User confirmed Chunk 01 contains all six opening dialogue turns and Chunk 02 contains all three radio-playback dialogue turns exactly as written in V1.14. Chunks 03–04 documented dialogue matches V1.14. Preserve all four approved V01 chunks and the assembled MOV; no pickup or regeneration is required. |
-| 3 — Two Different Accounts | Two V01 MP3 chunks, both user-approved | `E01_S03_COMPLETE_READTHROUGH_V01.MOV`, 01:20 | **Hold for a targeted correction check.** Source is V1.13. Chunk 01 omits the V1.14 wording “The amended route is plotted, but” from Chukwudi's line about the missing destination and supporting approval. Compare the remaining lines before deciding whether a small pickup or a new chunk is needed. |
+| 3 — Two Different Accounts | Two V01 MP3 chunks, both user-approved | `E01_S03_COMPLETE_READTHROUGH_V01.MOV`, 01:20 | **One targeted pickup required.** The V1.13 Chunk 01 take has one confirmed difference in Chukwudi's line. V1.14 adds: “The amended route is plotted, but” before the missing destination and supporting approval. The remaining documented Chunk 01 dialogue and Chunk 02 dialogue show no additional mismatch. Record only the corrected Chukwudi line with his existing approved voice; preserve both V01 chunks and the original MOV unchanged. A V1.14-aligned scene export remains pending until the pickup is approved and integrated. |
 | 4 — What We Know | Two V01 MP3 chunks, both user-approved | `E01_S04_COMPLETE_READTHROUGH_V01.MOV`, uploaded and user-approved | Ready for timed-read assembly after export duration is recorded. |
 | 5 — The Commander's Decision | Two V01 MP3 chunks, both user-approved | `E01_S05_COMPLETE_READTHROUGH_V01.MOV`, 84.684 sec; user-approved | Ready. Source and voice assignments documented against V1.14. |
 | 6 — Ready to Move | One V01 MP3 chunk, full scene, user-approved; 49.084 sec | No separate scene-level export required by the one-chunk workflow | Ready. |
@@ -39,7 +39,7 @@ Scenes 4–11 are approved for timed-read assembly, subject to the technical ver
 ### Requires current-script comparison or correction
 - **Scene 1:** Chunk 02 was re-checked by the user and confirmed solid, including Zainab's V1.14 timestamp clarification. No pickup is required. Chunk 03 and Chunk 04 dialogue are textually aligned with V1.14 based on their READMEs. Chunk 01's eight lines were confirmed by the user on 31 December 2026. Along with Chunk 02's listening confirmation and the exact README dialogue for Chunks 03–04, Scene 1 is confirmed against V1.14 for dialogue coverage and wording.
 - **Scene 2:** The user confirmed Chunk 01 contains all six opening V1.14 dialogue turns and Chunk 02 contains all three radio-playback dialogue turns exactly as written. Chunks 03–04 have exact documented dialogue matching V1.14. Scene 2 is cleared against V1.14 for dialogue coverage and wording. Preserve all approved V01 takes; no pickup or regeneration is required.
-- **Scene 3:** Compare V1.13 audio with V1.14. At minimum, Chunk 01 contains a wording difference in Chukwudi's line about the amended route being plotted and the missing destination/approval. Check whether a targeted pickup can correct the gap cleanly; do not regenerate the whole scene by default.
+- **Scene 3:** The V1.14 comparison identifies one confirmed wording difference in Chunk 01: Chukwudi's line must include “The amended route is plotted, but” before stating that the destination field and supporting approval are missing. The other documented Chunk 01 dialogue and all documented Chunk 02 dialogue show no additional mismatch. A targeted pickup of Chukwudi's corrected line is recommended. Preserve the approved V01 files and original scene MOV; do not regenerate the full chunk or scene.
 
 ## 4. Chronology and continuity checks
 
@@ -83,7 +83,7 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 
 ## 6. Recommended assembly sequence
 
-1. Scene 1 and Scene 2 V1.14 dialogue checks are complete. Resolve the Scene 3 V1.14 wording gap before labelling an episode-wide file as current-script aligned.
+1. Scene 1 and Scene 2 V1.14 dialogue checks are complete. Record, review and integrate the targeted Scene 3 Chunk 01 pickup before labelling an episode-wide file as current-script aligned.
 2. Complete technical verification for Scene 11 Chunk 01 and Chunk 02, including actual duration and MP3 frame integrity.
 3. Assemble the approved chunks into scene-level continuous read-through exports for Scenes 6–11, preserving the existing chunk files.
 4. Record exact scene export durations and verify uninterrupted playback.
@@ -97,7 +97,7 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 **Episode 1 scene read-through production:** All eleven scenes have user-approved dialogue recordings.  
 **Episode-wide current-script assembly:** **Not yet cleared.** Scene 3 requires V1.14 alignment work. Scene 11 technical duration/integrity verification is also outstanding in the available records.  
 **Final audio mix:** Not started.  
-**Next production action:** Scenes 1 and 2 are cleared against V1.14; preserve all approved V01 files and do not create pickups for either scene. Resolve the Scene 3 wording gap, then complete the outstanding Scene 11 technical duration/integrity checks. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
+**Next production action:** Scenes 1 and 2 are cleared against V1.14; preserve all approved V01 files and do not create pickups for either scene. For Scene 3, record and review the targeted Chukwudi pickup for the single confirmed V1.14 wording difference, then verify the corrected line in context. Preserve the original V01 chunks and MOV. After that, complete the outstanding Scene 11 technical duration/integrity checks. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
 
 ---
 End of Episode 1 Audio Assembly and Continuity Audit V1.0.
