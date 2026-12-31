@@ -3,7 +3,7 @@
 **Episode:** The Last Radio Call  
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene timing:** Day Two, 17:05–19:18  
-**Status:** Read-through preparation
+**Status:** Read-through preparation; caller voice approved
 
 ## Continuity
 - Preserve the Scene 11 storyboard README as visual authority: all seven shots are approved; known visual limitations on Shots 11.1, 11.3 and 11.4 are accepted. Do not retry failed corrections.
@@ -24,8 +24,8 @@
 - No narration, sound effects, scene headings or stage directions in the clean dialogue read-through.
 
 ## Voice status
-All established character voices use the approved IDs in the voice casting record. The **purported convoy caller in Scene 11 requires a distinct new voice design**. Do not reuse the Dabira warning voice or the pending 18:42 route-verification second-speaker voice. Chunk 01 generation is on hold until the caller voice is selected and approved.
+All established character voices use the approved IDs in the voice casting record. The **purported convoy caller in Scene 11 has an approved distinct voice**: ElevenLabs ID `wUocr5fvMuNKbK5NxA8O` ([voice profile](https://elevenlabs.io/voices/wUocr5fvMuNKbK5NxA8O)). Do not reuse the Dabira warning voice or the pending 18:42 route-verification second-speaker voice. Chunk 01 can now proceed to final dialogue verification and generation preparation.
 
 ## Approval
-- Chunk 01: pending voice casting and user listening approval.
+- Chunk 01: caller voice approved; audio generation and user listening approval pending.
 - Chunk 02: not yet prepared.
