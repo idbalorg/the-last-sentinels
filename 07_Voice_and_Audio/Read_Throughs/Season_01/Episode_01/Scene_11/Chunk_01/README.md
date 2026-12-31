@@ -82,10 +82,10 @@ Understood.
 ## Audio record
 - **Audio file:** `E01_S11_READTHROUGH_CHUNK_01_V01.mp3`
 - **GitHub status:** Uploaded and retrievable from the repository.
-- **File size:** 799,932 bytes.
+- **File size:** 786,817 bytes.
 - **Git blob SHA:** `3221f14c93b6b28b1310dc634b8196c3701cab46`
 - **User review:** Generated, listened to, uploaded and explicitly approved by the user on 31 December 2026.
-- **Technical verification:** GitHub file retrieval and stored object size verified. Duration and full MPEG frame integrity were not certified in this check.
+- **Technical verification:** Retrieved from GitHub and fully parsed. MPEG-1 Layer III; 44.1 kHz; 128 kbps; mono; 1,842 frames; 2,121,984 decoded audio samples; duration 48.117551 seconds (48.118 sec rounded). ID3v2.4 tag: 16,927 bytes. All frames are contiguous; no skipped bytes or trailing partial frame. GitHub object size: 786,817 bytes. Blob SHA verified.
 
 ## Status
 **Approved by user.** Caller voice, audio generation and listening approval are complete. The clean read-through chunk is closed.
