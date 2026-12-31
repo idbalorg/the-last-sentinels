@@ -2,7 +2,7 @@
 
 **Scene:** The Last Known Point  
 **Screenplay source:** Complete Screenplay V1.14  
-**Overall status:** Both chunks approved by the user on 30 December 2026. Scene 9 read-through complete.
+**Overall status:** Both chunks and complete scene export approved by the user. Scene 9 read-through complete and closed (31 December 2026).
 
 ## Chunk status
 
@@ -83,5 +83,5 @@ Complete Screenplay V1.14, Scene 9. The screenplay remains the authority for dia
 - Duration: 98.035 seconds (MOV `mvhd`; timescale 1,000).
 - GitHub blob SHA: `c683e061770aaa235b1c8d5308c87055423134a3`.
 - Uploaded file presence and MOV header verified.
-- User confirmed upload. User listening/review approval remains pending explicit confirmation.
+- User confirmed upload and explicitly approved the complete scene export on 31 December 2026.
 - Source MP3 chunks retained unchanged.
