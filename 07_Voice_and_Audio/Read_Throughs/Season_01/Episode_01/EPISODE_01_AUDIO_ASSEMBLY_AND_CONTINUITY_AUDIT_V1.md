@@ -17,7 +17,7 @@ The existing recordings are timed read-throughs, not final episode voice tracks.
 
 | Scene | Approved audio assets | Existing complete scene export | Screenplay alignment |
 |---|---|---|---|
-| 1 — Before the Briefing | Four V01 MP3 chunks, all user-approved | `E01_S01_COMPLETE_READTHROUGH_V01.MOV`, 01:28; user confirmed continuous playback | **Substantive alignment found; one targeted listening check remains.** All four chunk boundaries and documented dialogue scopes map in order to V1.14. Chunk 03 and Chunk 04 preserve exact dialogue in their READMEs and match. Chunk 01 and Chunk 02 preserve only dialogue coverage, not exact submitted/generated text. Chunk 02's documented sequence includes Zainab's clarification that the second entry shows a different channel and its timestamp is from the previous night. Listen to the approved audio to confirm the exact spoken wording. No mismatch has been confirmed; no regeneration is currently justified. |
+| 1 — Before the Briefing | Four V01 MP3 chunks, all user-approved | `E01_S01_COMPLETE_READTHROUGH_V01.MOV`, 01:28; user confirmed continuous playback | **Confirmed correction required.** The user checked Chunk 02 and confirmed the approved V01 audio omits Zainab's V1.14 clarification that the second entry shows a different channel and its timestamp is from the previous night. Chunk 02 is not word-for-word aligned. Prepare a targeted pickup using Zainab's approved voice; preserve the original V01 MP3 and assembled MOV. Do not regenerate the full chunk by default. Scene 1 remains on hold until the pickup is inserted and reviewed. |
 | 2 — The Incoming Call | Four V01 MP3 chunks, all user-approved | `E01_S02_COMPLETE_READTHROUGH_V01.MOV`, 01:28 | **Hold.** Source is V1.9. The scene was substantially revised in V1.14. Preserve the approved historical takes; do not treat them as current-script coverage. |
 | 3 — Two Different Accounts | Two V01 MP3 chunks, both user-approved | `E01_S03_COMPLETE_READTHROUGH_V01.MOV`, 01:20 | **Hold for a targeted correction check.** Source is V1.13. Chunk 01 omits the V1.14 wording “The amended route is plotted, but” from Chukwudi's line about the missing destination and supporting approval. Compare the remaining lines before deciding whether a small pickup or a new chunk is needed. |
 | 4 — What We Know | Two V01 MP3 chunks, both user-approved | `E01_S04_COMPLETE_READTHROUGH_V01.MOV`, uploaded and user-approved | Ready for timed-read assembly after export duration is recorded. |
@@ -37,7 +37,7 @@ The existing recordings are timed read-throughs, not final episode voice tracks.
 Scenes 4–11 are approved for timed-read assembly, subject to the technical verification noted above for Scene 11 and the missing scene-level exports.
 
 ### Requires current-script comparison or correction
-- **Scene 1:** Chunk 03 and Chunk 04 dialogue are textually aligned with V1.14 based on their READMEs. Chunks 01 and 02 do not preserve their full submitted text, and the source version is unknown. Verify the opening/test-log exchange, especially Zainab's clarification that the second entry is timestamped from the previous night. Do not assume the historical recording contains this clarification.
+- **Scene 1:** Chunk 03 and Chunk 04 dialogue are textually aligned with V1.14 based on their READMEs. The user confirmed Chunk 02 V01 omits Zainab's clarification that the second entry shows a different channel and its timestamp is from the previous night. Prepare a targeted pickup using Zainab's approved voice ID `RKURfuL1ZTzCFuytQfFw`; preserve the original V01 audio and assembled MOV. Chunk 01's exact wording remains undocumented, so do not overstate full-scene word-for-word verification.
 - **Scene 2:** The approved takes are explicitly from V1.9. V1.14 is substantially revised. A new V1.14 read-through is required before the episode-wide assembly can be called a current-script read.
 - **Scene 3:** Compare V1.13 audio with V1.14. At minimum, Chunk 01 contains a wording difference in Chukwudi's line about the amended route being plotted and the missing destination/approval. Check whether a targeted pickup can correct the gap cleanly; do not regenerate the whole scene by default.
 
@@ -97,7 +97,7 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 **Episode 1 scene read-through production:** All eleven scenes have user-approved dialogue recordings.  
 **Episode-wide current-script assembly:** **Not yet cleared.** Scenes 1–3 require V1.14 alignment work. Scene 11 technical duration verification is also outstanding in the available records.  
 **Final audio mix:** Not started.  
-**Next production action:** Audit Scene 1 against V1.14, then Scene 2, then Scene 3. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
+**Next production action:** Prepare and review a targeted Scene 1 pickup for Zainab's omitted V1.14 line, then continue the Scene 1 alignment audit. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
 
 ---
 End of Episode 1 Audio Assembly and Continuity Audit V1.0.
