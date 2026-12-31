@@ -3,7 +3,7 @@
 **Screenplay authority:** Complete Screenplay V1.14  
 **Scene:** 7 — The Road to Kordai  
 **Location/time:** Nambara–Kordai highway, Veyara Region; Day Two, 07:30–13:30  
-**Status:** Chunk 01 generated, uploaded, technically verified and approved by the user on 30 December 2026.
+**Status:** All three chunks and the complete Scene 7 read-through export are uploaded, technically verified and approved by the user. Scene 7 read-through is complete.
 
 ## Scene purpose and continuity
 
@@ -68,3 +68,15 @@ Chunk 03 was generated and uploaded. Technical verification passed: 301,567 byte
 ## Chunk 03 approval
 
 The user reviewed and approved Chunk 03 on 30 December 2026. All three Scene 7 read-through chunks are now approved. Scene 7 read-through is complete.
+
+
+## Complete scene export
+
+- File: `E01_S07_COMPLETE_READTHROUGH_V01.MOV`
+- Location: Scene 7 folder, alongside the three original chunk folders.
+- File size: 2,750,111 bytes.
+- Container: MOV; movie header duration: 66.340 seconds.
+- GitHub blob SHA: `20b1c2ccd3727eb20a79317107ab9d499b104a74`.
+- User confirmed upload and approval on 31 December 2026.
+- The original three MP3 chunks remain preserved. No new voice generation was required.
+- Scene 7 complete read-through export: **APPROVED**.
