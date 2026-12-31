@@ -28,3 +28,20 @@ Both MP3s are MPEG-1 Layer III, 44.1 kHz, 128 kbps, mono. Chunk 01 duration is 4
 ## Scene status
 - Both chunks are approved. Scene 11 read-through is complete and closed.
 - The exact ElevenLabs voice ID used for the unnamed Communications Operator in Chunk 02 was not recorded. Do not infer or add a casting ID without confirmation.
+
+
+## Complete scene export
+
+| Export | File | GitHub size | Git blob SHA | User approval | Status |
+|---|---|---:|---|---|---|
+| Complete Scene 11 | [E01_S11_COMPLETE_READTHROUGH_V01.MOV](E01_S11_COMPLETE_READTHROUGH_V01.MOV) | 4,197,947 bytes | `6fca39883299b0730bbe3be2dada8b11b9e58497` | Uploaded and approved by user, 31 Dec 2026 | Present in repository; export approval recorded |
+
+- The export joins Chunk 01 followed by Chunk 02.
+- Combined source-audio duration is 115.435102 sec (1:55.435), excluding edit gaps or transitions.
+- Both original MP3 chunks remain preserved.
+- GitHub file presence, repository-reported size and blob SHA were confirmed. The export's movie-header duration was not independently confirmed during this verification.
+
+## Final scene status
+- Both source chunks: approved and technically verified.
+- Complete Scene 11 export: uploaded and approved by user; repository object confirmed.
+- Scene 11 read-through: complete and closed.
