@@ -6,7 +6,7 @@
 | Chunk | Coverage | Audio file | Technical verification | User listening approval | Status |
 |---|---|---|---|---|---|
 | 01 | Return journey and 18:22 live transmission | [E01_S11_READTHROUGH_CHUNK_01_V01.mp3](Chunk_01/E01_S11_READTHROUGH_CHUNK_01_V01.mp3) | GitHub file retrieved; 799,932 bytes; blob SHA `3221f14c93b6b28b1310dc634b8196c3701cab46` | Approved by user, 31 Dec 2026 | Complete |
-| 02 | Kordai review and 19:18 brief signal | Not generated | Pending | Pending | Dialogue prepared; Communications Operator voice assignment pending |
+| 02 | Kordai review and 19:18 brief signal | [E01_S11_READTHROUGH_CHUNK_02_V01.mp3](Chunk_02/E01_S11_READTHROUGH_CHUNK_02_V01.mp3) | Retrieved from GitHub; 1,112,252 bytes; blob SHA `454e68346fcfa445472be7faa35af91c6b35342e`; duration/frame integrity not certified | Approved by user, 31 Dec 2026 | Complete |
 
 ## Continuity checks
 - Vehicle 01 and Vehicle 02 maintain their established seating and order.
@@ -17,6 +17,10 @@
 
 ## Approval record
 - Chunk 01: User confirmed that the audio was generated, listened to, uploaded and approved on 31 December 2026. The repository object is retrievable. File size and blob SHA are recorded in the Chunk 01 README.
-- Chunk 02: Not prepared.
+- Chunk 02: User confirmed that the audio was generated, reviewed, uploaded and approved on 31 December 2026. The GitHub object is retrievable; its file size and blob SHA are recorded above. Full MPEG frame integrity and duration have not been certified.
 
-A chunk is marked approved only after the user confirms listening approval. Technical file verification does not replace listening approval.
+A chunk is marked approved only after the user confirms listening approval. Technical file retrieval and metadata checks do not replace listening approval.
+
+## Scene status
+- Both chunks are approved. Scene 11 read-through is complete and closed.
+- The exact ElevenLabs voice ID used for the unnamed Communications Operator in Chunk 02 was not recorded. Do not infer or add a casting ID without confirmation.
