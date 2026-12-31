@@ -4,13 +4,13 @@
 **Original screenplay source:** Complete Screenplay Draft V1.13  
 **Current comparison source:** Complete Screenplay V1.14  
 **Original read-through status:** Complete, uploaded and user-approved  
-**Current V1.14 alignment:** Corrected line integrated into revised Chunk 01 and complete Scene 3 MOV exports. Both were uploaded, reviewed and user-approved on 31 December 2026. Technical duration/container verification remains pending.
+**Current V1.14 alignment:** Corrected line integrated into revised Chunk 01 and complete Scene 3 MOV exports. Both were uploaded, reviewed and user-approved on 31 December 2026. Technical duration/container metadata verified from the uploaded MOV files.
 
 ## Original chunk status
 
 | Chunk | Output filename | Duration | Original review status | V1.14 alignment |
 |---|---|---:|---|---|
-| 01 | Original `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`; pickup `E01_S03_READTHROUGH_PICKUP_01_V01.mp3`; revised `E01_S03_READTHROUGH_CHUNK_01_V02.MOV` | Original 39 sec; revised MOV duration not yet certified | Original V01, pickup and revised V02 MOV user-approved | Corrected V1.14 line integrated into revised Chunk 01 MOV; user reviewed and approved |
+| 01 | Original `E01_S03_READTHROUGH_CHUNK_01_V01.mp3`; pickup `E01_S03_READTHROUGH_PICKUP_01_V01.mp3`; revised `E01_S03_READTHROUGH_CHUNK_01_V02.MOV` | Original 39 sec; revised MOV 41.913 sec | Original V01, pickup and revised V02 MOV user-approved | Corrected V1.14 line integrated into revised Chunk 01 MOV; user reviewed and approved |
 | 02 | `E01_S03_READTHROUGH_CHUNK_02_V01.mp3` | 42 sec | Uploaded and approved after listening | No mismatch identified in the documented dialogue |
 
 ## Confirmed Chunk 01 wording difference
@@ -41,7 +41,7 @@ The other dialogue documented for Chunk 01 has no additional mismatch identified
 - **Revised Chunk 01:** `E01_S03_READTHROUGH_CHUNK_01_V02.MOV` in `Chunk_01/`; GitHub file size 1,925,076 bytes; blob SHA `17fc2e3e6528f0b8b977e1ef4460d5cb9c33dea9`.
 - **Revised complete scene:** `E01_S03_COMPLETE_READTHROUGH_V02.MOV` in the Scene 03 root; GitHub file size 3,261,498 bytes; blob SHA `b861aea382f2205e11c5a53ddb39587a2892eaa5`.
 - **Review:** User generated, uploaded, reviewed and approved both revised exports on 31 December 2026.
-- **Technical verification:** GitHub file presence and stored sizes verified. Duration/container metadata checks remain pending.
+- **Technical verification:** GitHub file presence, stored sizes and MOV duration/container metadata verified.
 - **Format note:** Revised Chunk 01 was uploaded as MOV, not MP3. The log records the actual repository asset; no file has been renamed or overwritten.
 
 ## Complete original scene export
