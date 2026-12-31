@@ -112,8 +112,8 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 **V1.14 dialogue alignment:** Cleared for all eleven scenes; no pickups currently required.  
 **Scene-level masters:** Complete exports exist for Scenes 1–5 and 7–9, plus Scene 11. Scenes 6 and 10 are single-chunk scenes and are represented directly by their approved MP3s in the episode assembly.  
 **Episode-wide timed read-through:** Uploaded, repository presence and blob SHA confirmed, and user-approved after listening on 31 December 2026. User-reported playback duration: 15:18. MOV header duration has not been independently parsed.  
-**Final audio mix:** Not started.  
-**Next production action:** Begin planning the final audio mix as a separate production stage. Preserve this approved timed read-through unchanged as the reference master.
+**Final audio mix:** Planning document created and verified: [Episode 1 Final Audio Mix Plan V1](../../../../Final_Mixes/Season_01/Episode_01/EPISODE_01_FINAL_AUDIO_MIX_PLAN_V1.md). No effects or music assets are approved yet; no mix export has been created.  
+**Next production action:** Stage A, collect a small set of essential, licence-cleared sound assets. Preserve the approved timed read-through unchanged as the reference master.
 
 ---
 End of Episode 1 Audio Assembly and Continuity Audit V1.3.
