@@ -5,7 +5,7 @@
 
 | Chunk | Coverage | Audio file | Technical verification | User listening approval | Status |
 |---|---|---|---|---|---|
-| 01 | Return journey and 18:22 live transmission | Not generated | Pending | Pending | Awaiting distinct caller voice |
+| 01 | Return journey and 18:22 live transmission | Not generated | Pending | Pending | Caller voice approved; awaiting generation |
 | 02 | Kordai review and 19:18 brief signal | Not prepared | Pending | Pending | Not started |
 
 ## Continuity checks
