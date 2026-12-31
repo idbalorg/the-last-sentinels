@@ -22,12 +22,13 @@ The eight-turn boundary maps to the following sequence in Complete Screenplay V1
 
 ## Alignment finding
 
-- Chunk boundary and documented dialogue coverage align with V1.14.
-- The key V1.14 clarification is Zainab's sentence: **“The second entry shows a different channel. The timestamp is from last night.”**
-- The README does not preserve the exact submitted/generated text. The audio's exact wording, especially this timestamp sentence, still requires direct listening verification.
-- No confirmed dialogue mismatch has been identified in this chunk.
+- The chunk's documented dialogue coverage maps to the V1.14 sequence, but the approved V01 audio does **not** contain Zainab's V1.14 clarification: **“The second entry shows a different channel. The timestamp is from last night.”** The user confirmed this after checking the recording.
+- This is a confirmed omission and means Chunk 02 V01 is not word-for-word aligned with Complete Screenplay V1.14.
+- **Correction required:** create a targeted pickup for Zainab's missing sentence using her approved voice ID `RKURfuL1ZTzCFuytQfFw`. Preserve the original V01 MP3. Do not regenerate the full chunk unless the pickup cannot be edited in cleanly.
+- After generation, upload a new versioned pickup, insert it at the correct point in the scene edit, and review the transition and timing. Do not mark Scene 1 V1.14-aligned until the corrected edit is checked.
 
 ## Review history
 
-- User confirmed the 23-second duration and approved the voices and delivery.
-- Preserve the original file. Do not overwrite it.
+- User confirmed the 23-second duration and approved the voices and delivery of the original V01 take.
+- On 31 December 2026, user confirmed the V1.14 timestamp clarification is absent from the recording.
+- Preserve the original file as an approved historical take. Any correction must use a new versioned pickup or take.
