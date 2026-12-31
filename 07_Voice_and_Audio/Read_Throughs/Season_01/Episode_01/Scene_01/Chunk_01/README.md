@@ -23,11 +23,15 @@ The eight-turn boundary matches the opening dialogue sequence in Complete Screen
 ## Alignment finding
 
 - Chunk boundary and documented dialogue coverage align with V1.14.
-- The README does not preserve the exact submitted/generated text. Therefore, the audio's exact wording has not been independently certified against V1.14.
-- No confirmed dialogue mismatch has been identified in this chunk.
+- On 31 December 2026, the user checked the audio against the eight V1.14 dialogue lines listed above and confirmed that all eight lines are present.
+- Exact wording confirmation is based on the user's listening check; no pickup or regeneration is required.
 
 ## Review history
 
 - User approved V01 and chose to keep it.
 - Tunde's initial performance concern was resolved during review; the approved V01 was retained without a tagged revision.
 - Preserve the original file. Do not overwrite it.
+
+## Final V1.14 confirmation — 31 December 2026
+
+The user confirmed that the approved V01 recording contains all eight dialogue lines in the order and wording specified by Complete Screenplay V1.14. Preserve V01 unchanged. No pickup is required.
