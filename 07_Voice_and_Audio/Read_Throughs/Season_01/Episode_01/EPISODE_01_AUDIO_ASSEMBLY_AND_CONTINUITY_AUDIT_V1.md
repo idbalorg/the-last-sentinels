@@ -27,14 +27,14 @@ The existing recordings are timed read-throughs, not final episode voice tracks.
 | 8 — Forward Base | Two V01 MP3 chunks, both user-approved; 52.846 + 50.756 sec | No complete scene export recorded | Ready for scene-level assembly. |
 | 9 — The Last Known Point | Two V01 MP3 chunks, both user-approved; 33.149 + 64.836 sec | No complete scene export recorded | Ready for scene-level assembly. |
 | 10 — A Voice in the Static | One V01 MP3 chunk, user-approved; 55.249 sec | No separate scene-level export recorded | Ready. |
-| 11 — The Call That Should Not Exist | Two V01 MP3 chunks, both user-approved | No complete scene export recorded | Dialogue approval complete. Chunk 01 and Chunk 02 technical duration/integrity records should be completed before final timed-read assembly; Chunk 02 duration has not yet been certified in the available audit record. |
+| 11 — The Call That Should Not Exist | Two V01 MP3 chunks, both user-approved | No complete scene export recorded | **Technical verification complete.** Chunk 01: 48.117551 sec, 1,842 contiguous MPEG-1 Layer III frames. Chunk 02: 67.317551 sec, 2,577 contiguous MPEG-1 Layer III frames. Both are 44.1 kHz, 128 kbps, mono; no skipped bytes or trailing partial frame. Combined audio duration: 115.435102 sec (1:55.435). |
 
 **Important distinction:** User approval of an audio take confirms the listening review. It does not by itself certify that an older take matches the current V1.14 screenplay. Existing files must be preserved; corrections must use new versioned takes.
 
 ## 3. Assembly readiness
 
 ### Ready without dialogue changes
-Scenes 4–11 are approved for timed-read assembly, subject to the technical verification noted above for Scene 11 and the missing scene-level exports.
+Scenes 4–11 are approved for timed-read assembly. Scene 11 technical verification is complete; scene-level exports are still needed where not already recorded.
 
 ### Requires current-script comparison or correction
 - **Scene 1:** Chunk 02 was re-checked by the user and confirmed solid, including Zainab's V1.14 timestamp clarification. No pickup is required. Chunk 03 and Chunk 04 dialogue are textually aligned with V1.14 based on their READMEs. Chunk 01's eight lines were confirmed by the user on 31 December 2026. Along with Chunk 02's listening confirmation and the exact README dialogue for Chunks 03–04, Scene 1 is confirmed against V1.14 for dialogue coverage and wording.
@@ -84,7 +84,7 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 ## 6. Recommended assembly sequence
 
 1. Scene 1 and Scene 2 V1.14 dialogue checks are complete. Scene 3's V1.14 correction has been integrated into revised Chunk 01 and complete-scene MOV exports, both user-reviewed and approved. The revised MOV duration/container metadata is verified; complete the outstanding Scene 11 technical checks before labelling an episode-wide file as current-script aligned.
-2. Complete technical verification for Scene 11 Chunk 01 and Chunk 02, including actual duration and MP3 frame integrity.
+2. Scene 11 Chunk 01 and Chunk 02 technical verification is complete. Preserve the verified original MP3s and use the recorded durations for assembly.
 3. Assemble the approved chunks into scene-level continuous read-through exports for Scenes 6–11, preserving the existing chunk files.
 4. Record exact scene export durations and verify uninterrupted playback.
 5. Place scene exports in screenplay order, Scenes 1–11, with no added transitions that change the timing or imply missing story events.
@@ -95,9 +95,9 @@ At Kordai, preserve and compare both vehicle recordings with the original base r
 ## 7. Current audit decision
 
 **Episode 1 scene read-through production:** All eleven scenes have user-approved dialogue recordings.  
-**Episode-wide current-script assembly:** **Not yet cleared.** Scene 3's V1.14 correction is integrated and user-approved, and the revised MOV container/duration metadata has been verified. Scene 11 technical duration/integrity verification is also outstanding in the available records.  
+**Episode-wide current-script assembly:** **Not yet cleared.** Scene 3's V1.14 correction is integrated and user-approved, and the revised MOV container/duration metadata has been verified. Scene 11 technical duration/integrity verification is complete; no further file-level verification is outstanding for that scene.  
 **Final audio mix:** Not started.  
-**Next production action:** Scenes 1 and 2 are cleared against V1.14; preserve all approved V01 files and do not create pickups for either scene. Scene 3's corrected V1.14 line is integrated into revised Chunk 01 and complete Scene 3 MOV exports, both uploaded, reviewed and user-approved on 31 December 2026; their MOV container/duration metadata has been verified (41.913 sec and 84.010 sec). Next, complete the outstanding Scene 11 technical duration/integrity checks. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
+**Next production action:** Scenes 1 and 2 are cleared against V1.14; preserve all approved V01 files and do not create pickups for either scene. Scene 3's corrected V1.14 line is integrated into revised Chunk 01 and complete Scene 3 MOV exports, both uploaded, reviewed and user-approved on 31 December 2026; their MOV container/duration metadata has been verified (41.913 sec and 84.010 sec). Next, Scene 11's two approved MP3s have now been technically verified. Next, assemble the approved chunks into scene-level continuous read-through exports for Scenes 6–11, preserving the original chunk files. Preserve every approved historical file and use new versioned takes only where a confirmed mismatch requires correction.
 
 ---
 End of Episode 1 Audio Assembly and Continuity Audit V1.0.
