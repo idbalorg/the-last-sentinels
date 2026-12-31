@@ -19,7 +19,7 @@
 
 ## Read-through plan
 - **Chunk 01:** Return journey live transmission at 18:22, Vehicle 02 confirmation and Vehicle 01's decision not to respond. Generated, uploaded and approved by the user on 31 December 2026.
-- **Chunk 02:** Arrival at Kordai, comparison and preservation of the three original reception files, and the 19:18 brief signal. Not yet prepared.
+- **Chunk 02:** Arrival at Kordai, comparison and preservation of the three original reception files, and the 19:18 brief signal. Dialogue prepared against Screenplay V1.14; Communications Operator voice assignment pending.
 - Keep screenplay dialogue exact. Performance tags are delivery instructions and must not be spoken.
 - No narration, sound effects, scene headings or stage directions in the clean dialogue read-through.
 
@@ -28,4 +28,4 @@ All established character voices use the approved IDs in the voice casting recor
 
 ## Approval
 - Chunk 01: generated, uploaded, listened to and approved by the user on 31 December 2026.
-- Chunk 02: not yet prepared.
+- Chunk 02: dialogue and delivery prepared; awaiting Communications Operator voice assignment and generation.
